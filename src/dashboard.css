@@ -920,6 +920,7 @@ body::after { content: ''; position: fixed; inset: 0; z-index: 2147483000; point
 .edd-out dd { margin: 2px 0 0; font-weight: 700; font-size: 1.05rem; }
 .cmp { border: 1px solid var(--line); border-radius: 14px; margin-bottom: 8px; padding: 0 12px; }
 .cmp summary { cursor: pointer; padding: 12px 0; font-weight: 700; }
+.cmp, .stage-list { direction: ltr; text-align: left; }
 .cmp-scroll { overflow-x: auto; padding-bottom: 12px; }
 .cmp table { border-collapse: collapse; min-width: 100%; font-size: .93rem; }
 .cmp th, .cmp td { border: 1px solid var(--line); padding: 8px 10px; text-align: start; vertical-align: top; }

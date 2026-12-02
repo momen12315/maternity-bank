@@ -4,106 +4,106 @@ import { useNumber } from '../store/context';
 
 const tables: { id: string; title: string; head: string[]; rows: string[][] }[] = [
   {
-    id: 'abortion', title: 'أنواع الإجهاض', head: ['النوع', 'النزيف', 'الألم', 'فم عنق الرحم', 'ملاحظات'],
+    id: 'abortion', title: 'Types of abortion', head: ['Type', 'Bleeding', 'Pain', 'Cervical os', 'Notes'],
     rows: [
-      ['Threatened مهدد', 'خفيف أحمر فاتح', 'قد يوجد أو لا', 'مغلق', 'الأغشية سليمة والجنين حي'],
-      ['Inevitable حتمي', 'غزير بجلطات', 'مغص شديد', 'مفتوح', 'الأغشية متمزقة'],
-      ['Incomplete غير كامل', 'شديد', 'قد يوجد', 'مفتوح جزئيًا', 'الرحم أصغر من المتوقع ولين'],
-      ['Complete كامل', 'قليل', 'توقف', 'مغلق', 'الرحم صلب وصغير'],
-      ['Missed محتبس', 'لا يوجد أو بني', 'لا يوجد', 'مغلق', 'الجنين ميت ومحتبس، ولا دقات'],
-      ['Septic إنتاني', 'كريه الرائحة', 'رحم مؤلم', 'حسب النوع', 'حرارة وسرعة نبض وصدمة'],
+      ['Threatened', 'Mild, bright red', 'May or may not be present', 'Closed', 'Membranes intact; fetus alive'],
+      ['Inevitable', 'Excessive, with clots', 'Severe colicky pain', 'Dilated', 'Membranes ruptured'],
+      ['Incomplete', 'Severe', 'May be present', 'Partly closed', 'Uterus soft and smaller than expected'],
+      ['Complete', 'Minimal', 'Stops', 'Closed', 'Uterus hard and much smaller'],
+      ['Missed', 'None or brownish discharge', 'None', 'Closed', 'Fetus dead and retained; no FHR'],
+      ['Septic', 'Offensive', 'Tender, painful uterus', 'Varies', 'Fever, rapid pulse, shock'],
     ],
   },
   {
-    id: 'late', title: 'المشيمة المنزاحة وانفصال المشيمة', head: ['العلامة', 'Placenta previa', 'Abruptio placenta'],
+    id: 'late', title: 'Placenta previa vs abruptio placenta', head: ['Feature', 'Placenta previa', 'Abruptio placenta'],
     rows: [
-      ['التعريف', 'مشيمة في الجزء السفلي من الرحم', 'انفصال مبكر لمشيمة في مكانها الطبيعي'],
-      ['النزيف', 'أحمر فاتح ومتكرر', 'أحمر داكن'],
-      ['الألم', 'بدون ألم', 'ألم بالبطن'],
-      ['الرحم', 'لين وغير مؤلم', 'مؤلم عند اللمس'],
-      ['الجنين', 'أجزاؤه سهلة الجس والدقات مسموعة', 'صعب جس أجزائه وقد لا تُسمع الدقات'],
-      ['الفحص المهبلي', 'ممنوع', '—'],
+      ['Definition', 'Abnormally situated placenta in the lower uterine segment', 'Premature separation of a normally situated placenta'],
+      ['Bleeding', 'Bright red, recurrent', 'Dark red'],
+      ['Pain', 'Painless', 'Abdominal pain'],
+      ['Uterus', 'Soft and painless', 'Tender'],
+      ['Fetus', 'Parts easy to feel, FHR audible', 'Parts difficult to feel, FHR may be absent'],
+      ['Vaginal examination', 'Contraindicated', '-'],
     ],
   },
   {
-    id: 'moleEctopic', title: 'الحمل العنقودي والحمل خارج الرحم', head: ['العلامة', 'Hydatidiform mole', 'Ectopic pregnancy'],
+    id: 'moleEctopic', title: 'Hydatidiform mole vs ectopic pregnancy', head: ['Feature', 'Hydatidiform mole', 'Ectopic pregnancy'],
     rows: [
-      ['التعريف', 'تشوه الخلايا الغاذية وزغابات بلا أوعية', 'حمل خارج تجويف الرحم'],
-      ['الرحم', 'أكبر من المتوقع', 'عادة أصغر من المدة'],
-      ['العَرَض المميز', 'قيء زائد وخروج حويصلات', 'ألم مغصي شديد في جانب'],
-      ['اختبار الحمل', 'إيجابي جدًا', 'إيجابي'],
-      ['المضاعفة الأخطر', 'Choriocarcinoma', 'نزيف وصدمة'],
+      ['Definition', 'Gross malformation of trophoblast; avascular villi', 'Pregnancy outside the uterine cavity'],
+      ['Uterus', 'Larger than expected', 'Usually smaller than dates'],
+      ['Key sign', 'Excessive vomiting, passage of vesicles', 'Sudden severe colicky pain in one iliac fossa'],
+      ['Pregnancy test', 'Highly positive', 'Positive'],
+      ['Main complication', 'Choriocarcinoma', 'Hemorrhage and shock'],
     ],
   },
   {
-    id: 'labor', title: 'ألم الولادة الحقيقي والكاذب', head: ['العلامة', 'True labor', 'False labor'],
+    id: 'labor', title: 'True vs false labor pain', head: ['Feature', 'True labor', 'False labor'],
     rows: [
-      ['الانتظام', 'منتظم', 'غير منتظم'],
-      ['الشدة والتكرار', 'تزيد تدريجيًا', 'لا تزيد'],
-      ['المسكن', 'لا يزيله', 'يزيله غالبًا'],
-      ['مكان الألم', 'من الظهر للبطن', 'في البطن'],
-      ['عنق الرحم', 'يتسع', 'لا يتغير'],
-      ['المشي', 'يزيده', 'لا يزيده'],
+      ['Regularity', 'Regular', 'Irregular'],
+      ['Frequency / intensity', 'Progressively increase', 'No progressive increase'],
+      ['Analgesia', 'Not relieved', 'Usually relieved'],
+      ['Site of pain', 'Back, radiating to abdomen', 'Abdomen'],
+      ['Cervix', 'Dilates', 'No change'],
+      ['Walking', 'Increases pain', 'No effect'],
     ],
   },
   {
-    id: 'placenta', title: 'طرق انفصال المشيمة', head: ['العلامة', 'Schultze', 'Duncan'],
+    id: 'placenta', title: 'Schultze vs Duncan method', head: ['Feature', 'Schultze', 'Duncan'],
     rows: [
-      ['النسبة', 'حوالي 97%', 'حوالي 3%'],
-      ['بداية الانفصال', 'من المركز', 'من الحواف'],
-      ['النزيف', 'أقل', 'أكتر'],
-      ['احتباس الأغشية', 'أقل', 'أكتر'],
+      ['Frequency', 'About 97%', 'About 3%'],
+      ['Separation starts', 'At the center', 'At the edges'],
+      ['Bleeding', 'Less', 'More'],
+      ['Retained membranes', 'Less', 'More'],
     ],
   },
   {
-    id: 'eclampsia', title: 'ما قبل التسمم والتسمم التشنجي', head: ['العلامة', 'Pre-eclampsia', 'Eclampsia'],
+    id: 'eclampsia', title: 'Pre-eclampsia vs eclampsia', head: ['Feature', 'Pre-eclampsia', 'Eclampsia'],
     rows: [
-      ['الضغط', 'مرتفع', 'مرتفع'],
-      ['بروتين البول', 'موجود', 'موجود'],
-      ['التشنجات', 'لا', 'نعم (مرحلة Clonic)'],
-      ['الغيبوبة', 'لا', 'قد تحدث'],
-      ['الوقاية من التشنج', '—', 'كبريتات الماغنسيوم'],
+      ['Blood pressure', 'High', 'High'],
+      ['Proteinuria', 'Present', 'Present'],
+      ['Seizures', 'No', 'Yes (clonic stage)'],
+      ['Coma', 'No', 'May occur'],
+      ['Seizure prevention', '-', 'Magnesium sulfate'],
     ],
   },
 ];
 
 const stages: { title: string; when: string; steps: string[] }[] = [
   {
-    title: 'المرحلة الأولى', when: 'من بداية الألم الحقيقي لحد اتساع العنق 10 سم',
+    title: 'First stage', when: 'True labor pain until full cervical dilatation (10 cm)',
     steps: [
-      'تبدأ الانقباضات الحقيقية المنتظمة، ويظهر الإفراز المدمّم (Show).',
-      'المرحلة الكامنة: العنق من 0 إلى 3 سم، والانقباضات كل 10-15 دقيقة وتستمر أكثر من 20 ثانية.',
-      'المرحلة النشطة: من 4 إلى 10 سم، والانقباضات كل 3-5 دقائق وتستمر أكثر من 40 ثانية.',
-      'التمريض: مشي وتغيير أوضاع، تفريغ المثانة كل ساعتين، سوائل وغذاء لين، مسكنات غير دوائية، متابعة البارتوجرام.',
-      'ممنوع الشدّ للأسفل في الأول، لأنه بيتعب الأم ويورّم العنق.',
+      'Regular true contractions begin and the show appears.',
+      'Latent phase: 0-3 cm, contractions every 10-15 minutes, each lasting more than 20 seconds.',
+      'Active phase: 4-10 cm, contractions every 3-5 minutes, each lasting more than 40 seconds.',
+      'Nursing: ambulation and position changes, empty the bladder every 2 hours, soft diet and fluids, non-pharmacological pain relief, follow the partograph.',
+      'No bearing down in this stage: it exhausts the mother and causes cervical edema.',
     ],
   },
   {
-    title: 'المرحلة الثانية', when: 'من الاتساع الكامل لحد خروج الطفل',
+    title: 'Second stage', when: 'Full dilatation until delivery of the baby',
     steps: [
-      'يتم الاتساع الكامل والمحو الكامل للعنق وتظهر رغبة في الشدّ للأسفل.',
-      'تشد الأم للأسفل مع كل انقباض، ويظهر الجزء المتقدم عند الفرج.',
-      'التتويج (Crowning): الفرج يتمدد برأس الجنين ولا يتراجع بعد الانقباض.',
-      'ميكانيكية الولادة: Descent، Engagement، Flexion، Internal rotation، Extension، Restitution، External rotation، ثم ولادة الكتف.',
-      'التمريض: الحفاظ على انثناء الرأس لمنع تمزق العجان، ثم استقبال المولود وتدفئته.',
+      'Full dilatation and complete effacement; the urge to bear down appears.',
+      'The mother bears down with each contraction and the presenting part appears at the vulva.',
+      'Crowning: the vulva is distended by the fetal head and does not recede after the contraction.',
+      'Mechanism: descent, engagement, flexion, internal rotation, extension, restitution, external rotation, delivery of shoulder.',
+      'Nursing: maintain flexion of the head to prevent perineal tear, then receive and warm the baby.',
     ],
   },
   {
-    title: 'المرحلة الثالثة', when: 'من خروج الطفل لحد خروج المشيمة',
+    title: 'Third stage', when: 'Delivery of the baby until delivery of the placenta',
     steps: [
-      'الرحم ينقبض ويبدأ انفصال المشيمة، بطريقة شولتز (من المركز) غالبًا أو دنكان (من الحواف).',
-      'علامات الانفصال: الرحم يصبح أصغر وأصلب وأعلى وكروي، اندفاع دم، استطالة الحبل السري، واختفاء نبضه.',
-      'التمريض: فحص المشيمة (فص ناقص؟) والحبل (شريانان ووريد)، وإعطاء الأوكسيتوسيك لو طُلب، وتقدير النزيف.',
+      'The uterus contracts and the placenta separates: Schultze (center first) or Duncan (edges first).',
+      'Signs of separation: uterus smaller, harder, higher and globular; gush of blood; cord lengthens; loss of cord pulsation.',
+      'Nursing: inspect placenta (missing lobe?) and cord (two arteries, one vein), give oxytocic if ordered, estimate blood loss.',
     ],
   },
   {
-    title: 'المرحلة الرابعة', when: 'أول 2-4 ساعات بعد خروج المشيمة',
+    title: 'Fourth stage', when: 'First 2-4 hours after delivery of the placenta',
     steps: [
-      'مراقبة الأم والمولود لاكتشاف أي نزيف أو مشكلة بدري.',
-      'الأم: علامات حيوية كل 15 دقيقة في أول ساعة، وتقييم صلابة وارتفاع قاع الرحم، والدم النفاسي (Lochia)، وفحص العجان بـ REEDA.',
-      'تدليك الرحم فقط لو كان رخوًا. ومتابعة امتلاء المثانة.',
-      'الانتباه لألم العجان الشديد وسرعة النبض وهبوط الضغط والصداع الشديد.',
-      'الرضاعة المبكرة والراحة والدفء وتشجيع ارتباط الأسرة بالمولود.',
+      'Observe mother and newborn to detect bleeding or problems early.',
+      'Mother: vital signs every 15 minutes in the first hour; fundal firmness, height and position; lochia; perineum (REEDA).',
+      'Massage the uterus only if it is boggy; watch for a distended bladder.',
+      'Watch for severe perineal pain, rapid pulse, hypotension and severe headache.',
+      'Early breastfeeding, warmth, rest and family attachment.',
     ],
   },
 ];
@@ -146,7 +146,7 @@ export function MaternityTools() {
       <div className="stack">
         <Edd />
         <section className="card tool-card" aria-labelledby="cmp-h">
-          <h2 id="cmp-h">جداول مقارنة جاهزة</h2>
+          <h2 id="cmp-h">Comparison tables <small className="muted">جداول مقارنة</small></h2>
           {tables.map((t) => (
             <details key={t.id} className="cmp">
               <summary>{t.title}</summary>
@@ -160,7 +160,7 @@ export function MaternityTools() {
           ))}
         </section>
         <section className="card tool-card" aria-labelledby="stg-h">
-          <h2 id="stg-h">مراحل الولادة خطوة بخطوة</h2>
+          <h2 id="stg-h">Stages of labor step by step <small className="muted">مراحل الولادة</small></h2>
           <ol className="stage-list">
             {stages.map((s) => (
               <li key={s.title}>
