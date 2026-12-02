@@ -1,20 +1,20 @@
 @layer theme {
   :root {
-    --paper: #f4f7f6;
+    --paper: #f7f4f6;
     --surface: #fff;
     --sidebar: #fff;
-    --ink: #1b2829;
-    --nav-ink: #0c383e;
-    --muted: #4c6267;
-    --line: #d7e0df;
-    --control-line: #9fb5b7;
-    --accent: #006563;
-    --tile: #c8f0e4;
-    --tile-ink: #073e42;
-    --meter-track: #cee8e3;
-    --panel-shadow: 0 3px 8px #1c39390a;
+    --ink: #281c1f;
+    --nav-ink: #3c0e18;
+    --muted: #664d51;
+    --line: #e0d7db;
+    --control-line: #b6a0a6;
+    --accent: #600525;
+    --tile: #eecae1;
+    --tile-ink: #3f0a18;
+    --meter-track: #e7cfdc;
+    --panel-shadow: 0 3px 8px #381d260a;
     --accent-ink: #fff;
-    --tint: #e0f2ed;
+    --tint: #f1e1eb;
 
 
     --right: #e1f4e7;
@@ -28,21 +28,21 @@
     color-scheme: light;
   }
   :root[data-theme='dark'] {
-    --paper: #101c20;
-    --surface: #18292c;
-    --ink: #e7f4f3;
-    --sidebar: #142225;
-    --nav-ink: #e0f6f3;
-    --control-line: #577575;
-    --tile: #2b4d47;
-    --tile-ink: #c7fff2;
-    --meter-track: #2f504d;
+    --paper: #1f1112;
+    --surface: #2b191c;
+    --ink: #f3e8ec;
+    --sidebar: #241517;
+    --nav-ink: #f5e1ea;
+    --control-line: #745962;
+    --tile: #4b2d3c;
+    --tile-ink: #fccae6;
+    --meter-track: #4e313d;
     --panel-shadow: 0 4px 16px #0003;
-    --muted: #adccca;
-    --line: #3c5659;
-    --accent: #8ee5d5;
-    --accent-ink: #112e2e;
-    --tint: #25433f;
+    --muted: #caafba;
+    --line: #583d43;
+    --accent: #e192bb;
+    --accent-ink: #2d121b;
+    --tint: #422733;
 
 
     --right: #24513c;
@@ -56,21 +56,21 @@
   }
   @media (prefers-color-scheme: dark) {
     :root[data-theme='auto'] {
-      --paper: #101c20;
-      --surface: #18292c;
-      --ink: #e7f4f3;
-      --sidebar: #142225;
-      --nav-ink: #e0f6f3;
-      --control-line: #577575;
-      --tile: #2b4d47;
-      --tile-ink: #c7fff2;
-      --meter-track: #2f504d;
+      --paper: #1f1112;
+      --surface: #2b191c;
+      --ink: #f3e8ec;
+      --sidebar: #241517;
+      --nav-ink: #f5e1ea;
+      --control-line: #745962;
+      --tile: #4b2d3c;
+      --tile-ink: #fccae6;
+      --meter-track: #4e313d;
       --panel-shadow: 0 4px 16px #0003;
-      --muted: #adccca;
-      --line: #3c5659;
-      --accent: #8ee5d5;
-      --accent-ink: #112e2e;
-      --tint: #25433f;
+      --muted: #caafba;
+      --line: #583d43;
+      --accent: #e192bb;
+      --accent-ink: #2d121b;
+      --tint: #422733;
 
 
       --right: #24513c;

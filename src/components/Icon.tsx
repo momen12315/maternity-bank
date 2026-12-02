@@ -39,7 +39,7 @@ export function BankMark() {
   return (
     <svg className="bank-mark" viewBox="0 0 156 104" aria-hidden="true" focusable="false">
       <path fill="currentColor" d="M78 100C30 66 10 44 10 26 10 12 21 3 34 3c19 0 36 12 44 28C86 15 103 3 122 3c13 0 24 9 24 23 0 18-20 40-68 74Z"/>
-      <path fill="#33c2ad" d="M44 46h20l8-16 12 32 8-16h20" opacity="0"/>
+      <path fill="#bb3a78" d="M44 46h20l8-16 12 32 8-16h20" opacity="0"/>
     </svg>
   );
 }
