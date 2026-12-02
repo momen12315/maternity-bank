@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "bank": {
+    "title": "Maternity & Gynecological Nursing Question Bank (Chapters 2 & 3)",
+    "titleAr": "بنك أسئلة تمريض النساء والتوليد (الباب الثاني والثالث)"
+  },
+  "groups": [
+    {
+      "id": "ch2",
+      "title": "Chapter 2 - Normal & abnormal pregnancy",
+      "titleAr": "الباب الثاني - الحمل الطبيعي وغير الطبيعي"
+    },
+    {
+      "id": "ch3",
+      "title": "Chapter 3 - Childbirth",
+      "titleAr": "الباب الثالث - الولادة"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "ch2-terms",
+      "group": "ch2",
+      "title": "Ch2 · A. Write the scientific term",
+      "titleAr": "باب 2 · أ. اكتب المصطلح العلمي",
+      "pages": "1",
+      "file": "lessons/01-ch2-terms.json"
+    },
+    {
+      "id": "ch2-define",
+      "group": "ch2",
+      "title": "Ch2 · B. Define the following",
+      "titleAr": "باب 2 · ب. عرّف التالي",
+      "pages": "1-2",
+      "file": "lessons/02-ch2-define.json"
+    },
+    {
+      "id": "ch2-complete",
+      "group": "ch2",
+      "title": "Ch2 · C. Complete the following",
+      "titleAr": "باب 2 · ج. أكمل التالي",
+      "pages": "3",
+      "file": "lessons/03-ch2-complete.json"
+    },
+    {
+      "id": "ch2-mcq",
+      "group": "ch2",
+      "title": "Ch2 · D. Choose the correct answer",
+      "titleAr": "باب 2 · د. اختر الإجابة الصحيحة",
+      "pages": "4-5",
+      "file": "lessons/04-ch2-mcq.json"
+    },
+    {
+      "id": "ch2-tf",
+      "group": "ch2",
+      "title": "Ch2 · E. True / False",
+      "titleAr": "باب 2 · هـ. صح / غلط",
+      "pages": "6-8",
+      "file": "lessons/05-ch2-tf.json"
+    },
+    {
+      "id": "ch2-match",
+      "group": "ch2",
+      "title": "Ch2 · F. Matching",
+      "titleAr": "باب 2 · و. التوصيل",
+      "pages": "8",
+      "file": "lessons/06-ch2-match.json"
+    },
+    {
+      "id": "ch2-account",
+      "group": "ch2",
+      "title": "Ch2 · G. Give short account",
+      "titleAr": "باب 2 · ز. اكتب نبذة عن",
+      "pages": "9",
+      "file": "lessons/07-ch2-account.json"
+    },
+    {
+      "id": "ch2-differentiate",
+      "group": "ch2",
+      "title": "Ch2 · H. Differentiate between",
+      "titleAr": "باب 2 · ح. فرّق بين",
+      "pages": "10",
+      "file": "lessons/08-ch2-differentiate.json"
+    },
+    {
+      "id": "ch3-terms",
+      "group": "ch3",
+      "title": "Ch3 · A. Write the scientific term",
+      "titleAr": "باب 3 · أ. اكتب المصطلح العلمي",
+      "pages": "11",
+      "file": "lessons/09-ch3-terms.json"
+    },
+    {
+      "id": "ch3-define",
+      "group": "ch3",
+      "title": "Ch3 · B. Define the following",
+      "titleAr": "باب 3 · ب. عرّف التالي",
+      "pages": "11-12",
+      "file": "lessons/10-ch3-define.json"
+    },
+    {
+      "id": "ch3-complete",
+      "group": "ch3",
+      "title": "Ch3 · C. Complete the following",
+      "titleAr": "باب 3 · ج. أكمل التالي",
+      "pages": "12",
+      "file": "lessons/11-ch3-complete.json"
+    },
+    {
+      "id": "ch3-mcq",
+      "group": "ch3",
+      "title": "Ch3 · D. Choose the correct answer",
+      "titleAr": "باب 3 · د. اختر الإجابة الصحيحة",
+      "pages": "12-14",
+      "file": "lessons/12-ch3-mcq.json"
+    },
+    {
+      "id": "ch3-tf",
+      "group": "ch3",
+      "title": "Ch3 · E. True / False",
+      "titleAr": "باب 3 · هـ. صح / غلط",
+      "pages": "14-15",
+      "file": "lessons/13-ch3-tf.json"
+    },
+    {
+      "id": "ch3-match",
+      "group": "ch3",
+      "title": "Ch3 · F. Matching",
+      "titleAr": "باب 3 · و. التوصيل",
+      "pages": "15",
+      "file": "lessons/14-ch3-match.json"
+    },
+    {
+      "id": "ch3-account",
+      "group": "ch3",
+      "title": "Ch3 · G. Give short account",
+      "titleAr": "باب 3 · ز. اكتب نبذة عن",
+      "pages": "15-16",
+      "file": "lessons/15-ch3-account.json"
+    },
+    {
+      "id": "ch3-differentiate",
+      "group": "ch3",
+      "title": "Ch3 · H. Differentiate between",
+      "titleAr": "باب 3 · ح. فرّق بين",
+      "pages": "16",
+      "file": "lessons/16-ch3-differentiate.json"
+    }
+  ]
+}

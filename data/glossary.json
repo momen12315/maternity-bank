@@ -1,0 +1,347 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "pregnancy",
+      "title": "Pregnancy",
+      "titleAr": "الحمل"
+    },
+    {
+      "id": "hypertension",
+      "title": "Hypertensive disorders",
+      "titleAr": "ارتفاع الضغط"
+    },
+    {
+      "id": "abortion",
+      "title": "Abortion",
+      "titleAr": "الإجهاض"
+    },
+    {
+      "id": "mole-ectopic",
+      "title": "Mole & ectopic",
+      "titleAr": "عنقودي وخارج الرحم"
+    },
+    {
+      "id": "late-bleeding",
+      "title": "Late bleeding",
+      "titleAr": "نزيف متأخر"
+    },
+    {
+      "id": "labor",
+      "title": "Labor",
+      "titleAr": "الولادة"
+    }
+  ],
+  "terms": [
+    {
+      "en": "Gravida",
+      "ar": "الحامل (عدد مرات الحمل)",
+      "cat": "pregnancy"
+    },
+    {
+      "en": "Primigravida",
+      "ar": "حامل لأول مرة",
+      "cat": "pregnancy"
+    },
+    {
+      "en": "Multigravida",
+      "ar": "متعددة الحمل",
+      "cat": "pregnancy"
+    },
+    {
+      "en": "Primipara",
+      "ar": "بكرية الولادة",
+      "cat": "labor"
+    },
+    {
+      "en": "Stillbirth",
+      "ar": "ولادة جنين ميت",
+      "cat": "pregnancy"
+    },
+    {
+      "en": "Antenatal care",
+      "ar": "الرعاية قبل الولادة",
+      "cat": "pregnancy"
+    },
+    {
+      "en": "Quickening",
+      "ar": "الإحساس الأول بحركة الجنين",
+      "cat": "pregnancy"
+    },
+    {
+      "en": "Leucorrhea",
+      "ar": "إفرازات مهبلية بيضاء",
+      "cat": "pregnancy"
+    },
+    {
+      "en": "Chloasma",
+      "ar": "الكلف (تصبغ الوجه)",
+      "cat": "pregnancy"
+    },
+    {
+      "en": "Linea nigra",
+      "ar": "الخط الأسود",
+      "cat": "pregnancy"
+    },
+    {
+      "en": "Striae gravidarum",
+      "ar": "علامات تمدد الحمل",
+      "cat": "pregnancy"
+    },
+    {
+      "en": "Goodell's sign",
+      "ar": "ليونة عنق الرحم",
+      "cat": "pregnancy"
+    },
+    {
+      "en": "Chadwick's sign",
+      "ar": "ازرقاق عنق الرحم والمهبل",
+      "cat": "pregnancy"
+    },
+    {
+      "en": "Palmer sign",
+      "ar": "انقباضات متقطعة بالفحص اليدوي",
+      "cat": "pregnancy"
+    },
+    {
+      "en": "Ptyalism",
+      "ar": "زيادة اللعاب",
+      "cat": "pregnancy"
+    },
+    {
+      "en": "Colostrum",
+      "ar": "اللبأ",
+      "cat": "pregnancy"
+    },
+    {
+      "en": "Ballottement",
+      "ar": "الارتداد",
+      "cat": "pregnancy"
+    },
+    {
+      "en": "Naegele rule",
+      "ar": "قاعدة نيجيل (الموعد المتوقع)",
+      "cat": "pregnancy"
+    },
+    {
+      "en": "Gestational hypertension",
+      "ar": "ارتفاع ضغط الحمل",
+      "cat": "hypertension"
+    },
+    {
+      "en": "Pre-eclampsia",
+      "ar": "ما قبل التسمم",
+      "cat": "hypertension"
+    },
+    {
+      "en": "Eclampsia",
+      "ar": "التسمم التشنجي",
+      "cat": "hypertension"
+    },
+    {
+      "en": "HELLP syndrome",
+      "ar": "متلازمة HELLP",
+      "cat": "hypertension"
+    },
+    {
+      "en": "Proteinuria",
+      "ar": "بروتين في البول",
+      "cat": "hypertension"
+    },
+    {
+      "en": "Edema",
+      "ar": "وذمة / ورم",
+      "cat": "hypertension"
+    },
+    {
+      "en": "Magnesium sulfate",
+      "ar": "كبريتات الماغنسيوم",
+      "cat": "hypertension"
+    },
+    {
+      "en": "Abortion",
+      "ar": "الإجهاض",
+      "cat": "abortion"
+    },
+    {
+      "en": "Threatened abortion",
+      "ar": "الإجهاض المهدد",
+      "cat": "abortion"
+    },
+    {
+      "en": "Inevitable abortion",
+      "ar": "الإجهاض الحتمي",
+      "cat": "abortion"
+    },
+    {
+      "en": "Incomplete abortion",
+      "ar": "الإجهاض غير الكامل",
+      "cat": "abortion"
+    },
+    {
+      "en": "Complete abortion",
+      "ar": "الإجهاض الكامل",
+      "cat": "abortion"
+    },
+    {
+      "en": "Missed abortion",
+      "ar": "الإجهاض المحتبس",
+      "cat": "abortion"
+    },
+    {
+      "en": "Septic abortion",
+      "ar": "الإجهاض الإنتاني",
+      "cat": "abortion"
+    },
+    {
+      "en": "Habitual abortion",
+      "ar": "الإجهاض المعتاد",
+      "cat": "abortion"
+    },
+    {
+      "en": "Incompetent cervix",
+      "ar": "عنق رحم غير كفء",
+      "cat": "abortion"
+    },
+    {
+      "en": "Hydatidiform mole",
+      "ar": "الحمل العنقودي",
+      "cat": "mole-ectopic"
+    },
+    {
+      "en": "Choriocarcinoma",
+      "ar": "ورم مشيمي خبيث",
+      "cat": "mole-ectopic"
+    },
+    {
+      "en": "Ectopic pregnancy",
+      "ar": "حمل خارج الرحم",
+      "cat": "mole-ectopic"
+    },
+    {
+      "en": "Placenta previa",
+      "ar": "المشيمة المنزاحة",
+      "cat": "late-bleeding"
+    },
+    {
+      "en": "Abruptio placenta",
+      "ar": "انفصال المشيمة",
+      "cat": "late-bleeding"
+    },
+    {
+      "en": "Vasa previa",
+      "ar": "انزياح الأوعية",
+      "cat": "late-bleeding"
+    },
+    {
+      "en": "Lie",
+      "ar": "الاستلقاء (محور الجنين)",
+      "cat": "labor"
+    },
+    {
+      "en": "Attitude",
+      "ar": "الوضع (علاقة أجزاء الجنين)",
+      "cat": "labor"
+    },
+    {
+      "en": "Presentation",
+      "ar": "التقدّم (أول جزء)",
+      "cat": "labor"
+    },
+    {
+      "en": "Position",
+      "ar": "الوضعية",
+      "cat": "labor"
+    },
+    {
+      "en": "Denominator",
+      "ar": "المؤشر على الجزء المتقدم",
+      "cat": "labor"
+    },
+    {
+      "en": "Engagement",
+      "ar": "التعشيق",
+      "cat": "labor"
+    },
+    {
+      "en": "Effacement",
+      "ar": "المحو",
+      "cat": "labor"
+    },
+    {
+      "en": "Moulding",
+      "ar": "تشكّل الرأس",
+      "cat": "labor"
+    },
+    {
+      "en": "Crowning",
+      "ar": "التتويج",
+      "cat": "labor"
+    },
+    {
+      "en": "Lightening",
+      "ar": "نزول الجنين",
+      "cat": "labor"
+    },
+    {
+      "en": "Show",
+      "ar": "الإفراز المدمّم",
+      "cat": "labor"
+    },
+    {
+      "en": "Partogram",
+      "ar": "البارتوجرام",
+      "cat": "labor"
+    },
+    {
+      "en": "Immature labor",
+      "ar": "ولادة غير ناضجة",
+      "cat": "labor"
+    },
+    {
+      "en": "Premature labor",
+      "ar": "ولادة مبكرة",
+      "cat": "labor"
+    },
+    {
+      "en": "Post maturity",
+      "ar": "زيادة النضج",
+      "cat": "labor"
+    },
+    {
+      "en": "Braxton Hicks",
+      "ar": "انقباضات براكستون هيكس (كاذبة)",
+      "cat": "labor"
+    },
+    {
+      "en": "Schultze method",
+      "ar": "طريقة شولتز لانفصال المشيمة",
+      "cat": "labor"
+    },
+    {
+      "en": "Duncan method",
+      "ar": "طريقة دنكان لانفصال المشيمة",
+      "cat": "labor"
+    },
+    {
+      "en": "Lochia",
+      "ar": "الدم النفاسي",
+      "cat": "labor"
+    },
+    {
+      "en": "Episiotomy",
+      "ar": "القطع العجاني",
+      "cat": "labor"
+    },
+    {
+      "en": "Bearing down",
+      "ar": "الشدّ للأسفل",
+      "cat": "labor"
+    },
+    {
+      "en": "Hydrotherapy",
+      "ar": "العلاج المائي",
+      "cat": "labor"
+    }
+  ]
+}
