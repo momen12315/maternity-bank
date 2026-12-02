@@ -17,6 +17,7 @@ const pages: Page[] = [
   { path: '/quiz', label: 'كويز', icon: 'quiz' },
   { path: '/review', label: 'المراجعة', icon: 'history' },
   { path: '/glossary', label: 'المصطلحات', icon: 'glossary', hint: 'المصطلحات بالعربي والإنجليزي' },
+  { path: '/tools', label: 'أدوات', icon: 'calculator', hint: 'حاسبة الموعد، جداول مقارنة، مراحل الولادة' },
   { path: '/corrections', label: 'تصحيحات البنك', icon: 'notes', hint: 'الأسئلة اللي اتصحّحت أو اتراجعت' },
   { path: '/settings', label: 'الإعدادات', icon: 'settings', hint: 'اللغة والمظهر وحفظ التقدم' },
 ];

@@ -5,6 +5,7 @@ import { kind } from '../i18n';
 import { types } from '../types';
 import { BankTopBar } from '../components/BankChrome';
 import { Distribution } from '../components/Distribution';
+import { Ring } from '../components/Ring';
 import { Icon } from '../components/Icon';
 import { studyLink, Text } from '../components/Question';
 import { searchKey } from '../engine/normalize';
@@ -79,7 +80,7 @@ function LessonList() {
           return (
             <article className="topic-card" key={lesson.id}>
               <div className="topic-main">
-                <span className="lesson-index"><bdi>{number(lesson.index)}</bdi></span>
+                <Ring value={(done / lesson.items.length) * 100} label={'تقدم الدرس ' + number(Math.round((done / lesson.items.length) * 100)) + '٪'} />
                 <span className="topic-text">
                   <strong><LessonName of={lesson} /></strong>
                   <small lang="ar">{lesson.descAr}</small>
@@ -93,7 +94,7 @@ function LessonList() {
               <div className="topic-actions">
                 <Link className="button primary" to={'/study/' + lesson.id}><Icon name="book"/>مذاكرة</Link>
                 <Link className="button" to={'/quiz?lesson=' + lesson.id}><Icon name="quiz"/>كويز</Link>
-                {done > 0 && <bdi className="chip">{number(Math.round((done / lesson.items.length) * 100))}٪</bdi>}
+                {lesson.counts.define || lesson.counts.fill ? <Link className="button" to={'/flash/' + lesson.id}><Icon name="copy"/>بطاقات</Link> : null}
               </div>
             </article>
           );

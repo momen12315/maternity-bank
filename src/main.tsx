@@ -8,6 +8,8 @@ import { QuizSetup } from './pages/QuizSetup';
 import { QuizRun } from './pages/QuizRun';
 import { QuizResult, Review } from './pages/Review';
 import { Glossary, Settings } from './pages/Tools';
+import { Flash } from './pages/Flash';
+import { MaternityTools } from './pages/MaternityTools';
 import { Corrections } from './pages/Corrections';
 import { NotesPage } from './pages/Notes';
 import { Provider } from './store/context';
@@ -39,6 +41,8 @@ function App() {
           <Route path="/review" element={<Review />} />
           <Route path="/glossary" element={<Glossary />} />
           <Route path="/notes" element={<NotesPage />} />
+          <Route path="/tools" element={<MaternityTools />} />
+          <Route path="/flash/:lessonId" element={<Flash />} />
           <Route path="/corrections" element={<Corrections />} />
           <Route path="/settings" element={<Settings />} />
           <Route
