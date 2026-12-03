@@ -14,6 +14,11 @@
       "id": "ch3",
       "title": "Chapter 3 - Childbirth",
       "titleAr": "الباب الثالث - الولادة"
+    },
+    {
+      "id": "abdo",
+      "title": "Abdo elsos bank (Modules 2 & 3)",
+      "titleAr": "بنك عبده السس"
     }
   ],
   "lessons": [
@@ -144,6 +149,123 @@
       "titleAr": "باب 3 · ح. فرّق بين",
       "pages": "16",
       "file": "lessons/16-ch3-differentiate.json"
+    },
+    {
+      "id": "abdo-m2-define",
+      "group": "abdo",
+      "title": "Abdo · Module 2 · Definitions",
+      "titleAr": "موديول 2 · التعريفات",
+      "descAr": "Antenatal care، علامات الحمل، تسمم الحمل والنزيف",
+      "pages": "13-15",
+      "file": "lessons/17-abdo-m2-define.json"
+    },
+    {
+      "id": "abdo-m2-complete",
+      "group": "abdo",
+      "title": "Abdo · Module 2 · Complete",
+      "titleAr": "موديول 2 · أكمل",
+      "descAr": "قوائم الأعراض والأسباب والرعاية",
+      "pages": "16-21",
+      "file": "lessons/18-abdo-m2-complete.json"
+    },
+    {
+      "id": "abdo-m2-account",
+      "group": "abdo",
+      "title": "Abdo · Module 2 · Short account",
+      "titleAr": "موديول 2 · اكتب نبذة",
+      "descAr": "إجابات طويلة: رعاية تمريضية ومضاعفات",
+      "pages": "21-25",
+      "file": "lessons/19-abdo-m2-account.json"
+    },
+    {
+      "id": "abdo-m2-tf",
+      "group": "abdo",
+      "title": "Abdo · Module 2 · True / False",
+      "titleAr": "موديول 2 · صح وغلط",
+      "descAr": "مع التصحيح لكل عبارة غلط",
+      "pages": "25-31",
+      "file": "lessons/20-abdo-m2-tf.json"
+    },
+    {
+      "id": "abdo-m2-mcq",
+      "group": "abdo",
+      "title": "Abdo · Module 2 · Choose",
+      "titleAr": "موديول 2 · اختر",
+      "descAr": "اختيار من متعدد",
+      "pages": "31-36",
+      "file": "lessons/21-abdo-m2-mcq.json"
+    },
+    {
+      "id": "abdo-m2-remember",
+      "group": "abdo",
+      "title": "Abdo · Module 2 · Remember that",
+      "titleAr": "موديول 2 · تذكر أن",
+      "descAr": "حقائق مهمة (كلها صح)",
+      "pages": "37-38",
+      "file": "lessons/22-abdo-m2-remember.json"
+    },
+    {
+      "id": "abdo-m3-define",
+      "group": "abdo",
+      "title": "Abdo · Module 3 · Definitions",
+      "titleAr": "موديول 3 · التعريفات",
+      "descAr": "مصطلحات الولادة ومراحلها والطوارئ",
+      "pages": "39-41",
+      "file": "lessons/23-abdo-m3-define.json"
+    },
+    {
+      "id": "abdo-m3-complete",
+      "group": "abdo",
+      "title": "Abdo · Module 3 · Complete",
+      "titleAr": "موديول 3 · أكمل",
+      "descAr": "قوائم علامات الولادة والرعاية والطوارئ",
+      "pages": "41-44",
+      "file": "lessons/24-abdo-m3-complete.json"
+    },
+    {
+      "id": "abdo-m3-fill",
+      "group": "abdo",
+      "title": "Abdo · Module 3 · Fill in the blank",
+      "titleAr": "موديول 3 · املأ الفراغ",
+      "descAr": "أكمل الجملة",
+      "pages": "44",
+      "file": "lessons/25-abdo-m3-fill.json"
+    },
+    {
+      "id": "abdo-m3-account",
+      "group": "abdo",
+      "title": "Abdo · Module 3 · Short account",
+      "titleAr": "موديول 3 · اكتب نبذة",
+      "descAr": "إجابات طويلة عن الولادة",
+      "pages": "45-50",
+      "file": "lessons/26-abdo-m3-account.json"
+    },
+    {
+      "id": "abdo-m3-tf",
+      "group": "abdo",
+      "title": "Abdo · Module 3 · True / False",
+      "titleAr": "موديول 3 · صح وغلط",
+      "descAr": "مع التصحيح لكل عبارة غلط",
+      "pages": "50-54",
+      "file": "lessons/27-abdo-m3-tf.json"
+    },
+    {
+      "id": "abdo-m3-mcq",
+      "group": "abdo",
+      "title": "Abdo · Module 3 · Choose",
+      "titleAr": "موديول 3 · اختر",
+      "descAr": "اختيار من متعدد",
+      "pages": "54-58",
+      "file": "lessons/28-abdo-m3-mcq.json"
+    },
+    {
+      "id": "abdo-m3-remember",
+      "group": "abdo",
+      "title": "Abdo · Module 3 · Remember that",
+      "titleAr": "موديول 3 · تذكر أن",
+      "descAr": "حقائق مهمة (كلها صح)",
+      "pages": "58-60",
+      "file": "lessons/29-abdo-m3-remember.json"
     }
   ]
 }

@@ -1,0 +1,7 @@
+# format: concept|English sentence with ........|answer|Arabic sentence with ........|Arabic answer
+#p=44
+placental-sep|The umbilical cord contains ........ vein(s) and ........ arteries.|one; two|يحتوي الحبل السري على ........ وريد و........ شريان.|واحد؛ اثنين
+labor-care|Risk factors of shoulder dystocia are ........, fetal macrosomia and abnormal pelvic anatomy.|maternal obesity|عوامل خطر عسر ولادة الكتف هي ........ وكبر حجم الجنين وتشوه تركيب الحوض.|سمنة الأم
+stages-labor|The second stage of labor begins with ........ and ends with complete delivery of the baby.|full cervical dilatation|تبدأ المرحلة الثانية من الولادة بـ ........ وتنتهي بولادة الطفل كاملًا.|الاتساع الكامل لعنق الرحم
+labor-factors|The most normal presentation is ........ presentation.|vertex (cephalic)|أكثر المجيئات الطبيعية هو المجيء .........|الرأسي (القمي)
+placental-sep|The placenta has ........ lobes and ........ surfaces.|15-20; two|تحتوي المشيمة على ........ فصًا و........ سطح.|15-20؛ اثنين

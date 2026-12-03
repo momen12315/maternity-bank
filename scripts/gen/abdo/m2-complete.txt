@@ -1,0 +1,221 @@
+#p=16
+= mole|Signs & symptoms of hydatidiform mole|علامات وأعراض الخلد المائي
+- Excessive frequent vomiting|القيء المفرط والمتكرر
+- Uterine overdistension, larger than expected for gestation weeks|انتفاخ الرحم الشديد أكبر مما هو متوقع حسب أسابيع الحمل
+- Some vaginal bleeding may occur with vesicles|قد يحدث نزيف مهبلي مع حويصلات
+- No fetal movements, no fetal parts detected|لا توجد حركات للجنين ولا أجزاء منه
+- Positive pregnancy test in highly diluted urine (1:500)|نتيجة إيجابية لاختبار الحمل مع تخفيف شديد للبول بنسبة 1:500
+= ectopic|Causes of tubal pregnancy|أسباب الحمل البوقي
+- Impaired tubal ciliary action|ضعف حركة الأهداب في الأنبوب
+- Impaired tubal contractility|ضعف انقباض الأنابيب
+- Decreased sperm motility|قلة حركة الحيوانات المنوية
+- Use of intrauterine contraceptive device (IUD)|استخدام وسائل منع الحمل داخل الرحم
+= preeclampsia|Symptoms of preeclampsia|أعراض ارتفاع ضغط الدم الحملي
+- Headache due to hypertension, often frontal but may be occipital|صداع بسبب ارتفاع ضغط الدم، وغالبًا ما يكون في الجبهة ولكنه قد يكون في مؤخرة الرأس
+- Blurring of vision|تشوش في الرؤية
+- Epigastric pain|ألم في أعلى البطن
+- Oliguria and anuria due to kidney pathology|قلة البول وانقطاع البول بسبب أمراض الكلى
+- Nausea and vomiting|غثيان وقيء
+= abortion-care|Nursing management of threatened abortion|إدارة التمريض في خطر الإجهاض
+- Complete bed rest|الراحة الكاملة في السرير
+- Avoid heavy work, enema and constipation|تجنب العمل الشاق وحقن شرجية والإمساك
+- No sexual intercourse|ممنوع الجماع
+- Administration of prescribed drugs|إعطاء الأدوية الموصوفة
+= preg-signs|Positive or sure signs of pregnancy|علامات الحمل الإيجابية
+- Visualization of fetal sac by ultrasound|رؤية كيس الجنين بالأشعة فوق الصوتية
+- Hearing FHS by Doppler or stethoscope|سماع دقات قلب الجنين بواسطة الدوبلر أو السماعة
+- Felt fetal movement|الإحساس بحركة الجنين
+- Palpate fetal parts|جس أجزاء الجنين
+= antenatal|Elements of antenatal care|عناصر الرعاية السابقة للولادة
+- Complete history taking (personal, menstrual, family, past, previous pregnancy, obstetric history, present complaint)|أخذ التاريخ الكامل (الشخصي، الحيض، العائلي، السابق، الحمل السابق، التوليدي، الشكوى الحالية)
+- Physical examination (general and local)|الفحص البدني (عام ومحلي)
+- Laboratory investigation|التحاليل المخبرية
+- Health education|التثقيف الصحي
+- General examination|الفحص العام
+= preg-signs|Physiological changes during pregnancy in the integumentary system|التغيرات الفسيولوجية أثناء الحمل في الجهاز الجلدي
+- Hair growth (abdomen and face)|نمو الشعر (البطن والوجه)
+- Linea nigra|الخط الأسود
+- Striae gravidarum|علامات التمدد للحمل
+- Chloasma|الكلف
+- Hyperpigmentation (linea nigra)|فرط التصبغ (الخط الأسود)
+- Rashes and acne are relatively common|الطفح الجلدي وحب الشباب شائع نسبيًا
+#p=17
+= preg-signs|Presumptive signs of pregnancy|علامات الحمل المحتملة
+- Amenorrhea|انقطاع الطمث
+- Nausea & vomiting|الغثيان والقيء
+- Fatigue|التعب
+- Urinary frequency|تكرار التبول
+- Breast & skin changes|تغييرات في الثدي والبشرة
+- Quickening|الإحساس بحركة الجنين
+= antenatal|Significance of prenatal care|أهمية الرعاية السابقة للولادة
+- To reduce maternal and prenatal mortality and morbidity rates|للحد من معدلات الوفيات والأمراض لدى الأم والجنين
+- To improve the physical and mental health of women and children|لتحسين الصحة الجسدية والنفسية للنساء والأطفال
+- To ensure that the pregnant woman and her fetus are in the best possible health|لضمان أن تكون الأم الحامل وجنينها في أفضل حالة صحية ممكنة
+- To prepare the woman for labor, lactation, and care of her infant|لتحضير المرأة للولادة والرضاعة والعناية بطفلها
+- Promotion of health for both maternal & fetal well-being|تعزيز صحة الأم والجنين
+= antenatal|Local abdominal examination|الفحص البطني المحلي
+- Inspection|الفحص البصري
+- Palpation|الفحص باللمس
+- Auscultation|الفحص بالسمع
+= preeclampsia|Risk factors of preeclampsia include|عوامل خطر الإصابة بتسمم الحمل تشمل
+- Chronic hypertension|ارتفاع ضغط الدم المزمن
+- Past history|تاريخ طبي سابق
+- Obesity|السمنة
+- Polyhydramnios|زيادة السائل الأمنيوسي
+- Nulliparity|عدم الإنجاب
+- Multiple pregnancies|الحمل المتعدد
+- Chronic nephritis|التهاب الكلى المزمن
+- Diabetes mellitus|داء السكري
+= abortion-types|Causes of bleeding in early pregnancy|أسباب النزيف في الحمل المبكر
+- Abortion|الإجهاض
+- Vesicular mole|الخلد الحويصلي
+- Ectopic pregnancy|الحمل خارج الرحم
+- Local lesions: cervical polyps, cervical cancer|آفات موضعية: سلائل عنق الرحم، سرطان عنق الرحم
+= htn-classes|Classification of hypertensive disorders during pregnancy|تصنيف اضطرابات ارتفاع ضغط الدم أثناء الحمل
+- Gestational (transient) hypertension: new hypertension (systolic 140 mmHg or diastolic 90 mmHg or both) at or after 20 weeks without proteinuria or other features of preeclampsia|ارتفاع ضغط الدم الحملي (العابر): ضغط جديد (انقباضي 140 أو انبساطي 90 ملم زئبقي أو كلاهما) عند أو بعد 20 أسبوعًا دون بيلة بروتينية أو مظاهر أخرى لتسمم الحمل
+- Chronic hypertension: known hypertension before pregnancy or a rise in blood pressure > 140/90 mmHg before 20 weeks, persisting 6 weeks after delivery|ارتفاع ضغط الدم المزمن: ضغط معروف قبل الحمل أو ارتفاع > 140/90 ملم زئبقي قبل 20 أسبوعًا، ويستمر 6 أسابيع بعد الولادة
+- Pregnancy-induced hypertension (PIH): new arterial hypertension after 20 weeks; includes preeclampsia and eclampsia|ارتفاع ضغط الدم الناجم عن الحمل: ظهور ارتفاع جديد في ضغط الشرايين بعد 20 أسبوعًا، ويشمل نوعين: تسمم الحمل والارتعاج
+#p=18
+= preeclampsia|Signs of preeclampsia are|علامات تسمم الحمل هي
+- Hypertension: diagnosed when the systolic blood pressure rises to 140/90 mmHg|ارتفاع ضغط الدم: يتم تشخيصه عندما يرتفع ضغط الدم الانقباضي إلى 140/90 ملم زئبقي
+- Proteinuria: a late sign, due to glomerular damage allowing a leak of protein|بيلة بروتينية: علامة متأخرة بسبب تلف الكبيبات مما يسمح بتسرب البروتين
+- Edema: may manifest in the feet and ankle and may be physiological due to pressure of the pregnant uterus on pelvic veins|الوذمة: قد تظهر في القدمين والكاحل وقد تكون فيزيولوجية نتيجة ضغط الرحم الحامل على الأوردة الحوضية
+= htn-classes|HELLP syndrome: a group of symptoms that occur in pregnant women who have|متلازمة هيلب: مجموعة من الأعراض التي تحدث عند النساء الحوامل اللواتي يعانين من
+- H: hemolysis (the breakdown of red blood cells)|H: انحلال الدم (انهيار خلايا الدم الحمراء)
+- EL: elevated liver enzymes|EL: ارتفاع إنزيمات الكبد
+- LP: low platelet count|LP: انخفاض عدد الصفائح الدموية
+! HELLP occurs in 10-20% of pregnant women with severe preeclampsia or eclampsia.|تحدث في 10-20% من النساء الحوامل المصابات بتسمم الحمل الشديد أو الارتعاج.
+= abortion-types|Signs & symptoms of complete abortion|علامات وأعراض الإجهاض الكامل
+- There is minimal bleeding|يوجد نزيف طفيف
+- Pain stops|توقف الألم
+- Uterus is hard and much smaller|الرحم صلب وأصغر بكثير
+- The cervix is closed|عنق الرحم مغلق
+- Rh incompatibility|عدم توافق عامل Rh
+? "Rh incompatibility" is printed as the 5th point here, but it is a maternal cause of abortion, not a sign of complete abortion.|«عدم توافق Rh» مكتوب هنا كنقطة خامسة، لكنه سبب أمومي للإجهاض ومش علامة للإجهاض الكامل.
+= abortion-causes|Maternal causes of abortion are|الأسباب الأمومية للإجهاض هي
+- Infections, e.g. influenza, malaria, syphilis, HIV|العدوى مثل الإنفلونزا والملاريا والزهري وفيروس نقص المناعة البشري
+- Disease such as chronic nephritis, TB|مرض مثل التهاب الكلية المزمن، السل
+- Drug intake during pregnancy|تناول الأدوية أثناء الحمل
+- Rh and ABO incompatibility|عدم توافق عامل Rh و ABO
+- Incompetent cervix|قصور عنق الرحم
+- Uterine malformation|تشوه الرحم
+= abortion-causes|Fetal causes of abortion are|الأسباب الجنينية للإجهاض هي
+- Chromosomal anomalies|تشوهات الكروموسومات
+- Diseases of the fertilized ovum|أمراض البويضة الملقحة
+- Hypoxia|نقص الأكسجة
+= abortion-types|Signs & symptoms of threatened abortion|علامات وأعراض الإجهاض المهدد
+- Vaginal bleeding, mild & bright red in color|نزيف مهبلي، لونه أحمر خفيف ومشرق
+- Abdominal pain and backache may or may not be present|قد يكون أو لا يكون هناك ألم في البطن وآلام في الظهر
+- Cervical os is closed|عنق الرحم مغلق
+- Membranes are intact|الأغشية سليمة
+= abortion-types|Signs & symptoms of inevitable abortion|علامات وأعراض الإجهاض الحتمي
+- Bleeding is excessive (more than 10 days)|نزيف حاد (أكثر من 10 أيام)
+- Blood is red in color with clots|الدم أحمر اللون مع جلطات
+- Severe colicky lower abdominal pain|ألم شديد في أسفل البطن مصحوب بمغص
+- Cervical os is dilated and rupture of membranes has occurred|يتسع عنق الرحم ويحدث تمزق في الأغشية
+- There is severe blood loss and the woman becomes shocked|يحدث نزيف حاد في الدم وتصاب المرأة بالصدمة
+#p=19
+= abortion-types|Signs & symptoms of missed abortion|علامات وأعراض الإجهاض المنسي (الفائت)
+- Disappearance of pregnancy signs|اختفاء علامات الحمل
+- Negative pregnancy test|اختبار الحمل سلبي
+- No increase in fundal height|عدم زيادة ارتفاع الرحم
+- Milk secretion from breasts due to hormonal changes|إفراز الحليب من الثدي بسبب التغيرات الهرمونية
+- Absence of fetal heart rate (FHR)|عدم وجود نبض الجنين
+- No fetal movement|عدم وجود حركات للجنين
+- Sonar test confirms fetal death|اختبار السونار يؤكد وفاة الجنين
+- Brownish vaginal discharge|إفرازات مهبلية بنية اللون
+= abortion-types|Signs & symptoms of incomplete abortion|علامات وأعراض الإجهاض غير الكامل
+- Severe bleeding|نزيف شديد
+- Cervix is partly closed|عنق الرحم مغلق جزئيًا
+- No uterine involution|لا يوجد ارتداد للرحم
+- Pain may or may not be present|قد يكون الألم موجودًا أو قد لا يكون
+- Uterus is soft and smaller than the expected period of pregnancy|الرحم رخو وأصغر من حجم الحمل المتوقع
+= abortion-care|Nursing management of septic abortion|إدارة التمريض للإجهاض الإنتاني
+- Isolation|عزل
+- Complete bed rest in Fowler's position|راحة الفراش كاملة في وضع فاولر
+- Monitoring of vital signs & fluid chart|مراقبة المؤشرات الحيوية ومخطط السوائل
+- Fluid infusion (5% glucose + saline) to maintain urine flow > 30 ml/hr|ضخ السوائل (5% جلوكوز + محلول ملحي) للحفاظ على تدفق البول > 30 مل/ساعة
+- Clinical bacteriology to identify the infectious organisms|علم البكتيريولوجيا السريرية للتعرف على الكائنات المسببة للعدوى
+- Administration of antibiotics, antipyretics & analgesics as doctor orders|إعطاء المضادات الحيوية وخافضات الحرارة ومسكنات الألم حسب أوامر الطبيب
+= abortion-care|Preventive measures to avoid spontaneous abortion|إجراءات وقائية لتجنب الإجهاض التلقائي
+- A nutritional diet|نظام غذائي متوازن
+- Avoiding smoking or drinking|تجنب التدخين أو الشرب
+- Receiving available immunizations against infectious diseases|تلقي التطعيمات المتاحة ضد الأمراض المعدية
+- Treatment of vaginal or pelvic infections|علاج التهابات المهبل أو الحوض
+= mole|Complications of vesicular mole (hydatidiform mole)|مضاعفات الخلد الحويصلي
+- Hemorrhage|نزيف
+- Shock|صدمة
+- Perforation|ثقب
+- Uterine sepsis|تعفن الرحم
+- Choriocarcinoma|ورم المشيمة
+= mole|Signs & symptoms of vesicular mole pregnancy|علامات وأعراض الحمل بالخلد الحويصلي
+- Excessive frequent vomiting|القيء المتكرر المفرط
+- Overdistension of the uterus, larger than expected for weeks of gestation|فرط انتفاخ الرحم وأكبر مما كان متوقعًا خلال أسابيع الحمل
+- Some vaginal bleeding may occur plus vesicles|قد يحدث بعض النزيف المهبلي بالإضافة إلى حويصلات
+- No fetal movements, no fetal parts|لا توجد حركات للجنين، ولا توجد أجزاء من الجنين
+#p=20
+= mole|Nursing management of vesicular mole pregnancy|إدارة التمريض لحمل الخلد الحويصلي
+- Birth spacing methods to prevent pregnancy for two years|طرق تنظيم الحمل لمنع الحمل لمدة عامين
+- Health education on the following|التثقيف الصحي على ما يلي
+- Need for monitoring HCG levels for two years|الحاجة إلى مراقبة مستويات HCG لمدة عامين
+- Admit the woman into hospital|إدخال المرأة إلى المستشفى
+- Evacuation of the uterus under general anesthesia|إفراغ الرحم تحت التخدير العام
+= ectopic|Causes of ectopic pregnancy|أسباب الحمل خارج الرحم
+- Impaired tubal ciliary action|ضعف العمل الهدبي في البوق
+- Impaired tubal contractility|ضعف انقباض البوق
+- Decreased sperm motility|قلة حركة الحيوانات المنوية
+- The use of intrauterine contraceptive device|استخدام وسائل منع الحمل داخل الرحم
+= ectopic|Signs and symptoms of ectopic pregnancy|علامات وأعراض الحمل خارج الرحم
+- Short periods of amenorrhea|فترات قصيرة من انقطاع الطمث
+- Sudden/recurrent severe colicky abdominal pain in one iliac fossa or entire lower abdomen|ألم بطني مغص حاد مفاجئ/متكرر في حفرة حرقفية واحدة أو في أسفل البطن بالكامل
+- Blood-stained vaginal discharge|إفرازات مهبلية ملطخة بالدم
+- Signs of shock|علامات الصدمة
+- Dyspareunia|عسر الجماع
+= previa|Classification of bleeding late in pregnancy|تصنيف النزيف المتأخر في الحمل
+- Placenta previa|المشيمة الملتصقة (المنزاحة)
+- Abruptio placenta|انفصال المشيمة
+- Vasa previa|الأوعية الملتصقة (المنزاحة)
+= previa|Signs & symptoms of placenta previa|علامات وأعراض المشيمة المنزاحة
+- Vaginal bleeding bright red, painless, recurrent|نزيف مهبلي أحمر فاتح، غير مؤلم، متكرر
+- Soft, pain-free uterus|رحم ناعم خالٍ من الألم
+- Easy to feel fetus & hear FHR|من السهل الشعور بالجنين وسماع نبضات قلب الجنين
+= true-false-labor|Premonitory signs & symptoms of labor|العلامات والأعراض السابقة للولادة
+- Lightening|انخفاض البطن
+- Increased pressure below|زيادة الضغط في الأسفل
+- Frequency of micturition|تردد التبول
+- False labor pain|ألم المخاض الكاذب
+= abruptio|Types of abruptio placenta|أنواع انفصال المشيمة
+- Revealed: almost all the blood is expelled through the cervix|مكشوف: يتم طرد معظم الدم من خلال عنق الرحم
+- Concealed: almost all the blood is retained inside the uterus|مخفي: يتم الاحتفاظ بمعظم الدم داخل الرحم
+- Combined: some blood is retained inside the uterus and some is expelled through the cervix|مجتمعة: يتم الاحتفاظ ببعض الدم داخل الرحم ويخرج البعض الآخر من خلال عنق الرحم
+= abruptio|Signs & symptoms of abruptio placenta|علامات وأعراض انفصال المشيمة
+- Abdominal pain|ألم في البطن
+- Dark red vaginal bleeding|نزيف مهبلي أحمر غامق
+- Tender uterus|رحم رقيق (مؤلم عند اللمس)
+- Fetal parts hard to feel|يصعب الشعور بأجزاء الجنين
+- No fetal heartbeat detected|لا يُسمع نبض الجنين
+= previa|Grades or degrees of placenta previa|درجات المشيمة المنزاحة
+- Complete (centralis)|كاملة (Centralis)
+- Incomplete (partialis)|غير كاملة (Partialis)
+- Lateralis|جانبية (Lateralis)
+- Marginalis|حافية (Marginalis)
+#p=21
+= antenatal|Functions of mature placenta|وظائف المشيمة الناضجة
+- Developed by 3 months|تتكون المشيمة بالكامل بحلول الشهر الثالث من الحمل
+- Formed from the chorion (fetal part) and the endometrium of the mother (maternal part)|تتكون من الكوريون وهو الجزء الجنيني، ومن بطانة رحم الأم وهي الجزء الأمومي
+- Allows oxygen and nutrients to diffuse into fetal blood from maternal blood without mixing of blood|تسمح بانتقال الأكسجين والمواد الغذائية من دم الأم إلى دم الجنين دون حدوث اختلاط بين الدمين
+- Small and non-polar substances can pass through (e.g., drugs and alcohol)|المواد الصغيرة وغير القطبية يمكنها المرور عبر المشيمة مثل الأدوية والكحول
+- Acts as a protective barrier (most microorganisms cannot cross)|تعمل كحاجز واقٍ حيث إن معظم الكائنات الدقيقة لا تستطيع العبور
+- Stores nutrients|تقوم بتخزين المواد الغذائية
+- Produces hormones necessary to maintain pregnancy|تنتج الهرمونات اللازمة للحفاظ على استمرار الحمل
+= antenatal|Investigations required during the initial prenatal visit|الفحوصات المطلوبة أثناء الزيارة الأولى لمتابعة الحمل
+- Urine analysis for protein, glucose and ketones|تحليل البول للكشف عن البروتين والجلوكوز والكيتونات
+- Stool analysis for ova and parasites|تحليل البراز للكشف عن البويضات والطفيليات
+- Complete blood picture|صورة دم كاملة
+- Screening for sickle cell anemia, thalassemia and hepatitis|فحوصات للكشف عن الأنيميا المنجلية والثلاسيميا والتهاب الكبد
+- Rubella antibody testing|فحص الأجسام المضادة للحصبة الألمانية
+- ABO blood group and Rhesus factor (Rh)|فصيلة الدم ABO وعامل ريسوس Rh
+- Random blood glucose|تحليل سكر الدم العشوائي
+- Venereal disease tests|فحوصات الأمراض المنقولة جنسيًا
+- Toxoplasmosis test|فحص التوكسوبلازما
+- Ultrasound scanning to assess fetal growth and wellbeing|فحص الموجات فوق الصوتية لتقييم نمو الجنين وحالته

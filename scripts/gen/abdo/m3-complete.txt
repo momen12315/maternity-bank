@@ -1,0 +1,133 @@
+#p=41
+= true-false-labor|Premonitory signs & symptoms of labor:|العلامات والأعراض السابقة للولادة:
+- Lightening|انخفاض البطن (الخفة)
+- Increased pressure below|زيادة الضغط في الأسفل
+- Frequency of micturition|تردد التبول
+- False labor pain|ألم المخاض الكاذب
+= labor-factors|True pelvis is divided into:|الحوض الحقيقي ينقسم إلى:
+- The pelvic inlet (pelvic brim)|مدخل الحوض (حافة الحوض)
+- The pelvic cavity (midpelvis)|تجويف الحوض (الوسط)
+- The pelvic outlet|مخرج الحوض
+= true-false-labor|Sure signs & symptoms of labor:|العلامات والأعراض المؤكدة للولادة:
+- True labor pain|ألم المخاض الحقيقي
+- Show is present|وجود إفرازات (Show)
+- Cervical dilatation|توسع عنق الرحم
+= labor-factors|Factors affecting labor (5 Ps):|العوامل المؤثرة في الولادة (5 Ps):
+- Passage: bony pelvis & soft tissue (birth canal)|الممر: الحوض العظمي والأنسجة الرخوة (قناة الولادة)
+- Passenger: fetus & placenta & membranes|الراكب: الجنين والمشيمة والأغشية
+- Power: primary (uterine contraction) & secondary (bearing down)|القوة: الأولية (انقباض الرحم) والثانوية (الضغط/الدفع)
+- Prejudice (place & personnel)|التحيز (المكان والأفراد)
+- Psychological aspect|الجانب النفسي
+#p=42
+= stages-labor|Disadvantages of bearing down during the 1st stage of labor:|مساوئ الضغط (الحزق) أثناء المرحلة الأولى من المخاض:
+- Weakness of pelvic muscles|ضعف عضلات الحوض
+- Genital or cord prolapse|تدلي الأعضاء التناسلية أو الحبل السري
+- Edema of the cervix|وذمة عنق الرحم
+- Placental insufficiency|قصور المشيمة
+- Exhausted mother|إنهاك الأم
+= labor-care|Nursing role for receiving the baby:|دور التمريض لاستقبال الطفل:
+- Warmth|الدفء
+- Care of respiration|العناية بالتنفس
+- Care of the umbilical cord stump|العناية بقصبة الحبل السري
+- Care of the eyes|العناية بالعيون
+- Newborn identification|تعريف المولود
+= labor-care|Contraindications of vaginal examination are:|موانع الفحص المهبلي هي:
+- Antepartum hemorrhage|نزيف ما قبل الولادة
+- Premature rupture of membranes|تمزق الأغشية المبكر
+- Cord prolapse|تدلي الحبل السري
+- Urinary tract infection|التهاب المسالك البولية
+- Previous history of abortion|التاريخ السابق للإجهاض
+- Obstructed labor|الولادة المتعسرة
+= labor-care|Nursing management during the 2nd stage of labor includes the following actions:|إدارة التمريض خلال المرحلة الثانية من المخاض تتضمن الإجراءات التالية:
+- Preparation (place, attendant & mother)|التحضير (المكان، المساعد والأم)
+- Observation: vital signs, uterine contractions, fetal heart rate, fetal decelerations|المراقبة: العلامات الحيوية، انقباضات الرحم، معدل ضربات قلب الجنين، تباطؤ الجنين
+- Assist doctor during delivery|مساعدة الطبيب أثناء الولادة
+- Documentation|التوثيق
+= labor-care|Local examination in the first stage of labor is:|الفحص الموضعي في المرحلة الأولى من المخاض هو:
+- Abdominal examination: assessment of the pattern of contraction (frequency, duration, intensity & interval) and abdominal grips through auscultation, inspection, palpation and auscultation|فحص البطن: تقييم نمط الانقباض (التكرار، المدة، الشدة والفاصل) بالإضافة إلى فحص البطن من خلال السمع والفحص والجس
+= labor-care|Signs of maternal distress:|علامات ضائقة الأم:
+- Flushing of face|احمرار الوجه
+- Excessive respiration|التنفس الزائد
+- Epigastric pain|ألم المعدة
+- Headache|الصداع
+- Elevation of the temperature 38°C|ارتفاع درجة الحرارة إلى 38 درجة مئوية
+- Dark vomiting|القيء الداكن
+- Appearance of ketone bodies in urine|ظهور أجسام كيتونية في البول
+- Elevating pulse rate|زيادة معدل النبض
+= labor-care|Signs & symptoms of ruptured uterus:|علامات وأعراض تمزق الرحم:
+- Internal and/or external blood loss|فقدان دم داخلي و/أو خارجي
+- Abdominal pain|ألم في البطن
+- Tachycardia|تسرع القلب
+- The infant is easily felt through the abdominal wall|يمكن الشعور بالجنين بسهولة من خلال جدار البطن
+= labor-care|List of maternal emergencies:|قائمة الطوارئ للأم:
+- Ruptured uterus|تمزق الرحم
+- Shock|صدمة
+- Septic shock|صدمة إنتانية
+- Neurogenic shock|صدمة عصبية
+- PROM (premature rupture of membranes)|تمزق الأغشية قبل المخاض
+- Shoulder dystocia|عسر ولادة الكتف
+#p=43
+= labor-care|Signs of fetal distress:|علامات الضيق الجنيني:
+- Passage of meconium in cephalic presentation|مرور العقي في الوضعية الرأسية
+- Bradycardia: decreased fetal heart rate less than 120 b/min|بطء القلب: انخفاض معدل ضربات قلب الجنين أقل من 120 نبضة/دقيقة
+- Tachycardia: increased fetal heart rate more than 160 b/min|تسرع القلب: زيادة معدل ضربات قلب الجنين أكثر من 160 نبضة/دقيقة
+- Increased or decreased fetal movement|زيادة أو نقصان حركة الجنين
+- Excessive formation of caput succedaneum|تشكل مفرط للانتفاخ السري (Caput)
+- Excessive formation of moulding|التشكيل المفرط للقولبة
+= labor-factors|Factors affecting bearing down:|عوامل تؤثر على الضغط (الحزق):
+- Maternal condition (fatigue, severe pain)|حالة الأم (تعب، ألم شديد)
+- Fear & anxiety: lead to muscle tension, general fatigue, and increased perception of pain|الخوف والقلق: يؤديان إلى توتر العضلات والتعب العام وزيادة إدراك الألم
+- Childbirth education (labor preparation)|تعليم الولادة (تحضير المخاض)
+- Motivation of childbearing (unwanted pregnancy, intrauterine fetal death)|الدافع للإنجاب (حمل غير مرغوب، وفاة الجنين داخل الرحم)
+= labor-care|Causes of PROM:|أسباب تمزق الأغشية قبل المخاض:
+- Malpresentation|سوء المجيء
+- Possible weak areas in the membranes|مناطق ضعف محتملة في الأغشية
+- Infection|عدوى
+- Incompetent cervix|قصور عنق الرحم
+= labor-care|Fetal emergencies:|حالات الطوارئ الجنينية:
+- Cord prolapse and cord presentation|تدلي الحبل وعرض الحبل
+- Fetal distress|ضائقة جنينية
+= placental-sep|Signs & symptoms of placenta separation:|علامات وأعراض انفصال المشيمة:
+- The uterus becomes smaller, harder, and more globular|يصبح الرحم أصغر وأصلب وأكثر كروية
+- The passage of a gush of blood per vagina|خروج دفعة من الدم عبر المهبل
+- Elongation of the umbilical cord|استطالة الحبل السري
+- Loss of pulsation in the cord|فقدان النبض في الحبل السري
+- A suprapubic bulge appears due to presence of the placenta in the lower uterine segment|ظهور انتفاخ فوق العانة بسبب وجود المشيمة في الجزء السفلي من الرحم
+= labor-care|Causes of uterine rupture:|أسباب تمزق الرحم:
+- Over-distension of the uterus|زيادة انتفاخ الرحم
+- Hypertonic contractions|انقباضات مفرطة التوتر
+- Obstructed labor|الولادة المتعسرة
+- Grand multiparity|تعدد الولادات
+- Abdominal trauma|إصابات في البطن
+- Trauma from obstetric instruments|إصابات بأدوات التوليد
+= labor-care|Nursing role during the 4th stage of labor:|دور التمريض خلال المرحلة الرابعة من المخاض:
+- Observation|الملاحظة
+- Vital signs: assess every 15 minutes in the first hour|العلامات الحيوية: تقييم كل 15 دقيقة في الساعة الأولى
+- Uterus: firmness, height, positioning of uterine fundus|الرحم: صلابة وطول وموضع قاع الرحم
+- Lochia: assess amount, color, and odor|الإفرازات الرحمية: تقييم الكمية واللون والرائحة
+- Perineal and labial areas: observe for hematoma formation|المناطق العجانية والشفوية: مراقبة تشكل الورم الدموي
+#p=44
+= stages-labor|Advantages of bearing down during the 2nd stage of labor:|فوائد الضغط (الحزق) خلال المرحلة الثانية من المخاض:
+- Helps in pushing down the fetus|يساعد في دفع الجنين للأسفل
+- Helps in facilitating descent of the head|يساعد في تسهيل نزول الرأس
+- Aids in cervical dilatation|يساعد في توسيع عنق الرحم
+- Facilitates labor|يساهم في تسهيل المخاض
+- Shortens the 2nd stage of labor|يقلل من مدة المرحلة الثانية من المخاض
+= labor-factors|Abnormal fetal presentations (and their denominators):|المجيئات غير الطبيعية للجنين (ومرجع كل منها):
+- Face presentation: the denominator is the chin (mentum)|المجيء الوجهي: المرجع هو الذقن (Mentum)
+- Brow presentation: the denominator is the frontal bone|المجيء الجبهي: المرجع هو العظم الجبهي
+- Breech presentation: the denominator is the sacrum|المجيء المقعدي: المرجع هو العجز
+- Shoulder presentation: the denominator is the scapula|المجيء الكتفي: المرجع هو لوح الكتف
+= stages-labor|Signs of the second stage of labor:|علامات المرحلة الثانية من الولادة:
+- Full dilatation|الاتساع الكامل
+- Complete effacement of the cervix|الامحاء الكامل لعنق الرحم
+- Strong uterine contractions|انقباضات الرحم القوية
+- Urge to bear down|الرغبة في الدفع
+- Flushing of the face|احمرار الوجه
+= stages-labor|Advantages of the lithotomy position:|مميزات وضع الليثوتومي (وضع الولادة):
+- Helps pushing be more effective|يساعد في جعل الدفع أكثر فعالية
+- It is easy for the woman to rest between contractions without changing her position|يسهل على المرأة الاستراحة بين الانقباضات دون تغيير وضعها
+- FHS is easily heard|يمكن سماع معدل ضربات قلب الجنين بوضوح
+- It is easier to carry out aseptic technique|أسهل في تطبيق التقنية المعقمة
+- No need to change position for the 3rd stage|لا حاجة لتغيير الوضعية في المرحلة الثالثة
+- The attendant has a better view of the woman's facial expression|المساعد لديه رؤية أفضل لتعبيرات وجه المرأة

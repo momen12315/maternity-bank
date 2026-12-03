@@ -1,0 +1,154 @@
+#p=21
+= danger-signs|Danger signs during pregnancy|علامات الخطر خلال الحمل
+- Persistent vomiting|قيء مستمر
+- Severe persistent abdominal pain|ألم بطني شديد مستمر
+- Vaginal bleeding|نزيف مهبلي
+- Vaginal discharge with odor or itching|إفرازات مهبلية مع رائحة أو حكة
+- Chills or fever|قشعريرة أو حمى
+- Marked changes in fetal movements|تغييرات ملحوظة في حركة الجنين
+- Dysuria or burning sensation|عسر البول أو إحساس بالحرق
+- Severe headache|صداع شديد
+- Sudden swelling of face, fingers and feet|تورم مفاجئ في الوجه والأصابع والقدمين
+- Blurring of vision|تشوش في الرؤية
+- Sudden enlargement of the abdomen|تضخم مفاجئ في البطن
+- Premature onset of contractions|بدء مبكر للانقباضات
+- Sudden escape of fluid from the vagina|تسرب مفاجئ للسوائل من المهبل
+- Dysuria, oliguria or anuria|عسر البول، قلة البول، أو انقطاع البول
+#p=22
+= preeclampsia|Complications (prognosis) of preeclampsia: maternal|مضاعفات ارتفاع ضغط الدم الحملي: على الأم
+- Convulsions and coma (eclampsia in 1-2% of cases)|نوبات وغيبوبة (حالة الارتعاج في 1-2% من الحالات)
+- Cerebral hemorrhage|نزيف دماغي
+- Renal failure|فشل كلوي
+- Liver failure|فشل كبدي
+- Abruption of placenta|انفصال المشيمة
+- Residual chronic hypertension in about 1/3 of cases|ارتفاع ضغط الدم المزمن المتبقي في حوالي ثلث الحالات
+- Recurrent preeclampsia in subsequent pregnancies|ارتفاع ضغط الدم الحملي المتكرر في الحمل التالي
+- Retinal detachment|انفصال الشبكية
+- Hemolytic anemia|فقر الدم الانحلالي
+- HELLP syndrome|متلازمة هيلب
+= preeclampsia|Complications of preeclampsia: fetal|مضاعفات ارتفاع ضغط الدم الحملي: على الجنين
+- Intrauterine growth retardation (IUGR)|تأخر نمو الجنين داخل الرحم
+- Intrauterine fetal death|وفاة الجنين داخل الرحم
+- Prematurity and its complications such as respiratory distress, hemorrhage and infection in the newborn|الولادة المبكرة ومضاعفاتها مثل ضيق التنفس والنزيف والعدوى في المولود الجديد
+= preeclampsia|Nursing management of preeclampsia at the hospital may include|إدارة التمريض في المستشفى قد تشمل
+- Provide a quiet environment and rest|توفير بيئة هادئة وراحة
+- Explain plans and provide emotional support|شرح الخطط وتقديم الدعم العاطفي
+- Bed rest in left or right lateral position|الراحة في السرير في وضع جانبي أيسر أو أيمن
+- Close monitoring of the mother and baby|مراقبة دقيقة للأم والطفل
+- Check blood pressure frequently|تحقق من ضغط الدم بشكل متكرر
+- Assess reflexes|تقييم المنعكسات
+- Check hourly output|تحقق من كمية البول كل ساعة
+- Count fetal movement|عد حركة الجنين
+- Dipstick for protein|اختبار وجود البروتين
+- Weigh daily|وزن يومي
+- Give antihypertensive drugs|إعطاء أدوية مضادة لارتفاع ضغط الدم
+- Assess subjective symptoms (e.g., headache, visual disturbance)|تقييم الأعراض الذاتية (مثل الصداع واضطراب الرؤية)
+- Administer anticonvulsant magnesium sulfate|إعطاء دواء مضاد للتشنج (كبريتات المغنيسيوم)
+- Administer sedative diazepam (Valium)|إعطاء مهدئ مثل الديازيبام (فاليوم)
+- Steroid injections (after 24 weeks) to help speed up the development of the baby's lungs|إعطاء حقن الستيرويد (بعد 24 أسبوعًا) للمساعدة في تسريع تطور رئتي الطفل
+- Keep emergency supplies available|الاحتفاظ بمستلزمات الطوارئ متاحة
+= abortion-types|Types of abortion|أنواع الإجهاض
+- Spontaneous abortion|الإجهاض العفوي
+- Threatened abortion|الإجهاض المهدد
+- Missed abortion|الإجهاض الفائت
+- Inevitable abortion|الإجهاض المحتوم
+- Complete abortion|الإجهاض الكامل
+- Incomplete abortion|الإجهاض غير الكامل
+- Habitual abortion|الإجهاض المتكرر
+- Therapeutic abortion|الإجهاض العلاجي
+- Criminal abortion|الإجهاض الإجرامي
+- Septic abortion|الإجهاض الإنتاني
+#p=23
+= abortion-causes|Causes of abortion: fetal|أسباب الإجهاض: الجنين
+- Chromosomal anomalies|تشوهات الكروموسومات
+- Diseases of the fertilized ovum|أمراض البويضة الملقحة
+- Hypoxia|نقص الأكسجة
+= abortion-causes|Causes of abortion: maternal|أسباب الإجهاض: الأم
+- Infections (e.g., influenza, malaria, syphilis, HIV)|العدوى مثل الإنفلونزا والملاريا والزهري وفيروس نقص المناعة البشري
+- Disease (e.g., chronic nephritis, tuberculosis)|الأمراض مثل التهاب الكلية المزمن والسل
+- Drug intake during pregnancy|تناول الأدوية أثناء الحمل
+- Rh and ABO incompatibility|عدم توافق عامل Rh و ABO
+- Incompetent cervix|قصور عنق الرحم
+- Uterine malformation|تشوهات الرحم
+- Acquired uterine defects (e.g., fibroids, adhesions)|عيوب الرحم المكتسبة مثل الورم الليفي الرحمي والالتصاقات
+- Trauma, criminal interference|الصدمة أو التدخل الإجرامي
+- Endocrine disorders (e.g., hypothyroidism, diabetes)|اضطرابات الغدد الصماء مثل قصور الغدة الدرقية والسكري
+= abruptio|Nursing management of abruptio placenta|إدارة التمريض لانفصال المشيمة
+- Continuous observation of the patient's general condition, blood pressure, vital signs, bleeding and signs of shock|المراقبة المستمرة للحالة العامة للمريض وضغط الدم والعلامات الحيوية والنزيف وعلامات الصدمة
+- Continuous observation of fetal condition|المراقبة المستمرة لحالة الجنين
+- Initiate and monitor IV transfusion|البدء والمراقبة المستمرة لنقل السوائل عبر الوريد
+- Administer medications accurately, especially for hypotension and shock if present|إعطاء الأدوية بدقة، خاصة في حالة انخفاض ضغط الدم والصدمة إذا وُجدت
+- Regular urine analysis for proteinuria|تحليل البول المنتظم لاكتشاف البروتينية
+- Assessment and recording of intake and output|تقييم وتسجيل المدخلات والمخرجات
+- Assist in vaginal delivery|المساعدة في الولادة المهبلية
+- Provide pre-operative and post-operative care|توفير الرعاية قبل وبعد الجراحة
+= eclampsia|Complications of eclampsia: maternal|مضاعفات الارتعاج: على الأم
+- Respiratory distress syndrome from aspiration pneumonia, inhalation of blood, saliva and vomit, airway obstruction by the tongue, and pulmonary edema|متلازمة ضيق التنفس بسبب الالتهاب الرئوي الناتج عن الشفط واستنشاق الدم واللعاب والقيء، وانسداد مجرى الهواء بسبب اللسان، والوذمة الرئوية
+- Heart failure|فشل القلب
+- Hypovolemic shock from placental abruption and circulatory collapse postpartum|صدمة نقص حجم الدم الناتجة عن انفصال المشيمة وانهيار الدورة الدموية بعد الولادة
+- Cerebral hemorrhage|نزيف دماغي
+- Acute renal failure|فشل كلوي حاد
+- Liver failure|فشل كبدي
+- HELLP syndrome|متلازمة هيلب
+- Fetal hypoxia may also result|قد ينتج عن ذلك نقص الأكسجين للجنين
+= eclampsia|Complications of eclampsia: fetal|مضاعفات الارتعاج: على الجنين
+- Prenatal mortality about 10-15% due to fetal hypoxia from placental infarctions, premature separation of the placenta by accidental hemorrhage, and maternal hypoxia during convulsion|معدل الوفيات قبل الولادة حوالي 10-15% بسبب نقص أكسجين الجنين نتيجة احتشاءات المشيمة والانفصال المبكر للمشيمة بسبب نزيف عرضي، ونقص أكسجين الأم أثناء النوبة
+- Prematurity and its complications|الولادة المبكرة ومضاعفاتها
+#p=24
+= eclampsia|General measurements and nursing care of a patient with seizures: airway, injury and post-seizure|القياسات العامة والرعاية التمريضية لمريض النوبات: مجرى الهواء ومنع الإصابة وما بعد النوبة
+- Airway: place patient in left lateral decubitus position|مجرى الهواء: ضع المريض في وضع الانبطاح الجانبي الأيسر
+- Airway: suction oral secretions|شفط الإفرازات الفموية
+- Airway: anesthesia at bedside for possible intubation|تخدير بجانب السرير للتهيئة لإمكانية التهوية الاصطناعية
+- Airway: consider oral airway|التفكير في مجرى الهواء الفموي
+- Airway: supplemental oxygen|توفير الأكسجين التكميلي
+- Airway: arterial blood gas monitoring|مراقبة غازات الدم الشرياني
+- Prevent injury: padding on side rails of bed|منع الإصابات: وضع وسائد على حواف السرير
+- Post-seizure: Foley catheter to monitor urinary output|بعد النوبة: قسطرة فولي لمراقبة إنتاج البول
+- Post-seizure: internal fetal monitor (internal scalp electrode)|مراقبة الجنين الداخلية (إلكترود فروة الرأس الداخلي)
+- Post-seizure: consider central venous pressure catheter|التفكير في قسطرة الضغط الوريدي المركزي
+- Post-seizure: fluid administration monitored by CVP|إدارة السوائل مع مراقبة الضغط الوريدي المركزي
+- Post-seizure: continuous hourly monitoring of pulse, temperature, blood pressure, respiration rate, and fluid intake and output|مراقبة كل ساعة للنبض والحرارة والضغط ومعدل التنفس والسوائل المدخلة والمخرجة
+= eclampsia|Medical measurements for a patient with seizures (eclampsia)|القياسات الطبية لمريضة النوبات (الارتعاج)
+- Magnesium sulfate treatment|علاج كبريتات المغنيسيوم
+- Parenteral antihypertensive drugs to prevent cerebral hemorrhage and left ventricular heart failure|أدوية مضادة لارتفاع الضغط عن طريق الوريد لمنع النزيف الدماغي وفشل القلب الأيسر
+- Delivery: eclampsia often precipitates preterm labor; if not in labor within 3-4 hours after the last seizure, induce by Pitocin drip|الولادة: غالبًا ما يؤدي الارتعاج إلى ولادة مبكرة؛ إذا لم يبدأ المخاض خلال 3-4 ساعات من آخر نوبة يُحفّز بمحلول البيتوسين
+- C.S. should not be routine for all eclamptic patients|لا ينبغي أن تكون الولادة القيصرية روتينية لجميع مريضات الارتعاج
+= previa|Nursing management of placenta previa|إدارة التمريض للمشيمة المنزاحة
+- Bed rest and restriction of physical activity for at least 24 hours after admission|الراحة في السرير وتقييد النشاط البدني لمدة 24 ساعة على الأقل بعد الدخول
+- Avoid constipation, enemas, and vaginal and rectal examinations|تجنب الإمساك والحقن الشرجية والفحوصات المهبلية والشرجية
+- Follow strict aseptic technique to avoid infection|اتبع أسلوب التعقيم الصارم لتجنب العدوى
+- Continuous observation of bleeding and signs of shock|الملاحظة المستمرة للنزيف وعلامات الصدمة
+- Listening to FHR every 4 hours|الاستماع إلى نبض قلب الجنين كل 4 ساعات
+- Accurate recording of intake and output|تسجيل دقيق للمدخلات والمخرجات
+- IV fluids and oxygen mask|السوائل الوريدية وقناع الأكسجين
+= abortion-care|Nursing management of inevitable abortion|إدارة التمريض في الإجهاض المحتوم
+- Hospitalization|العلاج في المستشفى
+- Antishock measures|قياس مضاد للصدمات
+- Fluid infusion|ضخ السوائل
+- Blood transfusion if indicated|نقل الدم إذا لزم
+- Oxygen via mask (6-8 L/min)|أكسجين بالقناع (6-8 لتر/دقيقة)
+- Provide warmth|توفير الدفء
+- Administer sedatives (e.g., 10 mg morphine)|إعطاء مهدئ مثل 10 ملغ من المورفين
+- Oxytocin may be administered if no heartbeat is detected to assist in uterine expulsion|قد يُعطى الأوكسيتوسين إذا لم يُكتشف نبض للمساعدة في طرد محتويات الرحم
+- Perform dilation and curettage|يجب إجراء التوسيع والكشط
+#p=25
+= eclampsia|Stages of eclampsia (4 stages)|مراحل تسمم الحمل (4 مراحل)
+- Premonitory stage (1/2 minute): eye rolled up; twitches of the face and hand|المرحلة المبكرة (نصف دقيقة): تلف العين؛ تشنجات في الوجه واليدين
+- Tonic stage (1/2 minute): generalized tonic spasm; cyanosis; tongue may be bitten between the clenched teeth|مرحلة تونية (نصف دقيقة): تشنجات منشط عامة؛ زرقة؛ قد يلدغ اللسان بين الأسنان المشدودة
+- Clonic stage (1-2 minutes): convulsions; tongue may be bitten; face congested and cyanosed; conjunctival congestion|مرحلة كلونية (1-2 دقيقة): تشنجات؛ قد يتم عض اللسان؛ الوجه محتقن ومزرق؛ احتقان الملتحمة
+- Coma: variable duration due to respiratory and metabolic acidosis; deep coma may occur (cerebral hemorrhage); labor usually starts shortly after the fit|غيبوبة: مدة متغيرة بسبب الحماض التنفسي والاستقلابي؛ قد تحدث غيبوبة عميقة (نزيف دماغي)؛ يبدأ المخاض عادة بعد فترة وجيزة من النوبة
+= preeclampsia|Severe preeclampsia is characterized by the following|يتميز تسمم الحمل الشديد بالآتي
+- BP ≥ 160/110 mmHg, plus one or more of the following criteria|ضغط الدم ≥ 160/110 ملم زئبقي، بالإضافة إلى واحد أو أكثر من المعايير التالية
+- Proteinuria > +2 or +3 dipstick (2 g or 5 g / 24 hrs)|بيلة بروتينية > +2 أو +3 بشريط الفحص (2 جم أو 5 جم / 24 ساعة)
+- Serum creatinine ≥ 1.2 mg/dL unless previously elevated|مستوى الكرياتينين في الدم ≥ 1.2 مجم/ديسيلتر ما لم يكن مرتفعًا سابقًا
+- Persistent headache, visual disturbance, and persistent epigastric pain|صداع مستمر، اضطراب في الرؤية، وألم مستمر في الجزء العلوي من البطن
+- Oliguria or anuria|قلة البول أو انقطاع البول
+- Pulmonary edema|وذمة رئوية
+= preeclampsia|In mild preeclampsia, the nurse should instruct the woman about|في حالات تسمم الحمل الخفيف، يجب على الممرضة توجيه المرأة حول
+- Decrease activities and promote bed rest|تقليل الأنشطة وتعزيز الراحة في الفراش
+- Lie in the left lateral position|الاستلقاء في الوضع الجانبي الأيسر
+- Remain quiet and calm; restrict visitors and phone calls|البقاء هادئة ومرتاحة؛ تقييد الزوار والمكالمات الهاتفية
+- Weigh daily at the same time|قياس الوزن يوميًا في نفس الوقت
+- Keep record of fetal movement (kick counts)|الاحتفاظ بسجل لحركات الجنين (عدد الركلات)
+- Check urine for protein|فحص البول للبحث عن البروتين
+- Sedative drugs|الأدوية المهدئة

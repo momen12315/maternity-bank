@@ -1,0 +1,41 @@
+#p=39
+gtp|Para X+O|X = number of deliveries; O = number of abortions.|X = عدد الولادات؛ O = عدد الإجهاضات.
+labor-terms|Normal labor|It is expulsion of a mature viable fetus presenting by vertex through the birth canal spontaneously within a reasonable time without interference and without fetal or maternal complications.|الولادة الطبيعية هي طرد الجنين الناضج القابل للحياة الذي يتقدم رأسه عبر قناة الولادة بشكل تلقائي وفي وقت معقول بدون تدخل وبدون مضاعفات للأم أو الجنين.
+labor-terms|Immature labor|Termination of pregnancy between 20-28 weeks and the fetal weight is 500-1000 gm.|الولادة غير الناضجة هي إنهاء الحمل بين 20-28 أسبوعًا ويكون وزن الجنين 500-1000 جم.
+labor-terms|Premature labor|Termination of pregnancy between 28-38 weeks and fetal weight between 1000-2500 gm.|الولادة المبكرة هي إنهاء الحمل بين 28-38 أسبوعًا ويكون وزن الجنين بين 1000-2500 جم.
+labor-terms|Post maturity|Prolongation of pregnancy 2 weeks or more over the EDD.|ما بعد النضج هو إطالة الحمل أسبوعين أو أكثر بعد تاريخ الولادة المتوقع.
+true-false-labor|Show|It is a blood-stained cervical mucus.|العلامة (Show) هي مخاط عنق الرحم الملطخ بالدم.
+labor-factors|Lie|It is the relationship of the long axis of the fetus to the long axis of the mother; normally longitudinal 99.5% but may be transverse or oblique 0.5%.|الوضع هو علاقة المحور الطولي للجنين بالمحور الطولي للأم، ويكون عادة طوليًا بنسبة 99.5% وقد يكون عرضيًا أو مائلًا بنسبة 0.5%.
+labor-factors|Attitude|It is the relationship of the fetal parts to each other; normally the fetus is in an attitude of general flexion.|الوضعية هي علاقة أجزاء الجنين ببعضها البعض، وعادة يكون الجنين في وضعية انثناء كاملة.
+labor-factors|Presentation|It refers to the first part of the fetus which enters the pelvic brim or inlet and is felt by bimanual examination; it may be cephalic 96%, breech 3.5%, shoulders 0.5%.|المجيء هو الجزء الأول من الجنين الذي يدخل حافة الحوض ويُشعر به بالفحص الثنائي، وقد يكون رأسيًا 96% أو مقعديًا 3.5% أو كتفيًا 0.5%.
+labor-factors|Denominator|It is a landmark of the presenting part by which the position of the fetus is known.|المعلم هو علامة على الجزء المتقدم من الجنين يُعرف بها وضع الجنين.
+labor-factors|Position|It is the relationship of a certain point of the presenting part of the fetus to the back of the mother.|الوضع هو علاقة نقطة معينة من الجزء المتقدم للجنين بظهر الأم.
+labor-terms|Crowning|Distention of the vulva by the largest diameter of the fetal skull bone which does not return after the end of uterine contraction.|التتويج هو توسع الفرج بأكبر قطر لعظام جمجمة الجنين الذي لا يعود بعد انتهاء انقباض الرحم.
+labor-factors|Station|It is the relationship between the presenting part of the fetus and the imaginary line between the two ischial spines of the maternal pelvis.|المستوى هو العلاقة بين الجزء المتقدم من الجنين والخط الوهمي بين شوكتي الورك في حوض الأم.
+labor-factors|Moulding|It is the decrease of the fetal head in size and shape by overlapping of fetal skull bones to pass through the maternal pelvis.|التشكيل هو تقليل حجم وشكل رأس الجنين بتراكب عظام الجمجمة للمرور عبر حوض الأم.
+labor-terms|Effacement|It is the shortening or taking up of the cervical canal.|التمحو هو تقصير أو سحب قناة عنق الرحم.
+#p=40
+true-false-labor|Lightening|It is the descent of the fundal level of the uterus at 32 weeks due to engagement of the fetal head in the maternal pelvis.|الخفة هي نزول مستوى قاع الرحم عند 32 أسبوعًا بسبب انغراس رأس الجنين في حوض الأم.
+labor-factors|Engagement|It is the passage of the biparietal diameter through the pelvic brim.|الانغراس هو مرور القطر الثنائي الجداري عبر حافة الحوض.
+labor-care|Apgar score|It is a newborn observational checklist that includes five parameters (heart rate, respiration, color, muscle tone, and reflexes) and is recorded at 1 minute and 5 minutes after delivery.|درجة أبجار هي قائمة ملاحظة للمولود الجديد تتضمن خمسة معايير (معدل ضربات القلب، التنفس، اللون، توتر العضلات، وردود الفعل) وتُسجل بعد دقيقة و5 دقائق من الولادة.
+labor-care|Partogram|It is a graphic analysis tool to follow the progress of labor and includes all events that occur during labor.|البارتوجرام أداة تحليل رسومية لمتابعة تقدم المخاض وتشمل جميع الأحداث التي تحدث أثناء المخاض.
+labor-care|Caput succedaneum|Accumulation of fluid under the fetal scalp due to compression during labor which resolves normally after one or two days after birth.|الورم الدموي (Caput) هو تجمع السوائل تحت فروة رأس الجنين بسبب الضغط أثناء الولادة ويزول عادة بعد يوم أو يومين من الولادة.
+stages-labor|Frequency|Number of uterine contractions per 10 minutes.|التردد هو عدد انقباضات الرحم في كل 10 دقائق.
+stages-labor|Interval|Period of time between the end of one contraction to the beginning of the next contraction.|الفاصل الزمني هو الفترة بين نهاية انقباض وبداية الانقباض التالي.
+stages-labor|Duration|The length of time a contraction lasts.|المدة هي طول الوقت الذي يستمر فيه الانقباض.
+stages-labor|Intensity|The strength of the uterine contraction (mild - moderate - severe).|الشدة هي قوة انقباض الرحم (خفيف - متوسط - شديد).
+labor-care|Obstetric emergency|Life-threatening medical conditions that occur in pregnancy or during or after labor and delivery.|الطوارئ التوليدية هي حالات طبية تهدد الحياة وتحدث أثناء الحمل أو خلال أو بعد الولادة.
+labor-care|Ruptured uterus|Abrupt tearing of the uterus, either complete or incomplete.|تمزق الرحم هو تمزق مفاجئ للرحم سواء كان كاملًا أو غير كامل.
+labor-care|Shock|It is a generalized physiologic state characterized by a reduction in blood flow to the tissue, resulting in dysfunction of organs and cells.|الصدمة حالة فسيولوجية عامة تتميز بانخفاض تدفق الدم إلى الأنسجة، مما يؤدي إلى خلل في وظائف الأعضاء والخلايا.
+labor-care|PROM (Premature Rupture of Membranes)|It refers to rupture of the membranes 1 hour or more before the onset of labor.|تمزق الأغشية المبكر هو تمزق الأغشية قبل ساعة أو أكثر من بدء المخاض.
+labor-care|Shoulder dystocia|Impaction of the anterior shoulder following delivery of the vertex, or arrest of the baby's shoulder behind the pubic bone.|عسر ولادة الكتف هو انحشار الكتف الأمامي بعد ولادة الرأس أو توقف كتف الطفل خلف عظم العانة.
+antenatal|Chorion|The outer membrane that lies under the capsular decidua and adheres to the uterine wall; it is a thick, opaque, friable membrane derived from the trophoblast.|الكوريون هو الغشاء الخارجي الذي يقع أسفل الساقط الكبسولي ويلتصق بجدار الرحم، وهو غشاء سميك ومعتم وهش مشتق من الأرومة الغاذية.
+antenatal|Amnion|The inner membrane which contains the amniotic fluid; it is a smooth, tough, translucent membrane derived from the inner cell mass.|الأمنيون هو الغشاء الداخلي الذي يحتوي على السائل الأمنيوسي، وهو غشاء أملس وقوي وشفاف مشتق من الكتلة الخلوية الداخلية.
+#p=41
+stages-labor|1st stage (Dilatation)|Begins with true labor pain and ends with full cervical dilatation (10 cm). PG: 16 hrs, MP: 8 hrs.|المرحلة الأولى (الاتساع): تبدأ بألم الولادة الحقيقي وتنتهي بتوسع كامل لعنق الرحم (10 سم). البكرية: 16 ساعة، متعددة الولادات: 8 ساعات.
+stages-labor|2nd stage (Birth)|Begins with full cervical dilatation and ends with complete delivery of the baby. PG: 45 min-1 hour, MP: 15-30 min.|المرحلة الثانية (الولادة): تبدأ مع التوسع الكامل لعنق الرحم وتنتهي بولادة الطفل بالكامل. البكرية: من 45 دقيقة إلى ساعة، متعددة الولادات: من 15 إلى 30 دقيقة.
+stages-labor|3rd stage (Delivery of placenta)|Begins with complete delivery of the baby and ends with complete delivery of the placenta. PG: 10-20 min, MP: 10-20 min.|المرحلة الثالثة (ولادة المشيمة): تبدأ بعد ولادة الطفل وتنتهي بولادة المشيمة بالكامل. البكرية ومتعددة الولادات: 10-20 دقيقة.
+stages-labor|4th stage (Recovery)|It is the first 2-4 hours immediately after delivery of the placenta.|المرحلة الرابعة (الاستشفاء): هي أول ساعتين إلى أربع ساعات بعد ولادة المشيمة مباشرة.
+labor-care|Cord prolapse|It is descent of the cord into the vagina in front of the presenting part after ROM.|هبوط الحبل السري هو نزول الحبل السري إلى المهبل أمام الجزء المتقدم من الجنين بعد تمزق الأغشية.
+labor-care|Cord presentation|It is descent of the cord in front of the presenting part before ROM, while membranes are intact.|تقدم الحبل السري هو نزول الحبل السري أمام الجزء المتقدم من الجنين قبل تمزق الأغشية.
+labor-care|Occult prolapse|The cord is beside the presenting part.|الهبوط الخفي للحبل السري: يكون الحبل السري بجانب الجزء المتقدم من الجنين.

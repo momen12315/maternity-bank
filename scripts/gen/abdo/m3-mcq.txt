@@ -1,0 +1,217 @@
+#p=54
+@true-false-labor|b|Premonitory signs and symptoms of labor include all the following except:|تشمل العلامات السابقة للولادة جميع ما يلي باستثناء:
+- Lightening|نزول الجنين
+- Show|ظهور الإفراز الدموي
+- Frequency of micturition|تكرار التبول
+- False labor pain|ألم الولادة الكاذب
+@labor-factors|d|Several factors affect labor; which of the following refers to the Passenger?|تؤثر عدة عوامل على الولادة؛ أي مما يلي يشير إلى الراكب؟
+- Placenta|المشيمة
+- Membranes|الأغشية
+- Fetus|الجنين
+- All the above|جميع ما سبق
+@placental-sep|d|The Schultze method of placental separation includes:|تشمل طريقة شولتز لفصل المشيمة:
+- Less liability for bleeding|أقل احتمال للنزيف
+- Retention of membranes|احتباس الأغشية
+- Separation starts at the center|يبدأ الانفصال من المركز
+- A & C|أ و ج
+@true-false-labor|c|True labor pain is characterized by all the following except:|يتميز ألم الولادة الحقيقي بجميع ما يلي باستثناء:
+- Increase in frequency, duration, intensity|زيادة في التردد والمدة والشدة
+- Spasmodic colicky pain in back and abdomen|ألم تشنجي في الظهر والبطن
+- Not productive|غير فعال
+@placental-sep|b|Signs of placental expulsion include all the following except:|تشمل علامات طرد المشيمة جميع ما يلي باستثناء:
+- Lengthening of the umbilical cord|طول الحبل السري
+- Rupture of amniotic membranes|تمزق الأغشية الأمنيوسية
+- Sudden gush of blood from the vagina|تدفق مفاجئ للدم من المهبل
+@stages-labor|a|During the fourth stage of labor, the woman should be assessed carefully for:|خلال المرحلة الرابعة من الولادة يجب تقييم المرأة بعناية للبحث عن:
+- Uterine atony|ارتخاء الرحم
+- Complete cervical dilatation|توسع عنق الرحم الكامل
+- Placenta expulsion|طرد المشيمة
+- Umbilical cord prolapse|تدلي الحبل السري
+@labor-terms|b|Effacement is the process by which the cervix is:|الامحاء هو العملية التي يصبح بها عنق الرحم:
+- Opened to the widest diameters|مفتوحًا إلى أوسع أقطاره
+- Shortened & taken up (the cervical canal)|قصيرًا ومُستوعبًا (قناة عنق الرحم)
+- Forced to move into the upper vagina|مجبرًا على الانتقال إلى أعلى المهبل
+#p=55
+@true-false-labor|a|Signs and symptoms of the onset of labor are:|علامات وأعراض بداية المخاض هي:
+- True uterine contractions, show, and cervical dilatation|تقلصات رحمية حقيقية، وظهور الإفراز، وتوسع عنق الرحم
+- False labor pain, show, and quickening|ألم ولادة كاذب، وظهور الإفراز، وحركة الجنين
+- Descent of the head, heartburn, and broken waters|نزول الرأس، حرقة المعدة، ونزول المياه
+@true-false-labor|d|True labor is characterized by:|يتميز المخاض الحقيقي بـ:
+- Not relieved by analgesics|لا يخف بالمسكنات
+- Regular|منتظم
+- Dilatation of the cervix|توسع عنق الرحم
+- All of the above|جميع ما سبق
+@placental-sep|a|The umbilical cord contains:|يحتوي الحبل السري على:
+- Two arteries and one vein|شريانين ووريد واحد
+- Two veins and one artery|وريدين وشريان واحد
+- One artery and one vein|شريان واحد ووريد واحد
+- Two arteries and two veins|شريانين ووريدين
+@labor-factors|b|The relationship of the fetal parts to each other is called:|تسمى علاقة أجزاء الجنين ببعضها البعض:
+- Position|الوضع
+- Attitude|الوضعية (Attitude)
+- Effacement|الامحاء
+@labor-care|d|What do you mean by fetal macrosomia?|ماذا يُقصد بتضخم حجم الجنين؟
+- Birth weight less than 1.5 kg|وزن المولود أقل من 1.5 كجم
+- Large size head of a newborn|رأس كبير الحجم لحديث الولادة
+- Fetal distress|ضائقة جنينية
+- Birth weight more than 4.5 kg|وزن المولود أكثر من 4.5 كجم
+@labor-care|c|The most common abnormality in the baby of a diabetic mother is:|أكثر تشوه شائع في طفل الأم المصابة بالسكري هو:
+- Neural tube defect|عيب في الأنبوب العصبي
+- Renal defect|عيب كلوي
+- Cardiac anomaly|تشوه قلبي
+- Limb defect|عيب في الأطراف
+@labor-care|b|The color of amniotic fluid in severe fetal distress is:|لون السائل الأمنيوسي في الضائقة الجنينية الشديدة هو:
+- Clear pale straw color|لون صافٍ أصفر باهت
+- Dark green color|لون أخضر غامق
+- Yellow color|لون أصفر
+- None|لا شيء مما سبق
+@labor-care|d|All are signs of maternal distress except:|كلها علامات ضيق الأم ما عدا:
+- Dehydration|الجفاف
+- Elevated respiratory rate|زيادة معدل التنفس
+- Increased heart rate|زيادة معدل ضربات القلب
+- Anaemia|فقر الدم
+@labor-factors|b|Factors involved in labor related to the passenger include:|العوامل المرتبطة بالولادة والمتعلقة بالراكب تشمل:
+- Bony pelvis|الحوض العظمي
+- Fetus|الجنين
+- Bearing down|الحزق
+- None of them|لا شيء مما سبق
+@antenatal|a|Excessive hunger means:|الجوع الشديد يعني:
+- Polyphagia|فرط الأكل
+- Polydipsia|فرط العطش
+@antenatal|a|Protein is transferred across the placenta as:|يتم نقل البروتين عبر المشيمة على شكل:
+- Amino acids|أحماض أمينية
+- Fatty acids|أحماض دهنية
+@antenatal|a|Amniotic fluid more than 1500 ml is called:|السائل الأمنيوسي أكثر من 1500 مل يسمى:
+- Polyhydramnios|زيادة السائل
+- Oligohydramnios|قلة السائل
+@placental-sep|a|The length of the umbilical cord is:|طول الحبل السري هو:
+- 50 cm|50 سم
+- 70 cm|70 سم
+@stages-labor|a|In the fourth stage of labor the uterus is:|في المرحلة الرابعة من الولادة يكون الرحم:
+- Firm|متماسك
+- Boggy|رخو
+@gtp|a|Gravida means:|Gravida تعني:
+- Pregnancy|الحمل
+- Labor|المخاض
+@antenatal|b|The thick outer fetal membrane is called:|الغشاء الجنيني الخارجي السميك يسمى:
+- Amnion|الأمنيون
+- Chorion|الكوريون
+- Decidua|الغشاء الساقط
+@danger-signs|c|All high-risk factors affect pregnancy except:|جميع عوامل الخطورة تؤثر على الحمل ما عدا:
+- Genetics|العوامل الوراثية
+- Advanced age|تقدم العمر
+- Flu|الإنفلونزا
+#p=56
+@labor-terms|a|Normal labor is called:|الولادة الطبيعية تسمى:
+- Eutocia|ولادة طبيعية (Eutocia)
+- Apnea|توقف التنفس
+- Euphoria|النشوة
+@labor-factors|c|The relationship of the presenting part and the ischial spines of the maternal pelvis is called:|العلاقة بين الجزء المتقدم من الجنين وشوكتي حوض الأم تسمى:
+- Position|الوضع
+- Attitude|الوضعية
+- Station|المستوى
+- Effacement|الامحاء
+@stages-labor|b|Bearing down should be encouraged during:|يجب تشجيع الدفع أثناء:
+- First stage|المرحلة الأولى
+- Second stage|المرحلة الثانية
+- Third stage|المرحلة الثالثة
+- Fourth stage|المرحلة الرابعة
+@labor-care|a|During the 1st stage of labor the nurse should help the woman to assume any of the following positions except:|خلال المرحلة الأولى من المخاض يجب على الممرضة مساعدة المرأة في اتخاذ أي من الأوضاع التالية ما عدا:
+- Dorsal|وضع الاستلقاء على الظهر
+- Lateral|الوضع الجانبي
+- Semi-sitting|وضع شبه الجلوس
+- Sitting|وضع الجلوس
+? Another page of the same bank says supine and sitting positions should both be avoided; the keyed answer here is dorsal (supine).|في صفحة تانية من نفس البنك مكتوب إن وضع الاستلقاء والجلوس الاتنين يتجنبوا؛ الإجابة المعتمدة هنا الاستلقاء على الظهر.
+@stages-labor|d|The active phase of labor is characterized by:|تتميز المرحلة النشطة من المخاض بـ:
+- Contractions lasting > 40 seconds|انقباضات تستمر أكثر من 40 ثانية
+- Contractions coming every 3-5 minutes|انقباضات تحدث كل 3-5 دقائق
+- Cervical dilatation (4-10 cm)|اتساع عنق الرحم من 4 إلى 10 سم
+- All of the above|كل ما سبق
+@labor-care|c|Abdominal examination is essential during the 1st stage of labor for the following except:|الفحص البطني ضروري أثناء المرحلة الأولى من المخاض من أجل ما يلي ما عدا:
+- Palpation of the abdomen|جس البطن
+- Inspection of the contour of the abdomen|فحص شكل البطن
+- Evaluation of pelvic capacity|تقييم سعة الحوض
+- Auscultation of the FHS|سماع دقات قلب الجنين
+@stages-labor|d|The duration of uterine contractions should be timed from the:|يجب حساب مدة انقباضات الرحم من:
+- End of a contraction to the beginning of the next contraction|نهاية انقباض إلى بداية الانقباض التالي
+- Beginning of a contraction to the beginning of the next contraction|بداية انقباض إلى بداية الانقباض التالي
+- End of a contraction to the end of the next contraction|نهاية انقباض إلى نهاية الانقباض التالي
+- Beginning of a contraction to the end of that contraction|بداية الانقباض إلى نهايته
+@stages-labor|b|The beginning of the 2nd stage of labor can be recognized by the woman's desire to:|يتم التعرف على بداية المرحلة الثانية من المخاض برغبة المرأة في:
+- Relax during contractions|الاسترخاء أثناء الانقباضات
+- Push (bear down) during contractions|الدفع أثناء الانقباضات
+- Pant during contractions|اللهاث أثناء الانقباضات
+- Urinate during contractions|التبول أثناء الانقباضات
+@labor-care|c|Over-distension of the bladder of a woman during the 1st stage of labor can lead to:|تمدد المثانة المفرط أثناء المرحلة الأولى من المخاض يمكن أن يؤدي إلى:
+- Ruptured uterus|تمزق الرحم
+- Cord prolapse|انزلاق الحبل السري
+- Inhibited uterine contractions|تثبيط انقباضات الرحم
+- Rupture of the membranes|تمزق الأغشية
+#p=57
+@labor-factors|a|During labor, station zero (0) means:|أثناء المخاض المحطة صفر تعني:
+- The presenting part is at the level of the 2 ischial spines|الجزء المتقدم للجنين عند مستوى الشوكتين الإسكيتين
+- The presenting part is still high and not engaged|الجزء المتقدم لا يزال عاليًا ولم ينغرس بعد
+- The presenting part is above the level of the ischial spines by 2 fingers|الجزء المتقدم أعلى من مستوى الشوكة الإسكية بإصبعين
+- The presenting part is below the level of the ischial spines by 2 fingers|الجزء المتقدم أسفل مستوى الشوكة الإسكية بإصبعين
+@labor-factors|c|The part of the pelvis that is most involved with childbirth is the:|الجزء من الحوض الأكثر مشاركة في عملية الولادة هو:
+- Ischial spines|الشوكات الإسكية
+- Sacrum|العجز
+- True pelvis|الحوض الحقيقي
+- False pelvis|الحوض الكاذب
+@labor-factors|b|Descent of the fetal head into the true pelvis is called:|نزول رأس الجنين إلى الحوض الحقيقي يسمى:
+- Effacement|الامحاء
+- Engagement|الانغراس
+- Station|المستوى
+- Presentation|المجيء
+@stages-labor|c|During the 4th stage of labor, the woman should be assessed carefully for:|خلال المرحلة الرابعة من المخاض يجب فحص المرأة بعناية من أجل:
+- Signs of placental separation|علامات انفصال المشيمة
+- Rupture of membranes|تمزق الأغشية
+- Uterine atony|ارتخاء الرحم
+- Cervical dilatation|اتساع عنق الرحم
+@labor-factors|a|The fetal disposition that can affect the process of labor includes the following except:|وضعية الجنين التي يمكن أن تؤثر في عملية المخاض تشمل ما يلي ما عدا:
+- Power|قوة الانقباضات
+- Lie|وضع الجنين
+- Presentation|مجيء الجنين
+- Position|وضعية الجنين داخل الرحم
+@labor-factors|c|The true pelvis is composed of all of the following except:|يتكون الحوض الحقيقي من كل ما يلي ما عدا:
+- Inlet (pelvic brim)|مدخل الحوض
+- Outlet|مخرج الحوض
+- False pelvis|الحوض الكاذب
+- Cavity (midpelvis)|تجويف الحوض (المنتصف)
+@labor-care|d|Causes of premature rupture of membranes are:|أسباب تمزق الأغشية المبكر هي:
+- Malpresentation|وضع غير طبيعي للجنين
+- Infection|العدوى
+- Incompetent cervix|عنق رحم غير كفء
+- All of the above|كل ما سبق
+@labor-terms|c|The term pre-term or premature labor refers to termination of pregnancy between:|مصطلح الولادة المبكرة يشير إلى انتهاء الحمل بين:
+- Before 20 weeks|قبل 20 أسبوعًا
+- 20-28 weeks|من 20 إلى 28 أسبوعًا
+- 28-38 weeks|من 28 إلى 38 أسبوعًا
+- More than 42 weeks|أكثر من 42 أسبوعًا
+! b|The scan underlines (b) 20-28 weeks, but that is immature labor; the same bank defines premature labor as 28-38 weeks.|الورق معلم على (ب) 20-28 أسبوع، بس دي الولادة غير الناضجة؛ ونفس البنك معرّف الولادة المبكرة إنها 28-38 أسبوع.
+@placental-sep|a|Which method of placental separation is described as the placenta separating from the center first?|أي طريقة من طرق انفصال المشيمة تتميز بانفصال المشيمة من المركز أولًا؟
+- Schultze method|طريقة شولتز
+- Duncan's method|طريقة دنكان
+- Expulsion method|طريقة الطرد
+- Cord traction method|طريقة شد الحبل السري
+#p=58
+@labor-care|b|The golden rules of obstetric emergencies include all the following except:|القواعد الذهبية لطوارئ التوليد تشمل كل ما يلي ما عدا:
+- Team work|العمل الجماعي
+- Evaluate for episiotomy|التقييم لعمل شق العجان
+- Call for assistance|طلب المساعدة
+- Needs and patient's rights must be maintained|يجب الحفاظ على احتياجات وحقوق المريضة
+@true-false-labor|b|False labor pain is called:|ألم الولادة الكاذب يسمى:
+- Palmar|بالمر
+- Braxton Hicks|براكستون هيكس
+- True contraction|انقباض حقيقي
+- Chloasma|كلف الحمل
+@stages-labor|b|During the active phase of the first stage, contractions come every:|أثناء المرحلة النشطة من المرحلة الأولى تأتي الانقباضات كل:
+- 10-15 minutes|10-15 دقيقة
+- 3-5 minutes|3-5 دقائق
+- 30 minutes|30 دقيقة
+- 2-3 minutes|2-3 دقائق
+@labor-factors|b|The bony pelvis is divided into:|الحوض العظمي ينقسم إلى:
+- True labor pain and false labor pain|ألم ولادة حقيقي وكاذب
+- True pelvis & false pelvis|الحوض الحقيقي والحوض الكاذب
+- Inlet, cavity & outlet|مدخل وتجويف ومخرج
+- Passage|الممر

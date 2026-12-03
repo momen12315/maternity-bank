@@ -1,6 +1,6 @@
 import { LessonName } from '../components/LessonName';
 import { Link, useSearchParams } from 'react-router-dom';
-import { byId, byLesson, items, lessons, searchIndex } from '../bank';
+import { abdoLessons, byId, byLesson, items, lessons, mainLessons, searchIndex } from '../bank';
 import { kind } from '../i18n';
 import { types } from '../types';
 import { BankTopBar } from '../components/BankChrome';
@@ -64,7 +64,7 @@ function ContinueCard() {
   );
 }
 
-function LessonList() {
+function LessonList({ list, id, title, intro, group }: { list: typeof lessons; id: string; title: string; intro?: string; group?: string }) {
   const { state } = useBank();
   const number = useNumber();
   const seen = (uid: string) => {
@@ -72,10 +72,16 @@ function LessonList() {
     return !!(entry?.seen || entry?.ok || entry?.bad);
   };
   return (
-    <section className="card catalog" aria-labelledby="catalog-heading">
-      <h2 id="catalog-heading" className="catalog-heading"><span className="tile-icon"><Icon name="book"/></span>الدروس</h2>
+    <section className={'card catalog' + (group ? ' catalog-' + group : '')} aria-labelledby={id}>
+      <h2 id={id} className="catalog-heading"><span className="tile-icon"><Icon name="book"/></span>{title}</h2>
+      {intro && (
+        <div className="catalog-intro">
+          <p>{intro}</p>
+          {group && <Link className="button primary" to={'/quiz?group=' + group}><Icon name="play"/>كويز على البنك كله</Link>}
+        </div>
+      )}
       <div className="topic-list">
-        {lessons.map((lesson) => {
+        {list.map((lesson) => {
           const done = lesson.items.filter((item) => seen(item.uid)).length;
           return (
             <article className="topic-card" key={lesson.id}>
@@ -140,6 +146,7 @@ export function Catalog({ home = false }: { home?: boolean }) {
   const [params, setParams] = useSearchParams();
   const query = params.get('q') ?? '';
   const term = searchKey(query);
+  const number = useNumber();
   return (
     <>
       <BankTopBar query={query} onQuery={(value) => setParams(value ? { q: value } : {}, { replace: true })} />
@@ -149,7 +156,14 @@ export function Catalog({ home = false }: { home?: boolean }) {
         <>
           {home ? <BankHero/> : <div className="page-head"><h1>مذاكرة</h1></div>}
           <ContinueCard/>
-          <LessonList/>
+          <LessonList list={mainLessons} id="catalog-heading" title="الدروس" />
+          <LessonList
+            list={abdoLessons}
+            id="abdo-heading"
+            title="بنك عبده السس"
+            group="abdo"
+            intro={'بنك منفصل (موديول 2 و3) متفرغ سؤال سؤال من ورق عبده السس: ' + number(abdoLessons.reduce((n, l) => n + l.items.length, 0)) + ' سؤال بالإنجليزي مع الترجمة.'}
+          />
         </>
       )}
     </>

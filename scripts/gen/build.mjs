@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import * as a from './ch2a.mjs';
 import * as b from './ch2b.mjs';
 import * as c from './ch3.mjs';
+import { sections as abdo } from './abdo.mjs';
 
 const S = [
   ['ch2', 'terms', 'A. Write the scientific term', 'أ. اكتب المصطلح العلمي', a.terms, '1'],
@@ -30,13 +31,20 @@ S.forEach(([g, k, t, ar, items, pages], i) => {
   fs.writeFileSync('data/' + file, JSON.stringify({ id, items }, null, 1).replace(/\n\s*/g, (m) => (m.includes('\n') ? '' : m)) + '\n');
   lessons.push({ id, group: g, title: (g === 'ch2' ? 'Ch2 · ' : 'Ch3 · ') + t, titleAr: (g === 'ch2' ? 'باب 2 · ' : 'باب 3 · ') + ar, pages, file });
 });
+abdo.forEach(([id, title, titleAr, descAr, items], i) => {
+  const file = `lessons/${String(S.length + i + 1).padStart(2, '0')}-${id}.json`;
+  fs.writeFileSync('data/' + file, JSON.stringify({ id, items }, null, 1).replace(/\n\s*/g, (m) => (m.includes('\n') ? '' : m)) + '\n');
+  const ps = items.map((it) => it.p);
+  lessons.push({ id, group: 'abdo', title, titleAr, descAr, pages: Math.min(...ps) === Math.max(...ps) ? String(ps[0]) : Math.min(...ps) + '-' + Math.max(...ps), file });
+});
 fs.writeFileSync('data/lessons.json', JSON.stringify({
   version: 1,
   bank: { title: 'Maternity & Gynecological Nursing Question Bank (Chapters 2 & 3)', titleAr: 'بنك أسئلة تمريض النساء والتوليد (الباب الثاني والثالث)' },
   groups: [
     { id: 'ch2', title: 'Chapter 2 - Normal & abnormal pregnancy', titleAr: 'الباب الثاني - الحمل الطبيعي وغير الطبيعي' },
     { id: 'ch3', title: 'Chapter 3 - Childbirth', titleAr: 'الباب الثالث - الولادة' },
+    { id: 'abdo', title: 'Abdo elsos bank (Modules 2 & 3)', titleAr: 'بنك عبده السس' },
   ],
   lessons,
 }, null, 2));
-console.log(S.map((s) => s[4].length).reduce((x, y) => x + y), 'items');
+console.log(S.map((s) => s[4].length).reduce((x, y) => x + y), 'items +', abdo.reduce((x, s) => x + s[4].length, 0), 'abdo items');

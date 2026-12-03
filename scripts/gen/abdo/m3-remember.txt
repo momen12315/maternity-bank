@@ -1,0 +1,52 @@
+#p=58
+labor-factors|The passage is composed of the mother's bony pelvis and the soft tissues of the uterus, cervix, vagina, and perineum.|يتكون ممر الولادة من الحوض العظمي للأم والأنسجة الرخوة للرحم وعنق الرحم والمهبل والعجان.
+labor-factors|The pelvic inlet separates the false pelvis above from the true pelvis below.|يفصل مدخل الحوض بين الحوض الكاذب في الأعلى والحوض الحقيقي في الأسفل.
+labor-factors|The pelvic inlet is heart-shaped and is bounded by the sacrum posteriorly, the linea terminalis laterally, and the symphysis pubis anteriorly.|مدخل الحوض على شكل قلب ويحده العجز من الخلف، والخط النهائي من الجانبين، والارتفاق العاني من الأمام.
+labor-factors|The passenger includes the fetus, placenta, and membranes.|يشمل الراكب الجنين والمشيمة والأغشية.
+placental-sep|The placenta is a round, flat mass about 20 cm in diameter and 2.5 cm thick at its center.|المشيمة كتلة مستديرة ومسطحة يبلغ قطرها حوالي 20 سم وسمكها حوالي 2.5 سم في المنتصف.
+placental-sep|The placenta weighs about one-eighth of the infant's weight at term.|تزن المشيمة حوالي ثُمن وزن الطفل عند اكتمال الحمل.|Most textbooks give about one-sixth of the infant's weight; the bank prints one-eighth.|أغلب الكتب بتقول حوالي سُدس وزن الطفل؛ البنك كاتب ثُمن.
+placental-sep|The placenta consists of 15-20 lobes and has two surfaces.|تتكون المشيمة من 15-20 فصًا ولها سطحان.
+placental-sep|The maternal surface of the placenta is dark red in color.|السطح الأمومي للمشيمة لونه أحمر داكن.
+placental-sep|The fetal surface of the placenta has a white, shiny appearance.|السطح الجنيني للمشيمة له مظهر أبيض لامع.
+placental-sep|The umbilical cord extends from the fetus to the placenta and contains two umbilical arteries and one vein.|يمتد الحبل السري من الجنين إلى المشيمة ويحتوي على شريانين سريين ووريد واحد.
+#p=59
+labor-factors|The fetal skull includes two parietal bones, two temporal bones, two frontal bones, and one occipital bone.|تتكون جمجمة الجنين من عظمتين جداريتين وعظمتين صدغيتين وعظمتين جبهيتين وعظمة قذالية واحدة.
+labor-factors|The anterior fontanel is diamond-shaped, measures about 3 × 2 cm, and closes by 12-18 months after birth.|اليافوخ الأمامي على شكل ماسة، ويبلغ حجمه حوالي 3 × 2 سم، ويُغلق خلال 12-18 شهرًا بعد الولادة.
+labor-factors|The posterior fontanel is triangular in shape, measures about 1 × 2 cm, and is closed at full term.|اليافوخ الخلفي مثلث الشكل، ويبلغ حجمه حوالي 1 × 2 سم، ويكون مغلقًا عند اكتمال الحمل.
+stages-labor|The normal frequency of uterine contractions is 3-5 contractions per 10 minutes.|المعدل الطبيعي لتكرار انقباضات الرحم هو 3-5 انقباضات كل 10 دقائق.
+stages-labor|The normal duration of a uterine contraction should not exceed 90 seconds.|يجب ألا تتجاوز المدة الطبيعية لانقباض الرحم 90 ثانية.
+stages-labor|The normal interval between uterine contractions should not be less than 60 seconds.|يجب ألا تقل الفترة الطبيعية بين انقباضات الرحم عن 60 ثانية.
+stages-labor|The first stage of labor consists of latent and active phases.|تتكون المرحلة الأولى من المخاض من المرحلة الكامنة والمرحلة النشطة.
+stages-labor|The latent phase of the first stage of labor extends from 0 to 3 cm of cervical dilatation.|تمتد المرحلة الكامنة من المرحلة الأولى للمخاض من 0 إلى 3 سم من اتساع عنق الرحم.
+stages-labor|The active phase of the first stage of labor extends from 4 to 10 cm of cervical dilatation.|تمتد المرحلة النشطة من المرحلة الأولى للمخاض من 4 إلى 10 سم من اتساع عنق الرحم.
+stages-labor|The normal rate of cervical dilatation during the active phase is 1.2 cm/hour in primigravida and 1.5 cm/hour in multigravida.|المعدل الطبيعي لاتساع عنق الرحم خلال المرحلة النشطة هو 1.2 سم/ساعة في البكرية و1.5 سم/ساعة في متعددة الحمل.
+stages-labor|The fourth stage of labor is the immediate postpartum period and lasts for the first 2-4 hours after delivery of the placenta.|المرحلة الرابعة من المخاض هي فترة ما بعد الولادة مباشرة وتستمر خلال أول 2-4 ساعات بعد ولادة المشيمة.
+labor-care|The nurse should regularly assess and record the parturient woman's vital signs during labor.|يجب على الممرضة تقييم وتسجيل العلامات الحيوية للمرأة أثناء المخاض بانتظام.
+labor-care|Fetal heart rate should be assessed every 2 hours during the latent phase and every 30 minutes during the active phase.|يجب تقييم معدل ضربات قلب الجنين كل ساعتين أثناء المرحلة الكامنة وكل 30 دقيقة أثناء المرحلة النشطة.
+labor-care|The nurse should assess the woman's weight and height and check for edema and varicose veins.|يجب على الممرضة تقييم وزن المرأة وطولها والتحقق من وجود الوذمة والدوالي.
+labor-care|Ambulation and appropriate maternal positioning help reduce discomfort and assist the labor process.|يساعد المشي واتخاذ وضعية مناسبة للأم على تقليل الانزعاج والمساعدة في عملية المخاض.
+labor-care|Frequent changes in maternal position during labor may include sitting, walking, kneeling, standing, lying down, hands-and-knees position, and using a birthing ball.|قد تشمل التغييرات المتكررة في وضعية الأم أثناء المخاض الجلوس والمشي والركوع والوقوف والاستلقاء ووضع اليدين والركبتين واستخدام كرة الولادة.
+labor-care|Supine and sitting positions should be avoided because they may interfere with placental blood flow and fetal oxygenation.|يجب تجنب وضعيتي الاستلقاء على الظهر والجلوس لأنهما قد تعيقان تدفق الدم إلى المشيمة وبالتالي تؤثران على أكسجة الجنين.
+labor-care|The nurse should encourage the woman to void every 2 hours because a distended bladder may interfere with fetal descent and uterine contractions.|يجب على الممرضة تشجيع المرأة على التبول كل ساعتين لأن امتلاء المثانة قد يعيق نزول الجنين وانقباضات الرحم.
+#p=60
+labor-care|Fetal bradycardia is a heart rate below 100 beats/minute, while fetal tachycardia is a heart rate above 160 beats/minute.|بطء قلب الجنين هو انخفاض معدل ضربات القلب إلى أقل من 100 ضربة/دقيقة، بينما تسارع قلب الجنين هو زيادة معدل ضربات القلب إلى أكثر من 160 ضربة/دقيقة.|Elsewhere this bank (signs of fetal distress) uses below 120 beats/minute for bradycardia.|في مكان تاني في نفس البنك (علامات ضائقة الجنين) بطء القلب أقل من 120 ضربة/دقيقة.
+stages-labor|During the second stage of labor, the mother should be encouraged to bear down with each uterine contraction and relax after each contraction.|خلال المرحلة الثانية من المخاض يجب تشجيع الأم على الدفع مع كل انقباض رحمي والاسترخاء بعد كل انقباض.
+labor-care|During delivery of the head, supporting the perineum helps decrease the incidence of perineal laceration.|أثناء ولادة الرأس، يساعد دعم العجان على تقليل حدوث تمزقات العجان.
+labor-care|After the fetal head emerges, the nurse should check whether the umbilical cord is wrapped around the fetal neck.|بعد خروج رأس الجنين يجب على الممرضة التحقق مما إذا كان الحبل السري ملتفًا حول رقبة الجنين.
+labor-care|The Apgar score assesses five parameters: heart rate, respiration, color, muscle tone, and reflexes.|تقيس درجة أبجار خمسة معايير: معدل ضربات القلب، والتنفس، واللون، وتوتر العضلات، وردود الأفعال.
+labor-care|The Apgar score is recorded at 1 minute and 5 minutes after delivery.|تُسجل درجة أبجار بعد دقيقة واحدة و5 دقائق من الولادة.
+labor-care|The umbilical cord is ligated with two silk ligatures or plastic clamps at 2 and 3 cm from the umbilicus.|يُربط الحبل السري برباطين من الحرير أو مشبكين بلاستيكيين على بُعد 2 و3 سم من السرة.
+labor-care|Penicillin or tetracycline eye drops are used to prevent eye infection in the newborn.|تُستخدم قطرات البنسلين أو التتراسيكلين للوقاية من عدوى العين لدى المولود الجديد.
+placental-sep|The umbilical cord should be examined to ensure that it contains two arteries and one vein.|يجب فحص الحبل السري للتأكد من احتوائه على شريانين ووريد واحد.
+labor-care|An oxytocic drug may be administered after placental delivery to prevent postpartum hemorrhage.|يمكن إعطاء دواء محفز لانقباض الرحم بعد ولادة المشيمة للوقاية من نزيف ما بعد الولادة.
+labor-care|Normal blood loss after placental delivery is estimated at about 200-600 mL.|يُقدر فقدان الدم الطبيعي بعد ولادة المشيمة بحوالي 200-600 مل.
+labor-care|If the uterine fundus is firm, massage is not needed; if it is soft or boggy, it should be massaged every 15 minutes until it becomes firm.|إذا كان قاع الرحم صلبًا فلا حاجة للتدليك، أما إذا كان لينًا أو رخوًا فيجب تدليكه كل 15 دقيقة حتى يصبح صلبًا.
+labor-care|The uterine fundus should be firm, in the midline, and below the umbilicus.|يجب أن يكون قاع الرحم صلبًا وفي خط المنتصف وأسفل السرة.
+labor-care|Severe perineal pain may indicate hematoma formation.|قد يشير الألم الشديد في العجان إلى تكوّن ورم دموي.
+eclampsia|Severe headache and hyperreflexia may precede eclampsia.|قد يسبق الصداع الشديد وفرط المنعكسات حدوث التسمم الحملي (الإكلامبسيا).
+labor-care|Prone or lateral positions are encouraged after delivery to facilitate uterine involution and drainage of lochia.|يُشجع وضع الاستلقاء على البطن أو على الجانب بعد الولادة لتسهيل عودة الرحم إلى حجمه الطبيعي وتصريف دم النفاس.
+labor-care|The mother should avoid sitting in a warm bath three or four times daily after perineal care.|يجب على الأم تجنب الجلوس في حمام دافئ ثلاث أو أربع مرات يوميًا بعد العناية بالعجان.|As printed this looks reversed: textbooks usually encourage a warm sitz bath 3-4 times daily after delivery for perineal comfort.|زي ما هي مكتوبة شكلها معكوسة: الكتب عادة بتشجع على حمام المقعدة الدافئ 3-4 مرات يوميًا بعد الولادة لراحة العجان.
+labor-care|A topical spray may be applied to the perineum to relieve pain.|يمكن استخدام رذاذ موضعي على منطقة العجان لتخفيف الألم.
+labor-care|Walking can increase blood flow and promote healing after delivery.|يمكن أن يساعد المشي على زيادة تدفق الدم وتسريع الشفاء بعد الولادة.
+labor-care|Doing 10-12 Kegel exercises helps strengthen the pelvic floor muscles and increase blood flow to the perineum.|يساعد أداء 10-12 تمرين كيجل على تقوية عضلات قاع الحوض وزيادة تدفق الدم إلى العجان.
+labor-care|At 34 weeks of pregnancy or more, labor may be induced if spontaneous labor has not begun approximately 12 hours after PROM.|عند 34 أسبوعًا من الحمل أو أكثر، يمكن تحفيز المخاض إذا لم يبدأ المخاض تلقائيًا خلال حوالي 12 ساعة بعد تمزق الأغشية المبكر.

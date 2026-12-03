@@ -1,0 +1,53 @@
+#define p=13
+antenatal|Ante|means before|تعني قبل
+antenatal|Natal|means delivery|تعني الولادة
+antenatal|Antenatal|before delivery|تعني ما قبل الولادة
+antenatal|Antenatal care|Comprehensive health supervision of a pregnant woman before delivery|رعاية ما قبل الولادة: إشراف صحي شامل على المرأة الحامل قبل الولادة
+antenatal|Antenatal care (2)|The care that is given to the expected mother from the time of conception until the beginning of labor|هي الرعاية المقدمة للأم المتوقعة منذ بداية الحمل وحتى بداية المخاض
+antenatal|Prenatal|Time before delivery|الوقت قبل الولادة
+gtp|Gravida|Any pregnancy regardless of duration|تعني أي حمل بغض النظر عن مدته
+gtp|Para|Number of births after 20 weeks gestation regardless of whether the infants were born alive or dead|عدد الولادات بعد 20 أسبوعًا من الحمل بغض النظر عما إذا كانت الأجنة ولدت حية أو ميتة
+gtp|Primipara|A woman who has given birth to a fetus, dead or alive, after 20 weeks gestation|تعني المرأة التي أنجبت جنينًا حيًا أو ميتًا بعد 20 أسبوعًا من الحمل
+gtp|Multipara|A woman who has given birth two or more times at more than 20 weeks gestation|هي المرأة التي أنجبت مرتين أو أكثر بعد 20 أسبوعًا من الحمل
+gtp|Primigravida|A woman pregnant for the first time|هي المرأة الحامل لأول مرة
+gtp|Multigravida|A woman who is in her second or subsequent pregnancy|هي المرأة التي تكون في حملها الثاني أو الحمل التالي
+gtp|Nullipara|A woman who has not given birth at more than 20 weeks gestation|هي المرأة التي لم تلد بعد أكثر من 20 أسبوعًا من الحمل
+gtp|Stillbirth|A fetus born dead after 20 weeks gestation|الإملاص: هو ولادة جنين ميت بعد 20 أسبوعًا من الحمل
+antenatal|LMP|Last menstrual period; pregnancy is dated from the first day of the LMP|آخر دورة شهرية. يتم حساب الحمل من اليوم الأول من الدورة الشهرية الأخيرة
+antenatal|EDD|Estimated date of delivery|الموعد المتوقع للولادة
+preg-signs|Linea nigra|Dark line from the umbilicus to the symphysis pubis that may extend as high as the sternum|الخط الأسود: خطوط داكنة تمتد من السرة إلى ارتفاق العانة وقد تصل إلى عظم القص
+preg-signs|Striae gravidarum|Fine pinkish-white or gray lines resulting from stretching of the skin during pregnancy|خطوط التمدد: هي خطوط دقيقة وردية أو بيضاء أو رمادية تنتج عن تمدد الجلد أثناء الحمل
+preg-signs|Chloasma|Brownish pigmentation of the face during pregnancy, also called mask of pregnancy and butterfly pigmentation|الكلف: تصبغ بني في الوجه أثناء الحمل يُعرف أيضًا بقناع الحمل وتصبغ الفراشة
+preg-signs|Braxton Hicks contraction|Irregular, mild, painless uterine contractions that occur throughout pregnancy and become stronger in the last trimester|تقلصات براكستون هيكس: تقلصات غير منتظمة خفيفة وغير مؤلمة في الرحم تحدث طوال فترة الحمل وتزداد قوتها في الثلث الأخير
+#p=14
+preg-signs|Hegar's sign|Softening of the lower segment of the uterus found upon palpation in the second or third month of pregnancy; it occurs between 6 and 12 weeks|علامة هيغار: هي تليين في الجزء السفلي من الرحم يلاحظ عند الفحص في الشهر الثاني أو الثالث من الحمل، ويحدث بين الأسبوع السادس والثاني عشر
+preg-signs|Goodell sign|Softening of the cervix, uterus and vagina during pregnancy|علامة جوديل: تليين عنق الرحم والرحم والمهبل أثناء الحمل
+preg-signs|Chadwick sign|Bluish discoloration of the cervix, vagina and labia during pregnancy as a result of vascular congestion|علامة تشادويك: تغير لون عنق الرحم والمهبل والشفرين إلى اللون الأزرق أثناء الحمل نتيجة الاحتقان الوعائي
+preg-signs|Palmer sign|Intermittent uterine contractions early in pregnancy detected by bimanual examination|علامة بالمر: تقلصات رحمية متقطعة في بداية الحمل يمكن اكتشافها بالفحص الثنائي اليدين
+preg-signs|Leucorrhea|Colorless, non-harmful normal vaginal discharge due to hormonal changes during pregnancy|إفرازات بيضاء: هي إفرازات مهبلية طبيعية عديمة اللون وغير ضارة نتيجة التغيرات الهرمونية أثناء الحمل
+preg-signs|Amenorrhea|Absence of menstruation|انقطاع الطمث: غياب الدورة الشهرية
+preg-signs|Quickening|The first time the mother feels fetal movements|الإحساس بالحركة: هو المرة الأولى التي تشعر فيها الأم بحركات الجنين
+preg-signs|Ptyalism|Increase of saliva|اللعاب الزائد: زيادة في إفراز اللعاب
+preg-signs|Ballottement|The fetal movement in the amniotic fluid|تحريك الجنين: حركة الجنين في السائل الأمنيوسي
+htn-classes|Gestational hypertension|New hypertension persisting at or after 20 weeks gestation without proteinuria or other features of preeclampsia|ارتفاع ضغط الدم الحملي هو ارتفاع ضغط الدم الجديد الذي يستمر عند أو بعد 20 أسبوعًا من الحمل دون وجود بروتين في البول أو ميزات أخرى لتسمم الحمل
+htn-classes|Chronic hypertension|Hypertension before pregnancy, or a rise in blood pressure before 20 weeks gestation persisting 6 weeks after delivery|ارتفاع ضغط الدم المزمن هو ارتفاع ضغط الدم قبل الحمل أو ارتفاع ضغط الدم قبل 20 أسبوعًا من الحمل ويستمر لمدة 6 أسابيع بعد الولادة
+htn-classes|Pregnancy induced hypertension|Development of new arterial hypertension in a pregnant woman after 20 weeks gestation|ارتفاع ضغط الدم الناتج عن الحمل هو تطور ارتفاع ضغط الدم الجديد في المرأة الحامل بعد 20 أسبوعًا من الحمل
+preeclampsia|Preeclampsia|A condition that can develop during pregnancy characterized by high blood pressure and protein in the urine after 20 weeks of pregnancy|تسمم الحمل هو حالة يمكن أن تتطور أثناء الحمل وتتميز بارتفاع ضغط الدم ووجود بروتين في البول بعد 20 أسبوعًا من الحمل
+htn-classes|HELLP syndrome|A group of symptoms that occurs in pregnant women (hemolysis, elevated liver enzymes, low platelets)|متلازمة HELLP هي مجموعة من الأعراض التي تحدث لدى النساء الحوامل
+eclampsia|Eclampsia|Life-threatening complication of pregnancy characterized by high blood pressure and protein in the urine, seizures or coma|الإكلامبسيا هي مضاعفة تهدد الحياة أثناء الحمل وتتميز بارتفاع ضغط الدم ووجود بروتين في البول ونوبات صرع أو غيبوبة
+eclampsia|Coma|Of variable duration due to respiratory and metabolic acidosis|الغيبوبة هي حالة تستمر لفترات متفاوتة بسبب الحماض التنفسي والتمثيل الغذائي
+abortion-types|Bleeding in early pregnancy|Bleeding before 20 weeks of gestation|النزيف في بداية الحمل يعني النزيف قبل 20 أسبوعًا من الحمل
+abortion-types|Abortion|Termination of pregnancy before 24 weeks or products of conception weighing below 500 grams|الإجهاض هو إنهاء الحمل قبل 24 أسبوعًا أو خروج منتجات الحمل بوزن أقل من 500 جرام
+abortion-types|Threatened abortion|Attempt of the uterus to get rid of its content|الإجهاض المهدد هو محاولة الرحم للتخلص من محتوياته
+#p=15
+abortion-types|Missed abortion|Fetus is dead and retained inside the uterus|الإجهاض الفائت هو حالة يكون فيها الجنين ميتًا ومحتجزًا داخل الرحم
+abortion-types|Septic abortion|Any type of abortion complicated by infection, e.g., missed or criminal abortion|الإجهاض الإنتاني هو أي نوع من الإجهاض معقد بالعدوى، مثل الإجهاض الفائت أو الإجهاض غير القانوني
+mole|Vesicular mole (Hydatidiform mole)|Gross malformation of the trophoblast in which the chorionic villi proliferate and become avascular|الخلد المائي هو تشوه كبير في الأرومة الغاذية حيث يتكاثر الزغب المشيمي ويصبح غير وعائي
+ectopic|Ectopic pregnancy|Pregnancy occurring outside the normal uterine cavity; it usually occurs (99%) in the uterine tube|الحمل خارج الرحم هو الحمل الذي يحدث خارج التجويف الرحمي الطبيعي، ويحدث عادةً بنسبة 99% في قناة فالوب
+previa|Bleeding late in pregnancy (antepartum hemorrhage)|Bleeding from the genital tract between 28 weeks of pregnancy and onset of labor|النزيف المتأخر في الحمل أو النزيف أثناء فترة ما قبل الولادة هو النزيف من الجهاز التناسلي بين 28 أسبوعًا من الحمل وبداية المخاض
+previa|Placenta previa|Abnormally situated placenta in the lower uterine segment|المشيمة المنزاحة هي وضع غير طبيعي للمشيمة في الجزء السفلي من الرحم
+abruptio|Abruptio placenta|Premature separation of a normally situated placenta|انفصال المشيمة المبكر هو انفصال مبكر للمشيمة الموجودة في موضعها الطبيعي
+preg-signs|Hormone-induced pigmentation|Noted in some women during the later months of pregnancy (after 20 weeks)|التصبغ الناتج عن الهرمونات: يُلاحظ لدى بعض النساء خلال الأشهر الأخيرة من الحمل (بعد الأسبوع العشرين)
+antenatal|Nagele rule|Add 7 days to the 1st day of LMP, then add 9 months|قاعدة ناجيل: أضف 7 أيام إلى اليوم الأول من آخر دورة شهرية، ثم أضف 9 شهور
+preg-signs|Colostrum|Yellowish breast fluid present in greater or lesser amounts throughout pregnancy, especially in the 3rd trimester|السائل الثديي الأصفر الذي يُسمى اللبن الأولي، يكون موجودًا بكميات متفاوتة طوال فترة الحمل، خاصة في الثلث الثالث منه
+preg-signs|Morning sickness|Nausea and vomiting that are common during the first trimester in response to the increasing level of human chorionic gonadotropin|الغثيان والقيء في الصباح: يعني أن الغثيان والقيء شائعان خلال الثلث الأول من الحمل ردًا على ارتفاع مستوى هرمون الجونادوتروبين البشري

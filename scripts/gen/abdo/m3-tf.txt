@@ -1,0 +1,71 @@
+#p=50
+previa|F|Placenta previa is a normally situated placenta.|المشيمة المتقدمة هي مشيمة في موقع طبيعي.|Correct: normally situated → abnormally situated.|التصحيح: في موقع طبيعي ← في موقع غير طبيعي.
+placental-sep|F|The maternal surface of the placenta has a white shiny appearance.|السطح الأمومي للمشيمة له مظهر أبيض لامع.|Correct: maternal surface → fetal surface.|التصحيح: السطح الأمومي ← السطح الجنيني.
+stages-labor|F|There are three phases of the first stage of labor.|هناك ثلاث مراحل من المرحلة الأولى من الولادة.|Correct: three → two.|التصحيح: ثلاث ← اثنتان.|Some textbooks divide the first stage into three phases (latent, active, transition); this bank keys two (latent and active).|بعض الكتب بتقسم المرحلة الأولى لـ 3 أطوار (كامن، نشط، انتقالي)؛ البنك ده معتبرها اتنين (كامن ونشط).
+stages-labor|F|The fourth stage of labor is the 24 hours after delivery.|المرحلة الرابعة من الولادة هي الـ 24 ساعة بعد الولادة.|Correct: 24 hours → 2-4 hours.|التصحيح: 24 ساعة ← 2-4 ساعات.
+labor-care|T|There are golden rules for obstetric emergencies.|هناك قواعد ذهبية لحالات الطوارئ التوليدية.||
+labor-care|F|During the second stage of labor, pushing on the uterus assists the woman to deliver.|أثناء المرحلة الثانية من الولادة، يساعد الضغط على الرحم المرأة على الولادة.|Correct: pushing on the uterus → bearing down with each contraction.|التصحيح: الضغط على الرحم ← الحزق مع كل انقباضة.
+#p=51
+placental-sep|F|Schultze placental separation occurs with the edges of the placenta separating first.|يحدث انفصال المشيمة بطريقة شولتز بانفصال حواف المشيمة أولًا.|Correct: Schultze → Duncan's.|التصحيح: شولتز ← دانكن.
+true-false-labor|T|Show is considered a sure sign of normal labor.|يعتبر ظهور الـ Show علامة مؤكدة للولادة الطبيعية.||
+labor-terms|T|Labor is defined as a serious event by which the fetus and placenta are expelled from the woman's uterus.|تُعرف الولادة بأنها حدث جاد يتم فيه طرد الجنين والمشيمة من رحم المرأة.||
+labor-care|T|In labor, frank meconium may indicate a breech presentation.|في الولادة قد يشير وجود العقي الصريح إلى المجيء المقعدي.||
+labor-terms|T|Dystocia means difficult labor.|عسر الولادة يعني صعوبة الولادة.||
+labor-factors|F|In vertex presentation, the denominator is the frontal bone.|في المجيء الرأسي يكون المرجع هو العظم الجبهي.|Correct: frontal bone → occiput.|التصحيح: العظم الجبهي ← القذال (Occiput).
+labor-factors|T|Lie is the relationship of the long axis of the fetus to the long axis of the mother.|الوضع هو العلاقة بين المحور الطولي للجنين والمحور الطولي للأم.||
+placental-sep|T|The placenta has 20 lobules.|تحتوي المشيمة على 20 فصًا.||
+true-false-labor|T|True labor contractions increase in intensity with walking.|تزداد قوة تقلصات الولادة الحقيقية مع المشي.||
+stages-labor|T|In the latent phase of the first stage of labor, the cervix is dilated between 0-3 cm.|في المرحلة الكامنة من المرحلة الأولى يتسع عنق الرحم بين 0-3 سم.||
+placental-sep|T|The most common placental separation with less bleeding is the Schultze method.|أكثر طرق انفصال المشيمة شيوعًا وبأقل نزيف هي طريقة شولتز.||
+labor-terms|T|Crowning is the distention of the vulva by the fetal skull, which does not retract.|التتويج هو تمدد الفرج بواسطة جمجمة الجنين ولا يعود للخلف.||
+labor-care|T|A form of non-pharmacological pain relief is hydrotherapy.|أحد أشكال تخفيف الألم غير الدوائية هو العلاج بالماء.||
+labor-care|T|If vulval lacerations are not sutured, they may lead to hematoma formation.|إذا لم يتم خياطة تمزقات الفرج فقد تؤدي إلى تكوين ورم دموي.||The scan leaves this answer box empty; keyed True from the statement.|المربع فاضي في الورق؛ اتحطت صح حسب المعنى.
+placental-sep|F|Presence of pulsation in the cord is a sign of placental separation.|وجود النبض في الحبل السري علامة على انفصال المشيمة.|Correct: presence of pulsation → loss of pulsation.|التصحيح: وجود النبض ← فقدان النبض.
+stages-labor|F|Duration refers to the strength of uterine contractions.|تشير المدة إلى قوة تقلصات الرحم.|Correct: strength → length of time a contraction lasts.|التصحيح: القوة ← طول مدة الانقباضة.
+stages-labor|T|During the 2nd stage of labor, the patient should be assessed carefully for complete cervical dilatation.|يجب تقييم المريضة بعناية للتحقق من الاتساع الكامل لعنق الرحم خلال المرحلة الثانية من الولادة.||The scan leaves this answer box empty; keyed True from the statement.|المربع فاضي في الورق؛ اتحطت صح حسب المعنى.
+stages-labor|T|During the 4th stage of labor, the patient should be assessed carefully for uterine atony.|يجب تقييم المريضة بعناية للتحقق من ارتخاء الرحم خلال المرحلة الرابعة من الولادة.||
+labor-terms|T|Labor is defined as the serious event by which the fetus and placenta are expelled from the woman's uterus.|تُعرف الولادة بأنها الحدث الخطير الذي يتم فيه طرد الجنين والمشيمة من رحم المرأة.||
+gtp|F|Nullipara is a woman who has delivered several times before.|عديمة الولادة هي المرأة التي أنجبت عدة مرات من قبل.|Correct: delivered several times before → has not had a delivery.|التصحيح: أنجبت عدة مرات ← لم تلد من قبل.
+stages-labor|F|Full dilatation and effacement of the cervix are criteria for the 3rd stage of labor.|التوسع الكامل وتلاشي عنق الرحم هي معايير المرحلة الثالثة من الولادة.|Correct: 3rd stage → 2nd stage.|التصحيح: المرحلة الثالثة ← المرحلة الثانية.
+#p=52
+placental-sep|T|In Duncan's method of placental separation, the edges of the placenta separate first.|في طريقة دانكن لانفصال المشيمة تنفصل حواف المشيمة أولًا.||
+labor-care|T|A ruptured uterus means abrupt tearing of the uterus.|الرحم الممزق يعني تمزق الرحم المفاجئ.||
+stages-labor|F|In the latent phase, contractions occur every 3-5 minutes.|في المرحلة الكامنة تحدث التقلصات كل 3-5 دقائق.|Correct: every 3-5 minutes → every 10-15 minutes.|التصحيح: كل 3-5 دقائق ← كل 10-15 دقيقة.
+labor-care|F|Signs of fetal distress include epigastric pain.|تشمل علامات ضائقة الجنين الألم في الشرسوف.|Correct: epigastric pain is a sign of maternal distress, not fetal distress.|التصحيح: ألم الشرسوف علامة ضائقة الأم مش الجنين.
+labor-factors|F|Position is the first part of the baby that can be felt during a vaginal examination.|الوضع هو الجزء الأول من الطفل الذي يمكن الشعور به أثناء الفحص المهبلي.|Correct: position → presentation.|التصحيح: الوضع ← المجيء.
+stages-labor|T|Normal vaginal delivery includes 4 stages.|تشمل الولادة الطبيعية أربع مراحل.||
+placental-sep|T|The umbilical cord has two arteries and one vein.|الحبل السري يحتوي على شريانين ووريد واحد.||
+true-false-labor|F|True labor pain is not affected by sedation and/or walking.|ألم المخاض الحقيقي لا يتأثر بالتهدئة أو المشي.|Correct: not affected by walking → intensity increases with walking.|التصحيح: لا يتأثر بالمشي ← تزداد شدته مع المشي.
+stages-labor|F|Bearing down should be encouraged during the first stage of labor.|يجب تشجيع الدفع أثناء المرحلة الأولى من المخاض.|Correct: first stage → second stage.|التصحيح: المرحلة الأولى ← المرحلة الثانية.
+true-false-labor|T|Presence of show is a sure sign of labor.|وجود الإفراز الدموي (Show) علامة مؤكدة على بدء المخاض.||
+labor-care|T|Evacuation of the bladder during labor is essential to increase uterine contractions.|تفريغ المثانة أثناء المخاض ضروري لزيادة انقباضات الرحم.||
+labor-care|T|P.V. should be avoided in a woman with premature rupture of membranes.|يجب تجنب الفحص المهبلي في المرأة التي حدث لها تمزق مبكر للأغشية.||
+labor-factors|F|Lie is the relationship of fetal parts to each other.|الوضع (Lie) هو العلاقة بين أجزاء الجنين بعضها ببعض.|Correct: lie → attitude.|التصحيح: الوضع (Lie) ← الوضعية (Attitude).
+labor-care|T|Passage of meconium in the amniotic fluid of a laboring woman with cephalic presentation indicates fetal distress.|مرور العقي في السائل الأمنيوسي للمرأة في المخاض مع المجيء الرأسي يشير إلى ضائقة جنينية.||
+labor-care|T|P.V. should be avoided in a woman with bleeding.|يجب تجنب الفحص المهبلي في المرأة المصابة بالنزيف.||
+stages-labor|F|Active phase means the cervix dilates from 1-20 cm.|المرحلة النشطة تعني توسع عنق الرحم من 1 إلى 20 سم.|Correct: 1-20 cm → 4-10 cm.|التصحيح: 1-20 سم ← 4-10 سم.
+stages-labor|F|The 1st stage of labor begins with true labor pain and ends with delivery of the fetus.|تبدأ المرحلة الأولى من المخاض بألم المخاض الحقيقي وتنتهي بولادة الجنين.|Correct: delivery of the fetus → full cervical dilatation (10 cm).|التصحيح: ولادة الجنين ← الاتساع الكامل لعنق الرحم (10 سم).
+true-false-labor|F|Lightening is a sign of the onset of true labor.|هبوط الجنين (Lightening) علامة على بدء المخاض الحقيقي.|Correct: onset of true labor → premonitory sign of labor.|التصحيح: بدء المخاض الحقيقي ← علامة سابقة للمخاض.
+stages-labor|F|The nurse should encourage the woman to bear down in between contractions during the 1st stage of labor.|يجب على الممرضة تشجيع المرأة على الدفع بين الانقباضات خلال المرحلة الأولى من المخاض.|Correct: in between contractions during the 1st stage → with every contraction during the 2nd stage.|التصحيح: بين الانقباضات في المرحلة الأولى ← مع كل انقباضة في المرحلة الثانية.
+true-false-labor|T|When lightening occurs, women often experience decreased dyspnea.|عند حدوث هبوط الجنين غالبًا ما تشعر المرأة بانخفاض صعوبة التنفس.||
+#p=53
+labor-care|T|Maintaining flexion of the head during delivery is a must in preventing perineal tear.|الحفاظ على ثني الرأس أثناء الولادة ضروري لمنع تمزق العجان.||
+labor-factors|F|The passenger, which is one factor that affects labor, is composed of the mother's bony pelvis and the soft tissues of the birth canal.|الراكب، وهو أحد العوامل التي تؤثر على المخاض، يتكون من حوض الأم العظمي والأنسجة الرخوة لقناة الولادة.|Correct: passenger → passage.|التصحيح: الراكب ← الممر.
+labor-factors|F|The posterior fontanel is diamond shaped, about 1 cm by 1 cm, lies at the junction of the coronal & sagittal sutures, and closes by 21-28 months after birth.|اليافوخ الخلفي شكله ماسي، حوالي 1 سم × 1 سم، ويقع عند تقاطع الدرز التاجي والسهمي، ويُغلق بعد 21-28 شهرًا من الولادة.|Correct: diamond → triangular; 1 cm × 1 cm → 1 cm × 2 cm; coronal & sagittal → sagittal & lambdoidal sutures; 21-28 months after birth → at full term.|التصحيح: ماسي ← مثلث؛ 1×1 سم ← 1×2 سم؛ التاجي والسهمي ← السهمي واللامي؛ 21-28 شهر بعد الولادة ← عند اكتمال الحمل.|Many textbooks say the posterior fontanel closes about 6-8 weeks after birth; the bank's "at full term" correction is kept as printed.|كتب كتير بتقول اليافوخ الخلفي بيقفل بعد 6-8 أسابيع من الولادة؛ سبنا تصحيح البنك «at full term» زي ما هو.
+stages-labor|T|The 3rd stage of labor begins with complete delivery of the baby & ends with complete delivery of the placenta.|تبدأ المرحلة الثالثة من المخاض بولادة الجنين بالكامل وتنتهي بولادة المشيمة بالكامل.||
+labor-care|T|Supine position should be avoided during the 2nd stage of labor because it may interfere with placental blood flow and consequently with oxygenation of the fetus.|يجب تجنب الوضعية على الظهر خلال المرحلة الثانية من المخاض لأنها قد تعيق تدفق الدم إلى المشيمة وبالتالي تؤثر على تأكسج الجنين.||The bank marks this item as disputed: the expected answer is True, but the book mentions it under the 1st stage of labor.|البنك كاتب إن عليها خلاف: الإجابة المفروضة صح، بس الكتاب ذاكرها في المرحلة الأولى.
+stages-labor|F|During the 1st stage of labor, push (fundal pressure) must be applied on the uterus to assist the woman to deliver.|أثناء المرحلة الأولى من المخاض يجب تطبيق ضغط فوق قمة الرحم لمساعدة المرأة على الولادة.|Correct: fundal pressure during the 1st stage → bearing down during the 2nd stage.|التصحيح: الضغط على قاع الرحم في المرحلة الأولى ← الحزق في المرحلة الثانية.
+stages-labor|F|Full dilatation and effacement of the cervix is the criterion of the 3rd stage of labor.|التوسع الكامل وترقق عنق الرحم هو معيار المرحلة الثالثة من المخاض.|Correct: 3rd stage → 2nd stage.|التصحيح: المرحلة الثالثة ← المرحلة الثانية.
+placental-sep|T|The Schultze method of placental separation has less liability for bleeding.|طريقة شولتز لفصل المشيمة أقل عرضة للنزيف.||
+labor-factors|F|In vertex presentation the denominator is the frontal bone.|في وضعية الرأس (Vertex) المرجع هو العظم الجبهي.|Correct: frontal bone → occiput.|التصحيح: العظم الجبهي ← القذال.
+labor-factors|F|The anterior fontanel is triangular in shape but the posterior is diamond in shape.|اليافوخ الأمامي شكله مثلث بينما الخلفي شكله ماسي.|Correct: anterior → diamond shaped; posterior → triangular shaped.|التصحيح: الأمامي ← ماسي؛ الخلفي ← مثلث.
+labor-terms|T|Crowning is distention of the vulva by the fetal skull bone that does not return again.|التتويج (Crowning) هو تمدد الفرج بعظم جمجمة الجنين ولا يعود مرة أخرى.||
+labor-care|T|The partogram is a graphic analysis tool to follow the progress of labor.|البارتوجرام أداة تحليل بياني لمتابعة تقدم المخاض.||
+antenatal|F|The outer membrane of the fetal sac is called the amnion.|الغشاء الخارجي للكيس الجنيني يسمى الأمنيون.|Correct: amnion → chorion.|التصحيح: الأمنيون ← الكوريون.
+labor-care|F|Acceleration is a decrease in fetal heart rate to less than 100 b/min.|التسارع (Acceleration) هو انخفاض معدل ضربات قلب الجنين لأقل من 100 نبضة/دقيقة.|Correct: acceleration → bradycardia.|التصحيح: التسارع ← بطء القلب.
+labor-factors|F|Footling breech is not one of the malpresentations.|المجيء المقعدي القدمي ليس من المجيئات غير الطبيعية.|Correct: not one of → one of the malpresentations.|التصحيح: ليس من ← من المجيئات غير الطبيعية.
+#p=54
+# items 63, 64, 68, 69 repeat items 32, 33, 3, 4 and are skipped
+stages-labor|T|The nurse should encourage the woman to bear down in between contractions during the 2nd stage of labor.|يجب على الممرضة تشجيع المرأة على الدفع بين انقباضات الرحم خلال المرحلة الثانية من الولادة.||The bank keys True but marks it as disputed; item 46 of the same bank says bearing down should be with every contraction during the 2nd stage.|البنك حاطها صح بس كاتب إن عليها خلاف؛ وسؤال 46 في نفس البنك بيقول الحزق يكون مع كل انقباضة في المرحلة الثانية.
+labor-factors|F|Shoulder is not one of the malpresentations.|الكتف ليس من المجيئات غير الطبيعية.|Correct: not one of → one of the malpresentations.|التصحيح: ليس من ← من المجيئات غير الطبيعية.
+placental-sep|F|The maternal surface of the placenta is smooth and shiny.|السطح الأمومي للمشيمة أملس ولامع.|Correct: maternal surface → fetal surface.|التصحيح: السطح الأمومي ← السطح الجنيني.

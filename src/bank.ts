@@ -16,10 +16,11 @@ export const printedLessons = index.lessons.map((entry, i) => {
     counts[item.t] = (counts[item.t] ?? 0) + 1;
     return { ...item, uid: entry.id + ':' + item.n, seq: ++seq, lessonId: entry.id };
   });
-  return { ...entry, descAr: '', index: i + 1, counts, items, sections: file.sections ?? [] };
+  return { ...entry, descAr: 'descAr' in entry ? entry.descAr : '', index: i + 1, counts, items, sections: file.sections ?? [] };
 });
 export const printedGroups = index.groups;
-const printedItems = printedLessons.flatMap((lesson) => lesson.items);
+export const ABDO = 'abdo';
+const printedItems = printedLessons.filter((lesson) => lesson.group !== ABDO).flatMap((lesson) => lesson.items);
 
 export const concepts: Concept[] = notes.concepts;
 export const conceptGroups = notes.groups;
@@ -58,10 +59,15 @@ export const topicLessons = topics
   .filter((lesson) => lesson.items.length > 0)
   .map((lesson, i) => ({ ...lesson, index: i + 1 }));
 
-export const lessons = topicLessons;
-export const items = topicLessons.flatMap((lesson) => lesson.items);
+/** «بنك عبده السس»: a separate bank, kept in its own printed sections (not merged into the topics). */
+export const abdoLessons = printedLessons
+  .filter((lesson) => lesson.group === ABDO)
+  .map((lesson, i) => ({ ...lesson, index: topicLessons.length + i + 1 }));
+export const mainLessons = topicLessons;
+export const lessons = [...topicLessons, ...abdoLessons];
+export const items = lessons.flatMap((lesson) => lesson.items);
 export const byId = new Map(items.map((item) => [item.uid, item]));
-export const byLesson = new Map([...topicLessons, ...lessons].map((lesson) => [lesson.id, lesson]));
+export const byLesson = new Map(lessons.map((lesson) => [lesson.id, lesson]));
 export const groups = printedGroups;
 export const conceptItems = indexConcepts(items);
 export { glossary };

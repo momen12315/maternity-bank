@@ -1,0 +1,110 @@
+#p=25
+gtp|F|Stillbirth is a fetus born after 20 weeks of gestation.|المولود الميت هو جنين يولد بعد 20 أسبوعًا من الحمل.|Correct: born → born dead.|التصحيح: يولد ← يولد ميتًا.
+preg-signs|F|Multigravida feels fetal movement between 18 and 20 weeks.|تشعر المرأة متعددة الحمل بحركة الجنين بين الأسبوع 18 و20.|Correct: 18-20 weeks → 16-18 weeks.|التصحيح: 18-20 أسبوعًا ← 16-18 أسبوعًا.
+preg-signs|T|The uterus' size increases to 20 times in pregnancy.|يزداد حجم الرحم إلى 20 ضعفًا أثناء الحمل.||
+preg-signs|F|The uterus's weight decreases during pregnancy by hypertrophy and hyperplasia.|يقل وزن الرحم أثناء الحمل بفرط النمو وفرط التنسج.|Correct: decreases → increases.|التصحيح: يقل ← يزداد.
+#p=26
+preg-signs|F|Colostrum is present in greater or lesser amount in the 2nd trimester.|يتواجد اللبأ بكميات متفاوتة في الثلث الثاني من الحمل.|Correct: 2nd trimester → 3rd trimester.|التصحيح: الثلث الثاني ← الثلث الثالث.|The first bank keys this same statement as True.|البنك الأول اعتبر نفس العبارة صح.
+antenatal|F|Blood volume increases in the third trimester by 30% to 50% of pregnancy level.|تزداد كمية الدم في الثلث الثالث بنسبة 30% إلى 50% من مستوى الحمل.|Correct: pregnancy level → prepregnancy level.|التصحيح: مستوى الحمل ← مستوى ما قبل الحمل.
+preg-signs|F|Frequency of micturition is not a common symptom of early pregnancy.|تكرار التبول ليس من الأعراض الشائعة في بداية الحمل.|Correct: not a common → a common.|التصحيح: ليس شائعًا ← شائع.
+abortion-types|F|Inevitable abortion bleeding has an offensive odor.|نزيف الإجهاض الحتمي له رائحة كريهة.|Correct: inevitable abortion → septic abortion.|التصحيح: الإجهاض الحتمي ← الإجهاض الإنتاني.
+ectopic|T|The use of an intrauterine contraceptive device may cause ectopic pregnancy.|استخدام اللولب قد يسبب الحمل خارج الرحم.||
+previa|F|Placenta previa is a normally situated placenta.|المشيمة المنزاحة هي مشيمة في موقع طبيعي.|Correct: normally situated → abnormally situated.|التصحيح: طبيعي ← غير طبيعي.
+preg-signs|F|Hegar's sign is the softening of the vagina.|علامة هيغار هي تليين المهبل.|Correct: vagina → lower segment of the uterus.|التصحيح: المهبل ← الجزء السفلي من الرحم.
+previa|F|Vaginal examination is indicated in case of placenta previa.|يُوصى بالفحص المهبلي في حالة المشيمة المنزاحة.|Correct: indicated → contraindicated.|التصحيح: يُوصى ← ممنوع.
+abortion-types|F|The cervix is fully dilated in threatened abortion.|يتسع عنق الرحم بالكامل في حالة الإجهاض المهدد.|Correct: fully dilated → closed.|التصحيح: متسع بالكامل ← مغلق.
+preg-signs|F|Amenorrhea indicates a positive sign of pregnancy.|يشير انقطاع الطمث إلى علامة إيجابية (مؤكدة) للحمل.|Correct: positive → presumptive.|التصحيح: مؤكدة ← ظنية.
+abruptio|F|Abruptio placenta involves bleeding from an abnormally situated placenta.|انفصال المشيمة يحدث فيه نزيف من مشيمة في موضع غير طبيعي.|Correct: abnormally situated → normally situated.|التصحيح: غير طبيعي ← طبيعي.
+antenatal|F|The average weight gain during pregnancy is 4 kg.|يبلغ متوسط زيادة الوزن أثناء الحمل 4 كجم.|Correct: 4 kg → 12 kg.|التصحيح: 4 كجم ← 12 كجم.
+antenatal|F|Antenatal visits should take place before 28 weeks gestation every 4 weeks, then from 28 to 36 weeks every 3 weeks.|زيارات ما قبل الولادة قبل 28 أسبوعًا كل 4 أسابيع، ومن 28 إلى 36 أسبوعًا كل 3 أسابيع.|Correct: every 3 weeks → every 2 weeks.|التصحيح: كل 3 أسابيع ← كل أسبوعين.
+previa|F|A patient with placenta previa should have a per vaginal examination to confirm the diagnosis.|المريضة المصابة بالمشيمة المنزاحة يجب أن تخضع لفحص مهبلي لتأكيد التشخيص.|Correct: should have → should not have.|التصحيح: يجب ← لا يجب.
+preg-signs|F|The first fetal movement felt by the mother is called effacement.|أول حركة للجنين تشعر بها الأم تسمى المحو (Effacement).|Correct: effacement → quickening.|التصحيح: Effacement ← Quickening.
+preg-signs|T|Chloasma is a brownish pigmentation of the face.|الكلف هو تصبغ بني على الوجه.||
+antenatal|T|During pregnancy, white blood cell count increases while red blood cell count decreases.|أثناء الحمل يزداد عدد كريات الدم البيضاء وينخفض عدد كريات الدم الحمراء.||
+abortion-types|T|Early bleeding during pregnancy means bleeding before 20 weeks of gestation.|النزيف المبكر أثناء الحمل يعني النزيف قبل 20 أسبوعًا من الحمل.||
+#p=27
+previa|F|Placenta previa is located in the upper uterine segment.|توجد المشيمة المنزاحة في الجزء العلوي من الرحم.|Correct: upper uterine segment → lower uterine segment.|التصحيح: الجزء العلوي ← الجزء السفلي من الرحم.
+preg-signs|T|Quickening occurs between 18-20 weeks in primigravida.|تحدث حركة الجنين بين الأسبوع 18 و20 في الحوامل لأول مرة.||
+preeclampsia|T|In mild pre-eclampsia, increase protein intake and avoid caffeine.|في حالات ما قبل التسمم الخفيفة يجب زيادة تناول البروتين وتجنب الكافيين.||
+preeclampsia|T|Sedative medication includes diazepam.|تشمل الأدوية المهدئة الديازيبام.||
+eclampsia|F|The tonic stage is characterized by convulsions.|المرحلة التوترية تتسم بالتشنجات.|Correct: convulsions → generalized tonic spasm.|التصحيح: تشنجات ← تشنج توتري عام.
+htn-classes|T|Hemolysis is the breakdown of red blood cells.|انحلال الدم هو تكسير خلايا الدم الحمراء.||
+abortion-types|T|Abortion is the termination of pregnancy before 24 weeks.|الإجهاض هو إنهاء الحمل قبل 24 أسبوعًا.||
+antenatal|F|Antenatal means after delivery.|ما قبل الولادة (Antenatal) يعني بعد الولادة.|Correct: after delivery → before delivery.|التصحيح: بعد الولادة ← قبل الولادة.
+abortion-types|F|Abortion is the termination of pregnancy after the 28th week.|الإجهاض هو إنهاء الحمل بعد الأسبوع 28.|Correct: after the 28th week → before 24 weeks.|التصحيح: بعد الأسبوع 28 ← قبل 24 أسبوعًا.
+antenatal|F|Near the end of the term, the anterior pituitary gland begins to secrete oxytocin.|قرب نهاية الحمل تبدأ الغدة النخامية الأمامية في إفراز الأوكسيتوسين.|Correct: anterior pituitary → posterior pituitary.|التصحيح: النخامية الأمامية ← النخامية الخلفية.
+gtp|F|Nullipara is a woman who has delivered several times before.|عديمة الولادة (Nullipara) هي المرأة التي أنجبت عدة مرات من قبل.|Correct: delivered several times before → has not given birth after 20 weeks' gestation.|التصحيح: أنجبت عدة مرات ← لم تلد بعد 20 أسبوعًا من الحمل.
+previa|F|In a lateral placenta, the placenta reaches the internal os but does not cover it.|في المشيمة الجانبية تصل المشيمة إلى فتحة عنق الرحم الداخلية لكنها لا تغطيها.|Correct: lateral placenta → marginal placenta.|التصحيح: الجانبية ← الحافية (Marginal).
+eclampsia|T|In cases of eclampsia, seizures can be prevented by magnesium sulfate.|في حالات التسمم التشنجي يمكن الوقاية من النوبات باستخدام كبريتات المغنيسيوم.||
+antenatal|T|Ballottement refers to fetal movement in the amniotic fluid.|يُقصد بالارتداد (Ballottement) حركة الجنين في السائل الأمنيوسي.||
+antenatal|F|Normal fetal movement is 10 movements within 24 hours.|الحركة الطبيعية للجنين هي 10 حركات خلال 24 ساعة.|Correct: 24 hours → 12 hours.|التصحيح: 24 ساعة ← 12 ساعة.
+abortion-causes|T|Fetal hypoxia may lead to abortion.|قد يؤدي نقص الأكسجة لدى الجنين إلى الإجهاض.||
+antenatal|T|The prime sources of bodybuilding foods are meat, fish and cheese, but cheaper sources may be advised such as peas, beans and lentils, milk and eggs.|المصادر الرئيسية للأطعمة البانية هي اللحم والسمك والجبن، لكن يمكن نصح بمصادر أرخص مثل البازلاء والفاصوليا والعدس والحليب والبيض.||
+antenatal|F|Antenatal visits should take place every 1 week from the 18th to 11th weeks of pregnancy.|يجب أن تتم زيارات ما قبل الولادة كل أسبوع من الأسبوع 18 إلى 11 من الحمل.|Correct: 18th to 11th weeks → 36th to 40th weeks.|التصحيح: من 18 إلى 11 ← من 36 إلى 40 أسبوعًا.
+preg-signs|F|Quickening is one of the positive signs of pregnancy.|من العلامات الإيجابية (المؤكدة) للحمل: حركة الجنين الأولى.|Correct: positive → presumptive.|التصحيح: مؤكدة ← ظنية.
+danger-signs|T|Vaginal bleeding at any time during pregnancy should be reported to the obstetrician to investigate its origin.|يجب الإبلاغ عن النزيف المهبلي في أي وقت أثناء الحمل للطبيب للتحقق من مصدره.||
+#p=28
+abortion-types|F|Abortion means termination of pregnancy before 21 weeks.|الإجهاض يعني إنهاء الحمل قبل الأسبوع 21.|Correct: before 21 weeks → before 24 weeks.|التصحيح: قبل 21 أسبوعًا ← قبل 24 أسبوعًا.|The printed correction repeats "before 21 weeks" by mistake; the definition used in the bank is before 24 weeks.|التصحيح المطبوع كرر «قبل 21 أسبوع» بالغلط؛ التعريف المستخدم في البنك قبل 24 أسبوع.
+preg-signs|F|Ptyalism means decreased salivation during pregnancy.|زيادة اللعاب (Ptyalism) تعني نقص إفراز اللعاب أثناء الحمل.|Correct: decrease → increase.|التصحيح: نقص ← زيادة.
+abortion-types|T|In threatened abortion ultrasound shows a viable fetus.|في حالة الإجهاض المهدد يظهر السونار جنينًا حيًا.||
+preg-signs|F|Quickening is the first time at which the health care provider feels fetal movements.|حركة الجنين الأولى (Quickening) هي المرة الأولى التي يشعر فيها مقدم الرعاية بحركة الجنين.|Correct: health care provider → mother.|التصحيح: مقدم الرعاية ← الأم.
+antenatal|F|During pregnancy there is a progressive increase in blood volume, peaking in the third trimester at 10% to 10% of pre-pregnancy levels.|خلال الحمل تحدث زيادة تدريجية في حجم الدم، وتبلغ ذروتها في الثلث الثالث بنسبة 10% إلى 10% من مستويات ما قبل الحمل.|Correct: 10% to 10% → 30% to 50%.|التصحيح: 10% إلى 10% ← 30% إلى 50%.
+antenatal|T|During pregnancy, the level of the uterine fundus is lower and broad if the lie is transverse.|خلال الحمل يكون مستوى قمة الرحم أقل وأعرض إذا كان وضع الجنين عرضيًا.||
+antenatal|F|The normal fetal heart rate is 200-210 beats/minute.|معدل ضربات قلب الجنين الطبيعي هو 200-210 ضربة/دقيقة.|Correct: 200-210 → 120-160 beats/minute.|التصحيح: 200-210 ← 120-160 ضربة/دقيقة.
+antenatal|F|Fetal heart sound is heard by Pinard's (fetal stethoscope) after the 10th week of pregnancy.|يمكن سماع نبض الجنين بسماعة بينارد بعد الأسبوع العاشر من الحمل.|Correct: 10th week → 20th week.|التصحيح: الأسبوع 10 ← الأسبوع 20.
+antenatal|F|Fetal heart sound is heard by sonicaid as early as the 20th week of pregnancy.|يمكن سماع نبض الجنين بجهاز سونيكيد في وقت مبكر من الأسبوع العشرين.|Correct: 20th week → 10th week.|التصحيح: الأسبوع 20 ← الأسبوع 10.
+antenatal|T|Smoking during pregnancy may lead to ptyalism, nervousness and hyperemesis and makes pregnant women at increased risk of chest infections and thrombo-embolic disorders.|التدخين أثناء الحمل قد يؤدي إلى زيادة اللعاب والعصبية والغثيان المفرط، ويزيد من خطر عدوى الصدر واضطرابات الجلطات.||
+antenatal|F|The level of the fundus can be felt at the umbilical level by 11 weeks of gestation.|يمكن تحسس قمة الرحم عند مستوى السرة بحلول الأسبوع 11 من الحمل.|Correct: 11 weeks → 24 weeks.|التصحيح: 11 أسبوعًا ← 24 أسبوعًا.
+antenatal|F|In pregnancy the level of blood coagulation factors and white cell count will decrease.|خلال الحمل يقل مستوى عوامل تجلط الدم وعدد كريات الدم البيضاء.|Correct: decrease → increase.|التصحيح: يقل ← يزيد.
+abortion-care|T|Receiving available immunizations against infectious diseases is one of the preventive measures which should be taken to avoid the risk of spontaneous abortion.|تلقي التطعيمات المتاحة ضد الأمراض المعدية من الإجراءات الوقائية لتجنب خطر الإجهاض التلقائي.||
+mole|F|Pelvic inflammatory disease is one cause of hydatidiform mole (vesicular mole).|التهاب الحوض هو أحد أسباب الحمل العنقودي.|Correct: hydatidiform mole → ectopic pregnancy.|التصحيح: الحمل العنقودي ← الحمل خارج الرحم.
+previa|F|PV is indicated in case of placenta previa to confirm the diagnosis of the condition.|الفحص المهبلي (PV) يُشار إليه في المشيمة المنزاحة لتأكيد التشخيص.|Correct: indicated → contraindicated.|التصحيح: يُشار إليه ← ممنوع.
+#p=29
+antenatal|T|Pregnant women should be encouraged to consume a good quantity of fresh fruit and vegetables because they contain vitamin C that helps the absorption of iron and contributes to the fiber content which helps to prevent constipation.|يجب تشجيع الحوامل على تناول كمية جيدة من الفواكه والخضروات الطازجة لأنها تحتوي على فيتامين C الذي يساعد على امتصاص الحديد، وتساهم الألياف في منع الإمساك.||
+previa|T|Placenta previa is defined as bleeding from an abnormally situated placenta.|تُعرف المشيمة المنزاحة بأنها نزيف من مشيمة موجودة في مكان غير طبيعي.||
+antenatal|F|The pregnant woman must report at least 1 movement in 21 hours.|يجب على الحامل الإبلاغ عن حركة واحدة على الأقل للجنين خلال 21 ساعة.|Correct: 1 movement in 21 hours → 10 movements in 12 hours.|التصحيح: حركة واحدة في 21 ساعة ← 10 حركات في 12 ساعة.
+antenatal|F|Hot bath should be encouraged during pregnancy because it is stimulating, refreshing and relaxing.|يجب تشجيع الحمام الساخن أثناء الحمل لأنه منشط ومنعش ومريح.|Correct: encouraged → avoided.|التصحيح: يُشجع ← يُتجنب.
+antenatal|T|Antenatal visits should take place every 4 weeks before 28 weeks of gestation.|يجب أن تتم زيارات ما قبل الولادة كل 4 أسابيع قبل الأسبوع 28 من الحمل.||
+abruptio|T|Abruptio placenta is premature separation of a normally situated placenta.|انفصال المشيمة المبكر هو انفصال المشيمة الموجودة في مكان طبيعي قبل الأوان.||
+preg-signs|F|Goodell's sign is bluish discoloration of the cervix and vagina.|علامة جوديل هي تلون أزرق للعنق والمهبل.|Correct: Goodell's sign → Chadwick's sign.|التصحيح: علامة جوديل ← علامة تشادويك.
+antenatal|F|Fetal movements must be counted: 10 movements within 24 hours.|يجب عد 10 حركات للجنين خلال 24 ساعة.|Correct: 24 hours → 12 hours.|التصحيح: 24 ساعة ← 12 ساعة.
+eclampsia|F|The tonic stage of eclampsia is convulsion.|المرحلة التوترية من الإكلامبسيا هي التشنجات.|Correct: convulsion → generalized tonic spasm.|التصحيح: التشنجات ← تقلص توتري عام.
+preg-signs|F|Chadwick's sign is softening of the cervix, uterus and vagina during pregnancy.|علامة تشادويك هي تليين عنق الرحم والرحم والمهبل أثناء الحمل.|Correct: Chadwick's sign → Goodell's sign.|التصحيح: علامة تشادويك ← علامة جوديل.
+preg-signs|T|Amenorrhea means absence of menstruation.|انقطاع الطمث يعني غياب الدورة الشهرية.||
+preg-signs|T|Felt fetal movement is a positive sign of pregnancy.|تحسس حركة الجنين هو علامة إيجابية للحمل.||The bank keys this as True, but the usual textbook classification is: fetal movements felt by the examiner = positive sign; felt only by the mother (quickening) = presumptive sign.|البنك اعتبرها صح، لكن التصنيف المعتاد: حركة الجنين اللي يحسها الفاحص = علامة إيجابية؛ اللي تحسها الأم بس = علامة ظنية.
+preg-signs|T|Yellowish breast fluid present during pregnancy is called colostrum.|السائل الأصفر في الثدي أثناء الحمل يسمى اللبأ (Colostrum).||
+antenatal|T|Elements of antenatal care include health education.|تشمل عناصر الرعاية السابقة للولادة التثقيف الصحي.||
+preeclampsia|T|Signs of preeclampsia are hypertension, proteinuria, and edema.|علامات تسمم الحمل هي ارتفاع ضغط الدم، والبروتين في البول، والوذمة.||
+preeclampsia|T|Complications of preeclampsia include HELLP syndrome.|مضاعفات تسمم الحمل تشمل متلازمة HELLP.||
+preeclampsia|T|Explaining the plan and providing emotional support is a nursing management of mild preeclampsia.|شرح الخطة وتقديم الدعم النفسي جزء من الإدارة التمريضية لتسمم الحمل الخفيف.||
+eclampsia|T|Eclampsia is a life-threatening complication of pregnancy.|الإكلامبسيا مضاعفة تهدد حياة الحامل.||
+eclampsia|T|In the tonic stage of eclampsia the tongue may be bitten between the clenched teeth.|في المرحلة التوترية من الإكلامبسيا قد تُعض اللسان بين الأسنان المغلقة.||
+#p=30
+abortion-types|T|In missed abortion the fetus is dead and retained inside the uterus.|الإجهاض المفقود (Missed Abortion) هو جنين ميت محتجز داخل الرحم.||
+mole|F|Ectopic pregnancy is gross malformation of the trophoblast in which the chorionic villi proliferate and become vascular.|الحمل خارج الرحم هو تشوه كبير في المشيمة حيث تتكاثر الزغابات المشيمية وتصبح وعائية.|Correct: ectopic pregnancy → hydatidiform mole; vascular → avascular.|التصحيح: الحمل خارج الرحم ← الحمل العنقودي؛ وعائية ← غير وعائية.
+antenatal|F|From the abdominal palpation of the pregnant woman we can detect the condition of the vulva and vagina.|من خلال الجس البطني للحامل يمكننا الكشف عن حالة الفرج والمهبل.|Correct: condition of vulva and vagina → fetal lie and presentation.|التصحيح: حالة الفرج والمهبل ← وضع الجنين ومجيئه.
+antenatal|F|The placenta is completely formed and functioning from 20-21 weeks after fertilization.|تتشكل المشيمة بالكامل وتبدأ في العمل من الأسبوع 20-21 بعد الإخصاب.|Correct: 20-21 weeks → 10-12 weeks.|التصحيح: 20-21 أسبوعًا ← 10-12 أسبوعًا.
+antenatal|T|After 32 weeks of gestational age the mother is advised to come to the ANC unit every 2 weeks.|بعد عمر حملي 32 أسبوعًا تُنصح الأم بالمجيء إلى وحدة متابعة الحمل كل أسبوعين.||The first bank's schedule is every 2 weeks from 28 to 36 weeks, then weekly after 36 weeks.|جدول البنك الأول: كل أسبوعين من 28 لـ 36 أسبوع، وبعد 36 أسبوع كل أسبوع.
+danger-signs|T|DM may cause sudden IUFD during routine visits.|السكري قد يسبب وفاة الجنين داخل الرحم فجأة أثناء الزيارة الدورية.||
+preg-signs|T|Chadwick's sign is a violet discoloration of the vagina with early pregnancy.|علامة تشادويك هي تغير لون المهبل إلى بنفسجي في بداية الحمل.||
+gtp|F|Grand multipara is a woman pregnant for the first time.|متعددة الولادات الكبرى هي الحامل لأول مرة.|Correct: grand multipara → primigravida.|التصحيح: متعددة الولادات الكبرى ← البكرية (Primigravida).
+antenatal|T|Using enema and laxatives is contra-indicated during pregnancy.|استخدام الحقن الشرجية والملينات ممنوع أثناء الحمل.||
+antenatal|F|The normal fetal heart rate is 100-120 beats/minute.|معدل ضربات قلب الجنين الطبيعي هو 100-120 نبضة في الدقيقة.|Correct: 100-120 → 120-160 beats/minute.|التصحيح: 100-120 ← 120-160 نبضة/دقيقة.
+antenatal|T|Fetal heart sound is heard by Pinard's (fetal stethoscope) after the 20th week of pregnancy.|يُسمع صوت قلب الجنين بسماعة بينارد بعد الأسبوع العشرين من الحمل.||
+antenatal|T|The placenta is completely formed and functioning from 10-12 weeks after fertilization.|تتكون المشيمة بالكامل وتبدأ وظيفتها من الأسبوع 10-12 بعد الإخصاب.||
+antenatal|T|Fetal heart sound is heard by sonicaid as early as the 10th week of pregnancy.|يمكن سماع صوت قلب الجنين بجهاز السونيكيد في وقت مبكر من الأسبوع العاشر.||
+antenatal|F|The level of the fundus can be felt at the umbilical level by 36 weeks of gestation.|يُلمس مستوى قاع الرحم عند مستوى السرة في الأسبوع 36 من الحمل.|Correct: 36 weeks → 24 weeks.|التصحيح: 36 أسبوعًا ← 24 أسبوعًا.
+abortion-types|F|Abortion means termination of pregnancy before 17 weeks.|الإجهاض يعني إنهاء الحمل قبل الأسبوع السابع عشر.|Correct: 17 weeks → 24 weeks.|التصحيح: 17 أسبوعًا ← 24 أسبوعًا.
+preeclampsia|T|HELLP syndrome is a group of symptoms that occur in pregnant women with pre-eclampsia.|متلازمة HELLP هي مجموعة من الأعراض تحدث لدى الحوامل المصابات بتسمم الحمل.||The bank notes this item is disputed but keys True as the closest answer.|البنك كاتب إن عليها خلاف لكن الأقرب صح.
+#p=31
+antenatal|F|Supine hypotension is common and occurs in 50% of pregnant women.|انخفاض ضغط الدم أثناء الاستلقاء على الظهر شائع ويحدث لدى 50% من الحوامل.|Correct: 50% → 10%.|التصحيح: 50% ← 10%.
+antenatal|F|Airlines are permitted to transport pregnant women after the 32nd week without a certificate.|يُسمح لشركات الطيران بنقل الحوامل بعد الأسبوع 32 دون شهادة طبية.|Correct: permitted without a certificate → not permitted without a doctor's certificate.|التصحيح: مسموح بدون شهادة ← غير مسموح إلا بشهادة طبية.
+antenatal|F|Heartburn during pregnancy is caused by a high estrogen level.|تحدث حرقة المعدة أثناء الحمل بسبب ارتفاع مستوى الإستروجين.|Correct: estrogen → progesterone.|التصحيح: الإستروجين ← البروجسترون.
+gtp|F|Stillbirth is a fetus born dead before 20 weeks of gestation.|ولادة جنين ميت تعني ولادة جنين ميت قبل الأسبوع العشرين من الحمل.|Correct: before → after 20 weeks.|التصحيح: قبل ← بعد 20 أسبوعًا.
+gtp|F|Primigravida is a woman who is in her second or subsequent pregnancy.|البكرية (Primigravida) هي المرأة الحامل للمرة الثانية أو أكثر.|Correct: primigravida → multigravida.|التصحيح: Primigravida ← Multigravida.
+antenatal|F|During the 3rd trimester, the pregnant woman gains about 6-7 kg.|خلال الثلث الثالث من الحمل تزداد الحامل في الوزن حوالي 6-7 كجم.|Correct: 6-7 kg → 3-4 kg.|التصحيح: 6-7 كجم ← 3-4 كجم.
+htn-classes|F|Chronic hypertension is a new hypertension presenting at or after 20 weeks of gestation without proteinuria or other features of pre-eclampsia.|ارتفاع ضغط الدم المزمن هو ارتفاع جديد يظهر عند الأسبوع 20 أو بعده دون بروتين في البول أو علامات تسمم الحمل.|Correct: chronic hypertension → gestational hypertension.|التصحيح: ضغط مزمن ← ضغط الحمل (Gestational hypertension).
+antenatal|T|A pregnant woman is permitted to fly before 32 weeks.|يُسمح للحامل بالسفر بالطائرة قبل الأسبوع 32.||
+gtp|T|Gravida is any pregnancy, regardless of its duration.|الحمل (Gravida) يُحسب لأي حمل بغض النظر عن مدته.||
+antenatal|T|The placenta is completely formed and functioning from 10-12 weeks after fertilization.|تكون المشيمة مكتملة التكوين وتؤدي وظيفتها من 10-12 أسبوعًا بعد الإخصاب.||
+preg-signs|F|Amenorrhea indicates a positive sign of pregnancy.|يشير انقطاع الطمث إلى علامة إيجابية للحمل.|Correct: positive → presumptive.|التصحيح: إيجابية ← ظنية (Presumptive).

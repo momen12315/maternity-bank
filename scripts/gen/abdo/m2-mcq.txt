@@ -1,0 +1,280 @@
+# format: @concept|answerLetter|English question|Arabic question ; options: - English|Arabic ; optional ? note|arnote
+#p=31
+@preg-signs|d|Which of the following is the normal symptom of pregnancy in the first trimester?|أي من الأعراض التالية هو عرض طبيعي للحمل في الثلث الأول؟
+- Dyspnea|ضيق التنفس
+- Fetal movement|حركة الجنين
+- Palpation of fetal parts|جس أجزاء الجنين
+- Nausea and vomiting|الغثيان والقيء
+@danger-signs|d|Danger signs of pregnancy are the following except:|علامات الخطر للحمل هي التالية باستثناء:
+- Persistent abdominal pain|ألم بطني مستمر
+- Severe and persistent vomiting|القيء الشديد والمستمر
+- Sudden gush of fluid from vagina|تدفق مفاجئ للسائل من المهبل
+- Severe constipation|الإمساك الشديد
+@antenatal|c|The pregnant uterus reaches the umbilical level at:|يصل الرحم الحامل إلى مستوى السرة في:
+- 12 weeks|12 أسبوعًا
+- 18 weeks|18 أسبوعًا
+- 24 weeks|24 أسبوعًا
+- 30 weeks|30 أسبوعًا
+#p=32
+@abortion-types|b|Bleeding in early pregnancy means bleeding:|النزيف في بداية الحمل يعني النزيف:
+- After 20 weeks|بعد 20 أسبوعًا
+- Before 20 weeks|قبل 20 أسبوعًا
+- After 30 weeks|بعد 30 أسبوعًا
+- Before 30 weeks|قبل 30 أسبوعًا
+@previa|d|Classification of late pregnancy complications includes the following except:|تشمل تصنيفات مضاعفات الحمل المتأخر ما يلي باستثناء:
+- Placenta previa|المشيمة المنزاحة
+- Vasa previa|الأوعية المشيمية المتقدمة
+- Abruptio placenta|انفصال المشيمة
+- Abortion|الإجهاض
+@eclampsia|c|Clonic stage of eclampsia includes all the following except:|تشمل المرحلة التشنجية (Clonic) من الإكلامبسيا جميع ما يلي باستثناء:
+- Convulsions|التشنجات
+- Tongue may be bitten|عض اللسان
+- Eye rolled up|انقلاب العينين للأعلى
+- Face is congested|احتقان الوجه
+@gtp|b|Primigravida is:|البكرية (Primigravida) هي:
+- A woman who is in her second or subsequent pregnancy|امرأة في حملها الثاني أو اللاحق
+- A woman pregnant for the first time|امرأة حامل لأول مرة
+- A woman who has not given birth at more than 20 weeks|امرأة لم تلد بعد أكثر من 20 أسبوعًا
+@previa|a|Complete placenta previa is:|المشيمة المنزاحة الكاملة هي:
+- Placenta completely covers the internal os even when it is fully dilated|المشيمة تغطي الفتحة الداخلية بالكامل حتى عند التمدد الكامل
+- Placenta on LUS but does not reach the internal os|المشيمة على الجزء السفلي من الرحم لكنها لا تصل للفتحة الداخلية
+- Placenta reaches the internal os but does not cover it|المشيمة تصل إلى الفتحة الداخلية لكنها لا تغطيها
+@abortion-types|a|In inevitable abortion, the cervix is:|في الإجهاض الحتمي يكون عنق الرحم:
+- Dilated|متوسع
+- Closed|مغلق
+- Partly closed|مغلق جزئيًا
+@antenatal|c|The uterus may be higher than expected due to:|قد يكون الرحم أعلى من المتوقع بسبب:
+- Oligohydramnios|نقص السائل الأمنيوسي
+- Intrauterine growth retardation|تأخر النمو داخل الرحم
+- Multiple pregnancy|الحمل المتعدد
+@antenatal|d|Pelvic examination is done to determine:|يتم إجراء فحص الحوض لتحديد:
+- Fetal position & presentation|وضعية ومجيء الجنين
+- Disproportion between head & pelvis|عدم تناسب الرأس مع الحوض
+- Engagement of fetal head|دخول رأس الجنين
+- All the above|جميع ما سبق
+@preg-signs|c|All of the following are positive signs of pregnancy except:|جميع ما يلي علامات إيجابية للحمل باستثناء:
+- Palpate fetal parts|جس أجزاء الجنين
+- Hearing FHS|سماع دقات قلب الجنين
+- Amenorrhea|انقطاع الحيض
+- Felt fetal movement|الإحساس بحركة الجنين
+@antenatal|c|According to the schedule of antenatal visits, the pregnant woman who has 28 to 36 weeks of pregnancy should visit the clinic:|وفقًا لجدول زيارات ما قبل الولادة، يجب على الحامل من 28 إلى 36 أسبوعًا زيارة العيادة:
+- Every 4 weeks|كل 4 أسابيع
+- Every 5 weeks|كل 5 أسابيع
+- Every 2 weeks|كل أسبوعين
+- Every week|كل أسبوع
+@mole|b|Complications of vesicular (hydatidiform) mole include all of the following except:|تشمل مضاعفات الحمل العنقودي جميع ما يلي باستثناء:
+- Hemorrhage|النزيف
+- Cord prolapse|تدلي الحبل السري
+- Infection|العدوى
+- Choriocarcinoma|السرطان المشيمي
+#p=33
+@antenatal|a|During pregnancy:|أثناء الحمل:
+- Increase in plasma volume is greater than in RBCs|الزيادة في حجم البلازما أكبر من كريات الدم الحمراء
+- Increase in plasma volume is less than in RBCs|الزيادة في حجم البلازما أقل من كريات الدم الحمراء
+- Increase in plasma volume is the same as in RBCs|الزيادة في حجم البلازما متساوية مع كريات الدم الحمراء
+@abortion-types|c|Signs and symptoms of inevitable abortion include all the following except:|تشمل علامات وأعراض الإجهاض الحتمي جميع ما يلي باستثناء:
+- Severe bleeding|نزيف شديد
+- Cervix is open|عنق الرحم مفتوح
+- Pain absent|عدم وجود ألم
+@mole|b|A gross malformation of the trophoblast in which chorionic villi proliferate and become avascular:|تشوه كبير في الأرومة الغاذية تتكاثر فيه الزغابات المشيمية وتصبح بلا أوعية:
+- Quickening|الإحساس بحركة الجنين
+- Hydatidiform mole|الحمل العنقودي
+- Ectopic pregnancy|الحمل خارج الرحم
+@previa|b|The normal site for the placenta is:|الموقع الطبيعي للمشيمة هو:
+- Lower uterine segment|الجزء السفلي من الرحم
+- Upper uterine segment|الجزء العلوي من الرحم
+- Cavity of the uterus|تجويف الرحم
+@antenatal|b|The schedule of antenatal visits of a pregnant woman at (15) weeks of pregnancy is:|جدول زيارات الحمل للحامل في الأسبوع 15 من الحمل هو:
+- Visit every 3 months|زيارة كل 3 أشهر
+- One visit every month|زيارة واحدة كل شهر
+- Visit every 2 months|زيارة كل شهرين
+- One visit every two months|زيارة واحدة كل شهرين
+@antenatal|d|Which abdominal grip is used to assess the descent of the head in a pregnant woman?|أي مناورة بطنية تُستخدم لتقييم نزول رأس الجنين في الحامل؟
+- Fundal|الفحص القاعي
+- Lateral|الفحص الجانبي
+- Pelvic-1|الحوضي الأول
+- Pelvic-2|الحوضي الثاني
+@antenatal|c|Which is the main source of estrogen and progesterone after the 3 months of pregnancy?|ما هو المصدر الرئيسي للإستروجين والبروجسترون بعد 3 أشهر من الحمل؟
+- Hypothalamus|تحت المهاد
+- Pituitary gland|الغدة النخامية
+- Placenta|المشيمة
+- Ovary|المبيض
+@antenatal|d|Physiological anemia in pregnancy is due to:|فقر الدم الفسيولوجي أثناء الحمل يحدث بسبب:
+- Decreased dietary intake|انخفاض تناول الغذاء
+- Reduced iron absorption|انخفاض امتصاص الحديد
+- Decreased RBC production|نقص إنتاج كريات الدم الحمراء
+- Hemodilution due to increased plasma|تخفيف الدم بسبب زيادة حجم البلازما
+@preeclampsia|a|In severe preeclampsia the hypertension is:|في تسمم الحمل الشديد يكون ارتفاع الضغط:
+- More than 160/110|أكثر من 160/110
+- Less than 120/80|أقل من 120/80
+- Not reaching 160/110|لا يصل إلى 160/110
+- From 80-120|من 80 إلى 120
+@antenatal|c|Aysel is a pregnant woman and her last menstrual period started on 1-3-2016, so the expected date of delivery will be:|أيسل امرأة حامل وبدأت آخر دورة شهرية لها في 1-3-2016، لذا تاريخ الولادة المتوقع سيكون:
+- 29-12-2016 ± 15 days|29-12-2016 ± 15 يومًا
+- 11-10-2016 ± 15 days|11-10-2016 ± 15 يومًا
+- 8-12-2016 ± 15 days|8-12-2016 ± 15 يومًا
+- 8-1-2017 ± 15 days|8-1-2017 ± 15 يومًا
+@true-false-labor|b|The most certain sign of the onset of labor is:|أوضح علامة على بداية المخاض هي:
+- Show|ظهور الإفراز الدموي
+- Regular contractions|انقباضات منتظمة
+- Dilatation of the cervical os|اتساع عنق الرحم
+- Rupture of the membranes|تمزق الأغشية
+? The bank marks this item as disputed: some sources consider progressive cervical dilatation the most certain sign of true labor.|البنك كاتب إن عليها خلاف: بعض المصادر بتعتبر اتساع عنق الرحم المستمر هو أوضح علامة للولادة الحقيقية.
+#p=34
+@antenatal|a|For a routine pregnancy, during which period should the woman visit the clinic monthly?|في الحمل الطبيعي، خلال أي فترة يجب على المرأة زيارة العيادة شهريًا؟
+- During the first and second trimester only|خلال الثلث الأول والثاني فقط
+- During the third trimester only|خلال الثلث الثالث فقط
+- Between 28-36 weeks|بين الأسبوع 28 و36
+- During the ninth month|خلال الشهر التاسع
+@preg-signs|b|Morning sickness during the first trimester is in response to an increasing level of:|يحدث غثيان الصباح خلال الثلث الأول استجابة لزيادة مستوى:
+- Follicle stimulating hormone|الهرمون المنبه للحويصلات
+- Human gonadotropin hormone|هرمون موجهة الغدد التناسلية المشيمائية البشرية
+- Gonadotropin releasing hormone|الهرمون المطلق لموجهة الغدد التناسلية
+- Luteinizing hormone|الهرمون اللوتيني
+@preg-signs|a|Absence of menstruation is:|غياب الدورة الشهرية يسمى:
+- Amenorrhea|انقطاع الطمث
+- Menorrhea|الدورة الشهرية
+@eclampsia|b|It is characterized by high blood pressure, protein in urine and coma:|يتميز بارتفاع ضغط الدم، ووجود بروتين في البول والغيبوبة:
+- Preeclampsia|تسمم الحمل
+- Eclampsia|تسمم الحمل مع نوبات
+@abortion-types|a|Bleeding before 20 weeks of gestation is:|النزيف قبل الأسبوع 20 من الحمل هو:
+- Early bleeding|نزيف مبكر
+- Late bleeding|نزيف متأخر
+@preg-signs|a|...... is bluish discoloration of the cervix, vagina, and labia during pregnancy.|...... هو تلون أزرق للعنق والمهبل والشفرين أثناء الحمل.
+- Chadwick's sign|علامة تشادويك
+- Goodell's sign|علامة جوديل
+@htn-classes|a|Gestational hypertension manifests:|ارتفاع ضغط الدم الحملي يظهر:
+- Without proteinuria|بدون بروتين في البول
+- With proteinuria|مع بروتين في البول
+@antenatal|a|Excessive number of red blood cells means:|زيادة عدد كريات الدم الحمراء تعني:
+- Polycythemia|زيادة كريات الدم الحمراء
+- Thrombocytopenia|نقص الصفائح الدموية
+@abruptio|b|All of the following are signs of the concealed type of abruptio placenta except:|جميع العلامات التالية تشير إلى انفصال المشيمة من النوع المخفي ما عدا:
+- Fetal heart sound can't be heard|لا يمكن سماع نبض الجنين
+- Lax abdomen|بطن رخوة
+- Fetal parts can't be felt|لا يمكن تحسس أعضاء الجنين
+@mole|c|Which of the following symptoms occurs with a hydatidiform mole?|أي من الأعراض التالية تحدث مع الحمل العنقودي؟
+- Heavy, bright red bleeding every 21 days|نزيف غزير أحمر فاتح كل 21 يومًا
+- Fetal cardiac motion after 6 weeks gestation|حركة قلب الجنين بعد 6 أسابيع من الحمل
+- Positive pregnancy test result in highly diluted urine 1:500|نتيجة اختبار حمل إيجابية في بول مخفف جدًا 1:500
+@antenatal|a|Peeling of the skin (of the newborn) occurs within 2-4 weeks:|تقشير الجلد يحدث خلال 2-4 أسابيع:
+- Desquamation|تقشير
+- Mongolian spots|بقع منغولية
+@antenatal|a|Sudden stimulus causes the arms to fly out and up, tremble and slowly relax:|المثير المفاجئ يجعل الذراعين تتحركان للأعلى والخارج وترتجفان ثم ترتخيان ببطء:
+- Moro reflex|انعكاس مورو
+- Grasping reflex|انعكاس القبض
+@antenatal|a|Ectoderm forms:|الطبقة الخارجية (الإكتوديرم) تُكوّن:
+- Skin & nervous system|الجلد والجهاز العصبي
+- Bone & muscles|العظام والعضلات
+@labor-care|a|Deceleration (in fetal heart rate) means:|الهبوط في معدل ضربات قلب الجنين يعني:
+- Bradycardia|بطء ضربات القلب
+- Tachycardia|سرعة ضربات القلب
+@antenatal|a|...... is the period from the beginning of the third month till the time of birth.|...... هي الفترة من بداية الشهر الثالث حتى موعد الولادة.
+- Fetal stage|المرحلة الجنينية (Fetal)
+- Embryonic stage|المرحلة المضغية (Embryonic)
+#p=35
+@antenatal|b|The weight of the non-gravid uterus ranges from:|يتراوح وزن الرحم غير الحامل من:
+- 900-1000 gm|900-1000 جم
+- 50-60 gm|50-60 جم
+- 20-30 gm|20-30 جم
+- 80-90 gm|80-90 جم
+@preeclampsia|c|In mild pre-eclampsia, the hypertension is:|في تسمم الحمل البسيط يكون ارتفاع ضغط الدم:
+- More than 160/110|أكثر من 160/110
+- Less than 120/80|أقل من 120/80
+- Not reaching 160/110|لا يصل إلى 160/110
+? The answer is not marked in the scan; mild pre-eclampsia is BP ≥ 140/90 but below 160/110.|الإجابة مش متعلم عليها في الورق؛ تسمم الحمل البسيط ضغط ≥ 140/90 لكن أقل من 160/110.
+@abortion-types|c|In incomplete abortion, the cervix is:|في الإجهاض غير الكامل يكون عنق الرحم:
+- Closed|مغلقًا
+- Opened|مفتوحًا
+- Partly closed|مغلقًا جزئيًا
+@antenatal|b|The placenta is completely formed and functioning from:|تكون المشيمة مكتملة التكوين وتبدأ في أداء وظيفتها من:
+- 6-7 weeks after fertilization|6-7 أسابيع بعد الإخصاب
+- 10-12 weeks after fertilization|10-12 أسبوعًا بعد الإخصاب
+- 15-17 weeks after fertilization|15-17 أسبوعًا بعد الإخصاب
+@preg-signs|d|Positive signs of pregnancy include:|تشمل العلامات المؤكدة للحمل:
+- Amenorrhea|انقطاع الطمث
+- Nausea and vomiting|الغثيان والقيء
+- Urinary frequency|كثرة التبول
+- Visualization of fetal sac by ultrasound|رؤية كيس الجنين بالموجات فوق الصوتية
+@preeclampsia|d|In mild pre-eclampsia, the nurse should instruct the woman about:|في تسمم الحمل البسيط يجب على الممرضة توجيه المرأة إلى:
+- Decrease activities and promote bed rest|تقليل الأنشطة وتشجيع الراحة في السرير
+- Check urine for protein|فحص البول للكشف عن البروتين
+- Lie in left lateral position|الاستلقاء على الجانب الأيسر
+- All the above|كل ما سبق
+@abruptio|c|One of the following is NOT a cause of bleeding in early pregnancy:|أحد ما يلي ليس سببًا للنزيف في بداية الحمل:
+- Abortion|الإجهاض
+- Ectopic pregnancy|الحمل خارج الرحم
+- Abruptio placenta (accidental hemorrhage)|انفصال المشيمة المبكر (النزيف العرضي)
+- Hydatidiform mole (vesicular mole)|الحمل العنقودي
+@preeclampsia|d|Severe pre-eclampsia is characterized by:|يتميز تسمم الحمل الشديد بـ:
+- BP ≥ 160/110 mmHg|ضغط الدم أكبر من أو يساوي 160/110 ملم زئبق
+- Proteinuria ≥ 2+ or 3+ dipstick|وجود بروتين في البول بدرجة 2+ أو 3+ أو أكثر بشريط الفحص
+- Oliguria or anuria|قلة البول أو انقطاعه
+- All the above|كل ما سبق
+@antenatal|d|Before 28 weeks gestation, antenatal visits should take place:|قبل الأسبوع 28 من الحمل يجب أن تكون زيارات متابعة الحمل:
+- Every 2 weeks|كل أسبوعين
+- Every week|كل أسبوع
+- Every 3 weeks|كل 3 أسابيع
+- Every 4 weeks|كل 4 أسابيع
+@preg-signs|c|Quickening occurs in a primigravida:|يحدث الشعور الأول بحركة الجنين لدى الحامل لأول مرة:
+- Between the 16th and 18th week|بين الأسبوع 16 و18
+- Between the 20th and 25th week|بين الأسبوع 20 و25
+- Between the 18th and 20th week|بين الأسبوع 18 و20
+- After the 25th week|بعد الأسبوع 25
+@antenatal|b|Expected date of delivery is calculated as follows:|يتم حساب تاريخ الولادة المتوقع كما يلي:
+- First day of LMP + 6 days + 8 months|أول يوم من آخر دورة + 6 أيام + 8 أشهر
+- First day of LMP + 7 days + 9 months|أول يوم من آخر دورة + 7 أيام + 9 أشهر
+- First day of LMP + 8 days + 9 months|أول يوم من آخر دورة + 8 أيام + 9 أشهر
+#p=36
+@preeclampsia|c|Mild pre-eclampsia is characterized by all the following except:|يتميز تسمم الحمل البسيط بكل ما يلي ما عدا:
+- Proteinuria 1+|وجود بروتين في البول بدرجة 1+
+- Hypertension but not reaching 160/110|ارتفاع ضغط الدم دون الوصول إلى 160/110
+- Oliguria or anuria|قلة البول أو انقطاعه
+@preg-signs|b|Positive signs of pregnancy include:|تشمل العلامات المؤكدة للحمل:
+- Amenorrhea|انقطاع الطمث
+- Felt fetal movement|الإحساس بحركة الجنين
+- Fatigue|الإرهاق
+- Urinary frequency|كثرة التبول
+@antenatal|d|During the 3rd trimester, the pregnant woman gains in weight about:|خلال الثلث الثالث تزداد الحامل في الوزن بحوالي:
+- From 5-6 kg|من 5-6 كجم
+- From 1-2 kg|من 1-2 كجم
+- From 6-7 kg|من 6-7 كجم
+- From 3-4 kg|من 3-4 كجم
+@antenatal|c|Excessive mucous discharge from the genital tract means:|الإفراز المخاطي الزائد من الجهاز التناسلي يعني:
+- Primipara|امرأة ولدت مرة واحدة
+- Lochia rubra|الهلابة الحمراء
+- Leucorrhea|الإفرازات المهبلية البيضاء
+@antenatal|c|Fatma is a pregnant woman and her last menstrual period started on 1-3-2020, so the expected date of delivery will be:|فاطمة امرأة حامل وبدأت آخر دورة شهرية لها في 1-3-2020، لذلك سيكون التاريخ المتوقع للولادة:
+- 29-12-2020 ± 15 days|29-12-2020 ± 15 يومًا
+- 11-10-2020 ± 15 days|11-10-2020 ± 15 يومًا
+- 8-12-2020 ± 15 days|8-12-2020 ± 15 يومًا
+- 8-1-2021 ± 15 days|8-1-2021 ± 15 يومًا
+@danger-signs|d|The danger signs during pregnancy are:|علامات الخطر أثناء الحمل هي:
+- Persistent vomiting|القيء المستمر
+- Severe persistent abdominal pain|ألم شديد ومستمر بالبطن
+- Vaginal bleeding|النزيف المهبلي
+- All the above|كل ما سبق
+@antenatal|d|Elements of antenatal care include:|تشمل عناصر رعاية ما قبل الولادة:
+- Health education|التثقيف الصحي
+- Physical examination|الفحص البدني
+- Complete history taking|أخذ التاريخ الصحي الكامل
+- All the above|كل ما سبق
+@abortion-types|b|In threatened abortion the cervical os is:|في الإجهاض المنذر تكون فتحة عنق الرحم:
+- Dilated|متسعة
+- Closed|مغلقة
+- Partly closed|مغلقة جزئيًا
+@antenatal|d|Which investigation should be repeated at 36 weeks of gestation?|أي فحص يجب إعادته عند 36 أسبوعًا من الحمل؟
+- Toxoplasmosis test|فحص التوكسوبلازما
+- Blood group (ABO, Rh)|فصيلة الدم
+- Urine test (protein & glucose)|تحليل البول (بروتين وسكر)
+- Hemoglobin (Hb) test|تحليل الهيموجلوبين
+@abortion-types|c|Which type of abortion is characterized by mild, bright red vaginal bleeding and a closed cervical os?|أي نوع من الإجهاض يتميز بنزيف مهبلي خفيف أحمر فاتح وعنق رحم مغلق؟
+- Inevitable abortion|إجهاض حتمي
+- Missed abortion|إجهاض منسي
+- Threatened abortion|إجهاض منذر
+- Incomplete abortion|إجهاض غير كامل
+@htn-classes|b|Gestational hypertension is diagnosed when new hypertension (140/90) occurs:|يُشخص ضغط الحمل عندما يحدث ارتفاع جديد (140/90) في:
+- Before 20 weeks gestation|قبل 20 أسبوع حمل
+- At or after 20 weeks gestation without proteinuria|عند أو بعد 20 أسبوع حمل بدون زلال في البول
+- After 6 weeks post partum|بعد 6 أسابيع من الولادة
+- Only in the presence of seizures|فقط في وجود تشنجات
