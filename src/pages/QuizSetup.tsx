@@ -2,7 +2,7 @@ import { LessonName } from '../components/LessonName';
 import { ModelExam } from '../components/ModelExam';
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
-import { byConcept, byLesson, conceptItems, items, lessons } from '../bank';
+import { byConcept, byLesson, conceptItems, items, lessons, mainLessons } from '../bank';
 import { buildQuiz, lessonRange, shuffle } from '../engine/select';
 import { createSession, defaults } from '../engine/session';
 import { entityName, kind } from '../i18n';
@@ -70,7 +70,7 @@ function Setup({
     const saved = state.quiz
       ? { ...state.quiz, lessons: state.quiz.lessons.filter((id) => byLesson.has(id)) }
       : null;
-    const selectedGroup = lessons.filter(l => l.group === group);
+    const selectedGroup = group === 'main' ? mainLessons : lessons.filter(l => l.group === group);
     let base = lesson ? defaults(state, [lesson]) : selectedGroup.length
       ? defaults(state, selectedGroup.map(l => l.id)) : saved ?? defaults(state, ids);
     if (base.lessons.some(id => !ids.includes(id))) {

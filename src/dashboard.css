@@ -954,3 +954,7 @@ body::after { content: ''; position: fixed; inset: 0; z-index: 2147483000; point
   margin-block: .4rem .8rem;
 }
 .catalog-intro p { margin: 0; color: var(--muted); flex: 1 1 16rem; }
+
+/* bank picker: main bank / «بنك عبده السس» / both */
+.bank-picker { display: grid; gap: .6rem; }
+.bank-picker h2 { margin: 0; font-size: 1rem; }
