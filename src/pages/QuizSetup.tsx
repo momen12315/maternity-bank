@@ -2,7 +2,8 @@ import { LessonName } from '../components/LessonName';
 import { ModelExam } from '../components/ModelExam';
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
-import { byConcept, byLesson, conceptItems, items, lessons, mainLessons } from '../bank';
+import { abdoLessons, byConcept, byLesson, conceptItems, items, lessons, lessonsOf, mainLessons } from '../bank';
+import { bankChoices, useBankChoice, type BankChoice } from '../store/bankChoice';
 import { buildQuiz, lessonRange, shuffle } from '../engine/select';
 import { createSession, defaults } from '../engine/session';
 import { entityName, kind } from '../i18n';
@@ -56,6 +57,11 @@ function Setup({
   typeParam: Kind | null;
 }) {
   const { state, set } = useBank();
+  const fromParams: BankChoice | null =
+    group === 'main' || group === 'abdo' ? group : lesson ? (byLesson.get(lesson)?.group === 'abdo' ? 'abdo' : 'main') : concept ? 'all' : null;
+  const [choice, choose] = useBankChoice(fromParams);
+  const pool = lessonsOf(choice);
+  const poolIds = pool.map((l) => l.id);
   const number = useNumber();
   const navigate = useNavigate();
   const [opts, setOpts] = useState<QuizOptions>(() => {
@@ -68,11 +74,11 @@ function Setup({
       };
     }
     const saved = state.quiz
-      ? { ...state.quiz, lessons: state.quiz.lessons.filter((id) => byLesson.has(id)) }
+      ? { ...state.quiz, lessons: state.quiz.lessons.filter((id) => poolIds.includes(id)) }
       : null;
     const selectedGroup = group === 'main' ? mainLessons : lessons.filter(l => l.group === group);
     let base = lesson ? defaults(state, [lesson]) : selectedGroup.length
-      ? defaults(state, selectedGroup.map(l => l.id)) : saved ?? defaults(state, ids);
+      ? defaults(state, selectedGroup.map(l => l.id)) : saved?.lessons.length ? saved : defaults(state, poolIds);
     if (base.lessons.some(id => !ids.includes(id))) {
       const topicItems = [...new Set(base.lessons.flatMap(id => byLesson.get(id)?.items.map(q => q.uid) ?? []))];
       const selected = new Set(topicItems);
@@ -81,10 +87,10 @@ function Setup({
     return typeParam ? { ...base, types: [typeParam] } : base;
   });
   const [scope, setScope] = useState<Scope>(() =>
-    lesson || concept || opts.lessons.length !== ids.length ? 'pick' : 'all',
+    lesson || concept || opts.lessons.length !== poolIds.length ? 'pick' : 'all',
   );
-  const [first, setFirst] = useState(ids[0]);
-  const [last, setLast] = useState(ids[ids.length - 1]);
+  const [first, setFirst] = useState(poolIds[0]);
+  const [last, setLast] = useState(poolIds[poolIds.length - 1]);
   useEffect(() => {
     set((state) => ({ ...state, quiz: opts }));
   }, [opts, set]);
@@ -110,14 +116,34 @@ function Setup({
   }
   function chooseScope(next: Scope) {
     setScope(next);
-    if (next === 'all') patch({ lessons: ids, topicItems: undefined, concept: undefined });
-    if (next === 'range') patch({ topicItems: undefined, concept: undefined, lessons: lessonRange(ids, first, last) });
+    if (next === 'all') patch({ lessons: poolIds, topicItems: undefined, concept: undefined });
+    if (next === 'range') patch({ topicItems: undefined, concept: undefined, lessons: lessonRange(poolIds, first, last) });
   }
   function pickRange(a: string, b: string) {
     setFirst(a);
     setLast(b);
-    patch({ topicItems: undefined, concept: undefined, lessons: lessonRange(ids, a, b) });
+    patch({ topicItems: undefined, concept: undefined, lessons: lessonRange(poolIds, a, b) });
   }
+  function chooseBank(next: BankChoice) {
+    const nextIds = lessonsOf(next).map((l) => l.id);
+    choose(next);
+    setScope('all');
+    setFirst(nextIds[0]);
+    setLast(nextIds[nextIds.length - 1]);
+    patch({ lessons: nextIds, topicItems: undefined, concept: undefined });
+  }
+  /** In «الاتنين» the two banks are listed apart; numbers count inside the chosen bank. */
+  const parts = choice === 'all'
+    ? [{ label: 'البنك الأساسي', list: mainLessons }, { label: 'بنك عبده السس', list: abdoLessons }]
+    : [{ label: '', list: pool }];
+  const options = parts.map(({ label, list }) => {
+    const rows = list.map((l, i) => (
+      <option key={l.id} value={l.id}>
+        {number(i + 1)} · {entityName(l, state.settings.language)}
+      </option>
+    ));
+    return label ? <optgroup key={label} label={label}>{rows}</optgroup> : rows;
+  });
   function preset(
     selected: string[],
     kinds: QuizOptions['types'] = [...types],
@@ -132,7 +158,7 @@ function Setup({
       if (checked) chosen.add(l.id);
       else chosen.delete(l.id);
     }
-    patch({ topicItems: undefined, concept: undefined, lessons: ids.filter((id) => chosen.has(id)) });
+    patch({ topicItems: undefined, concept: undefined, lessons: poolIds.filter((id) => chosen.has(id)) });
   }
   function setAmount(n: 'all' | number) {
     if (n === 'all') patch({ count: 'all' });
@@ -159,6 +185,17 @@ function Setup({
       <ModelExam />
 
       <section className="block">
+        <h2>البنك</h2>
+        <div className="seg" role="group" aria-label="اختيار البنك">
+          {bankChoices.map(({ id, label }) => (
+            <button key={id} type="button" aria-pressed={choice === id} onClick={() => chooseBank(id)}>
+              {label}
+            </button>
+          ))}
+        </div>
+      </section>
+
+      <section className="block">
         <h2>الدروس</h2>
         <div className="seg" role="group" aria-label="اختيار الدروس">
           {(Object.keys(scopeNames) as Scope[]).map((s) => (
@@ -172,21 +209,13 @@ function Setup({
             <label>
               من درس
               <select value={first} onChange={(e) => pickRange(e.target.value, last)}>
-                {lessons.map((l) => (
-                  <option key={l.id} value={l.id}>
-                    {number(l.index)} · {entityName(l, state.settings.language)}
-                  </option>
-                ))}
+                {options}
               </select>
             </label>
             <label>
               إلى درس
               <select value={last} onChange={(e) => pickRange(first, e.target.value)}>
-                {lessons.map((l) => (
-                  <option key={l.id} value={l.id}>
-                    {number(l.index)} · {entityName(l, state.settings.language)}
-                  </option>
-                ))}
+                {options}
               </select>
             </label>
             <small>{number(opts.lessons.length)} دروس محددة</small>
@@ -195,31 +224,34 @@ function Setup({
         {scope === 'pick' && (
           <>
             <div className="chip-row" role="group" aria-label="اختيارات سريعة">
-              <button type="button" onClick={() => preset(ids, ['mcq'])}>
+              <button type="button" onClick={() => preset(poolIds, ['mcq'])}>
                 كل MCQ
               </button>
-              <button type="button" onClick={() => preset(ids, ['tf'])}>
+              <button type="button" onClick={() => preset(poolIds, ['tf'])}>
                 كل صح/غلط
               </button>
-              <button type="button" onClick={() => preset(ids, [...types], 'bad')}>
+              <button type="button" onClick={() => preset(poolIds, [...types], 'bad')}>
                 أخطائي
               </button>
             </div>
-            <div className="topic-checks">
-              {lessons.map((l) => (
-                <label className="choice" key={l.id}>
-                  <input
-                    type="checkbox"
-                    checked={opts.lessons.includes(l.id)}
-                    onChange={(e) => toggleGroup([l], e.target.checked)}
-                  />
-                  <span>
-                    <bdi>{number(l.index)}</bdi> · <LessonName of={l} />
-                  </span>
-                  <bdi className="chip">{number(l.items.length)}</bdi>
-                </label>
-              ))}
-            </div>
+            {parts.map(({ label, list }) => (
+              <div className="topic-checks" key={label || 'pool'}>
+                {label && <h3 className="topic-checks-head">{label}</h3>}
+                {list.map((l, i) => (
+                  <label className="choice" key={l.id}>
+                    <input
+                      type="checkbox"
+                      checked={opts.lessons.includes(l.id)}
+                      onChange={(e) => toggleGroup([l], e.target.checked)}
+                    />
+                    <span>
+                      <bdi>{number(i + 1)}</bdi> · <LessonName of={l} />
+                    </span>
+                    <bdi className="chip">{number(l.items.length)}</bdi>
+                  </label>
+                ))}
+              </div>
+            ))}
           </>
         )}
       </section>

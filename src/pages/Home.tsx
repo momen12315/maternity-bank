@@ -1,6 +1,6 @@
 import { LessonName } from '../components/LessonName';
 import { Link, useSearchParams } from 'react-router-dom';
-import { abdoLessons, byId, byLesson, items, lessons, mainLessons, searchIndex } from '../bank';
+import { abdoLessons, byId, byLesson, items, lessons, lessonsOf, mainLessons, searchIndex } from '../bank';
 import { kind } from '../i18n';
 import { types } from '../types';
 import { BankTopBar } from '../components/BankChrome';
@@ -12,16 +12,10 @@ import { searchKey } from '../engine/normalize';
 
 import { useBank, useNumber } from '../store/context';
 import { ConceptSearchResults } from './Notes';
-import { useBankChoice, type BankChoice } from '../store/bankChoice';
+import { bankChoices as choices, useBankChoice, type BankChoice } from '../store/bankChoice';
 
-const choices: { id: BankChoice; label: string }[] = [
-  { id: 'main', label: 'البنك الأساسي' },
-  { id: 'abdo', label: 'بنك عبده السس' },
-  { id: 'all', label: 'الاتنين' },
-];
-const pick = (choice: BankChoice) => (choice === 'main' ? mainLessons : choice === 'abdo' ? abdoLessons : lessons);
 
-function BankPicker({ choice, onChoose }: { choice: BankChoice; onChoose: (next: BankChoice) => void }) {
+export function BankPicker({ choice, onChoose }: { choice: BankChoice; onChoose: (next: BankChoice) => void }) {
   return (
     <section className="card bank-picker" aria-labelledby="bank-picker-heading">
       <h2 id="bank-picker-heading">هتذاكر من أنهي بنك؟</h2>
@@ -36,7 +30,7 @@ function BankPicker({ choice, onChoose }: { choice: BankChoice; onChoose: (next:
 
 function BankHero({ choice }: { choice: BankChoice }) {
   const number = useNumber();
-  const shown = pick(choice);
+  const shown = lessonsOf(choice);
   const count = shown.reduce((n, l) => n + l.items.length, 0);
   return (
     <section className="hero">

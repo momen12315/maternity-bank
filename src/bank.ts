@@ -65,6 +65,9 @@ export const abdoLessons = printedLessons
   .map((lesson, i) => ({ ...lesson, index: topicLessons.length + i + 1 }));
 export const mainLessons = topicLessons;
 export const lessons = [...topicLessons, ...abdoLessons];
+/** Lessons of the bank the student picked (main / «بنك عبده السس» / both). */
+export const lessonsOf = (choice: 'main' | 'abdo' | 'all') =>
+  choice === 'main' ? mainLessons : choice === 'abdo' ? abdoLessons : lessons;
 export const items = lessons.flatMap((lesson) => lesson.items);
 export const byId = new Map(items.map((item) => [item.uid, item]));
 export const byLesson = new Map(lessons.map((lesson) => [lesson.id, lesson]));

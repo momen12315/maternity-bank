@@ -132,8 +132,8 @@ export function mcqs(file) {
   return out;
 }
 
-const M2 = 'Abdo · Module 2';
-const M3 = 'Abdo · Module 3';
+const M2 = 'Abdo M2';
+const M3 = 'Abdo M3';
 /** [id, title, titleAr, descAr, items] in bank order */
 export const sections = [
   ['abdo-m2-define', M2 + ' · Definitions', 'موديول 2 · التعريفات', 'Antenatal care، علامات الحمل، تسمم الحمل والنزيف', defines('m2-define-1.txt')],
