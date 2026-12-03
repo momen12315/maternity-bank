@@ -91,7 +91,7 @@ it('ranks exactly the concepts associated with wrong answers and opens a quiz wi
   );
 });
 it('holds self-grading until the exam is finished and updates history and progress once', () => {
-  const item = items.find((item) => item.t === 'define')!;
+  const item = items.find((item) => item.t === 'list')!;
   const state = newProgress();
   const session = createSession([item], { ...defaults(state, [item.lessonId]), mode: 'exam' });
   session.responses[item.uid] = 'draft';

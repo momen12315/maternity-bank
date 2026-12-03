@@ -2,7 +2,7 @@ import { cleanup, fireEvent, render, screen, within } from '@testing-library/rea
 import { afterEach, expect, it, vi } from 'vitest';
 import { MemoryRouter } from 'react-router-dom';
 import index from '../data/lessons.json';
-import { byConcept, items, lessons, printedLessons, topicLessons } from '../src/bank';
+import { byConcept, items, lessons, printedLessons } from '../src/bank';
 import { Answer, OptionText, Prompt } from '../src/components/Question';
 import { Catalog } from '../src/pages/Home';
 import { LessonStudy } from '../src/pages/Study';
@@ -66,8 +66,6 @@ it('groups every printed question into one topic lesson, keeping printed order, 
 });
 it('keeps topic study links and covers every printed question once', () => {
   expect(lessons.flatMap(l => l.items.map(q => q.uid)).sort()).toEqual(printedLessons.flatMap(l=>l.items.map(q=>q.uid)).sort());
-  expect(topicLessons.some(l => l.group === 'abdo')).toBe(false);
-  expect(lessons.filter(l => l.group === 'abdo').flatMap(l => l.items.map(q => q.uid)).sort()).toEqual(printedLessons.filter(l => l.group === 'abdo').flatMap(l => l.items.map(q => q.uid)).sort());
 });
 it('opens and verifies the شرح panel of every bank item', () => {
   for (const lesson of lessons) {

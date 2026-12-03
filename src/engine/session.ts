@@ -64,7 +64,7 @@ export function finishSession(state: State, now = Date.now()): State {
     const response = session.responses[uid];
     if (
       session.options.mode === 'exam' &&
-      (item.t === 'define' || item.t === 'list') &&
+      item.t === 'list' &&
       answered(response)
     ) {
       result.pending?.push(uid);

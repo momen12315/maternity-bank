@@ -137,6 +137,18 @@ function Inputs({
         </div>
       );
     case 'define':
+      return (
+        <label>
+          اكتب التعريف بأسلوبك (الكلمات المهمة أو كلمة قريبة منها تتحسب صح)
+          <textarea
+            dir="auto"
+            rows={3}
+            disabled={locked}
+            value={typeof response === 'string' ? response : ''}
+            onChange={(e) => change(e.target.value)}
+          />
+        </label>
+      );
     case 'list':
       return session.options.mode === 'exam' ? (
         <label>
@@ -186,7 +198,8 @@ function Runner({ session }: { session: Session }) {
   const revealed = session.revealed.includes(uid);
   const response = session.responses[uid];
   const review = session.review.includes(uid);
-  const recalled = item?.t === 'define' || item?.t === 'list';
+  const recalled = item?.t === 'list';
+  const typed = item?.t === 'fill' || item?.t === 'define';
   const translated = !!state.translated?.[uid];
   const language = translated ? 'both' : state.settings.language;
   const total = session.ids.length;
@@ -299,12 +312,13 @@ function Runner({ session }: { session: Session }) {
           }}
           locked={!!currentGrade && !recalled}
         />
-        {practice && item.t === 'fill' && !revealed && !currentGrade && (
+        {practice && typed && !revealed && !currentGrade && (
           <button onClick={reveal}>اظهر الإجابة</button>
         )}
         {currentGrade && practice && (
           <p role="status" className={currentGrade.correct ? 'right feedback' : 'wrong feedback'}>
-            {currentGrade.correct ? '✓ إجابة صحيحة' : '✗ إجابة خاطئة'}{' '}
+            {currentGrade.correct ? '✓ إجابة صحيحة' : currentGrade.score > 0 ? '½ إجابة قريبة' : '✗ إجابة خاطئة'}{' '}
+            {item.t === 'define' && <>· كلمات مهمة صح: </>}
             {currentGrade.detail === 'sample SD uses n−1' ? (
               <bdi lang="en" dir="ltr">
                 {currentGrade.detail}
@@ -317,7 +331,7 @@ function Runner({ session }: { session: Session }) {
         {showAnswer && !recalled && (
           <Answer item={item} language={language} order={session.order[uid]} />
         )}
-        {practice && item.t === 'fill' && showAnswer && (
+        {practice && typed && showAnswer && (
           <div className="actions">
             <button onClick={() => score(graded(1))}>إجابتي صحيحة</button>
             <button onClick={() => score(graded(0))}>إجابتي خاطئة</button>

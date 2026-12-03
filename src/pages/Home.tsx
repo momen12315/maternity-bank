@@ -1,6 +1,6 @@
 import { LessonName } from '../components/LessonName';
 import { Link, useSearchParams } from 'react-router-dom';
-import { abdoLessons, byId, byLesson, items, lessons, lessonsOf, mainLessons, searchIndex } from '../bank';
+import { byId, byLesson, items, lessons, searchIndex } from '../bank';
 import { kind } from '../i18n';
 import { types } from '../types';
 import { BankTopBar } from '../components/BankChrome';
@@ -12,37 +12,20 @@ import { searchKey } from '../engine/normalize';
 
 import { useBank, useNumber } from '../store/context';
 import { ConceptSearchResults } from './Notes';
-import { bankChoices as choices, useBankChoice, type BankChoice } from '../store/bankChoice';
 
-
-export function BankPicker({ choice, onChoose }: { choice: BankChoice; onChoose: (next: BankChoice) => void }) {
-  return (
-    <section className="card bank-picker" aria-labelledby="bank-picker-heading">
-      <h2 id="bank-picker-heading">هتذاكر من أنهي بنك؟</h2>
-      <div className="seg" role="group" aria-labelledby="bank-picker-heading">
-        {choices.map(({ id, label }) => (
-          <button key={id} type="button" aria-pressed={choice === id} onClick={() => onChoose(id)}>{label}</button>
-        ))}
-      </div>
-    </section>
-  );
-}
-
-function BankHero({ choice }: { choice: BankChoice }) {
+function BankHero() {
   const number = useNumber();
-  const shown = lessonsOf(choice);
-  const count = shown.reduce((n, l) => n + l.items.length, 0);
   return (
     <section className="hero">
       <div className="hero-main">
         <h1>بنك أسئلة تمريض النساء والتوليد</h1>
         <dl className="hero-stats">
-          <div><Icon name="book"/><dt>درسًا</dt><dd data-total="lessons"><bdi>{number(shown.length)}</bdi></dd></div>
-          <div><Icon name="quiz"/><dt>سؤالًا</dt><dd data-total="items"><bdi>{number(count)}</bdi></dd></div>
+          <div><Icon name="book"/><dt>درسًا</dt><dd data-total="lessons"><bdi>{number(lessons.length)}</bdi></dd></div>
+          <div><Icon name="quiz"/><dt>سؤالًا</dt><dd data-total="items"><bdi>{number(items.length)}</bdi></dd></div>
         </dl>
         <div className="hero-actions">
           <Link className="button hero-study" to="/study"><Icon name="book"/>مذاكرة</Link>
-          <Link className="button hero-quiz" to={choice === 'all' ? '/quiz' : '/quiz?group=' + choice}><Icon name="play"/>ابدأ كويز</Link>
+          <Link className="button hero-quiz" to="/quiz"><Icon name="play"/>ابدأ كويز</Link>
         </div>
       </div>
       <Distribution />
@@ -81,7 +64,7 @@ function ContinueCard() {
   );
 }
 
-function LessonList({ list, id, title, intro, group }: { list: typeof lessons; id: string; title: string; intro?: string; group?: string }) {
+function LessonList() {
   const { state } = useBank();
   const number = useNumber();
   const seen = (uid: string) => {
@@ -89,16 +72,10 @@ function LessonList({ list, id, title, intro, group }: { list: typeof lessons; i
     return !!(entry?.seen || entry?.ok || entry?.bad);
   };
   return (
-    <section className={'card catalog' + (group ? ' catalog-' + group : '')} aria-labelledby={id}>
-      <h2 id={id} className="catalog-heading"><span className="tile-icon"><Icon name="book"/></span>{title}</h2>
-      {intro && (
-        <div className="catalog-intro">
-          <p>{intro}</p>
-          {group && <Link className="button primary" to={'/quiz?group=' + group}><Icon name="play"/>كويز على البنك كله</Link>}
-        </div>
-      )}
+    <section className="card catalog" aria-labelledby="catalog-heading">
+      <h2 id="catalog-heading" className="catalog-heading"><span className="tile-icon"><Icon name="book"/></span>الدروس</h2>
       <div className="topic-list">
-        {list.map((lesson) => {
+        {lessons.map((lesson) => {
           const done = lesson.items.filter((item) => seen(item.uid)).length;
           return (
             <article className="topic-card" key={lesson.id}>
@@ -163,8 +140,6 @@ export function Catalog({ home = false }: { home?: boolean }) {
   const [params, setParams] = useSearchParams();
   const query = params.get('q') ?? '';
   const term = searchKey(query);
-  const number = useNumber();
-  const [choice, choose] = useBankChoice();
   return (
     <>
       <BankTopBar query={query} onQuery={(value) => setParams(value ? { q: value } : {}, { replace: true })} />
@@ -172,17 +147,9 @@ export function Catalog({ home = false }: { home?: boolean }) {
         <SearchResults term={term}/>
       ) : (
         <>
-          {home ? <BankHero choice={choice}/> : <div className="page-head"><h1>مذاكرة</h1></div>}
-          <BankPicker choice={choice} onChoose={choose}/>
+          {home ? <BankHero/> : <div className="page-head"><h1>مذاكرة</h1></div>}
           <ContinueCard/>
-          {choice !== 'abdo' && <LessonList list={mainLessons} id="catalog-heading" title="الدروس" />}
-          {choice !== 'main' && <LessonList
-            list={abdoLessons}
-            id="abdo-heading"
-            title="بنك عبده السس"
-            group="abdo"
-            intro={'بنك منفصل (موديول 2 و3) متقسم بالمواضيع زي البنك الأساسي: ' + number(abdoLessons.reduce((n, l) => n + l.items.length, 0)) + ' سؤال بالإنجليزي مع الترجمة.'}
-          />}
+          <LessonList/>
         </>
       )}
     </>

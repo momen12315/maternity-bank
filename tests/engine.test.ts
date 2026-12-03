@@ -132,3 +132,28 @@ describe('progress', () => {
     expect(() => migrate({ version: 2 })).toThrow();
   });
 });
+describe('typed definitions', () => {
+  const item = {
+    ...items.find((q) => q.t === 'define')!,
+    t: 'define' as const,
+    q: 'Define: Quickening',
+    a: 'The first fetal movements felt by the mother, usually between 16 and 20 weeks.',
+    ar: { q: 'عرّف: Quickening', a: 'أول حركات للجنين تشعر بها الأم، عادة بين الأسبوع 16 و20.' },
+  };
+  it('accepts own wording, close spellings and stems', () => {
+    expect(grade(item, 'first movement of the fetus felt by mother').correct).toBe(true);
+    expect(grade(item, 'mothr feels fetal movment').correct).toBe(true);
+    expect(grade(item, 'أول حركة للجنين تحس بيها الأم').correct).toBe(true);
+  });
+  it('accepts a correct answer in other words', () => {
+    const abortion = { ...item, q: 'Define: Abortion', a: 'Termination of pregnancy before 24 weeks, or products of conception weighing below 500 g.', ar: { q: 'عرّف: الإجهاض', a: 'إنهاء الحمل قبل 24 أسبوعًا.' } };
+    expect(grade(abortion, 'ending of pregnacy before the fetus is viable 24 weeks').correct).toBe(true);
+  });
+  it('gives half or nothing when the key words are missing', () => {
+    expect(grade(item, 'fetal movement').score).toBe(0.5);
+    expect(grade(item, 'it is fetal').score).toBe(0.5);
+    expect(grade(item, 'high blood pressure').score).toBe(0);
+    expect(grade(item, 'quickening').score).toBe(0);
+    expect(grade(item, '').score).toBe(0);
+  });
+});
