@@ -67,7 +67,7 @@ it('groups every printed question into one topic lesson, keeping printed order, 
 it('keeps topic study links and covers every printed question once', () => {
   expect(lessons.flatMap(l => l.items.map(q => q.uid)).sort()).toEqual(printedLessons.flatMap(l=>l.items.map(q=>q.uid)).sort());
   expect(topicLessons.some(l => l.group === 'abdo')).toBe(false);
-  expect(lessons.filter(l => l.group === 'abdo').map(l => l.id)).toEqual(printedLessons.filter(l => l.group === 'abdo').map(l => l.id));
+  expect(lessons.filter(l => l.group === 'abdo').flatMap(l => l.items.map(q => q.uid)).sort()).toEqual(printedLessons.filter(l => l.group === 'abdo').flatMap(l => l.items.map(q => q.uid)).sort());
 });
 it('opens and verifies the شرح panel of every bank item', () => {
   for (const lesson of lessons) {

@@ -181,7 +181,7 @@ export function Catalog({ home = false }: { home?: boolean }) {
             id="abdo-heading"
             title="بنك عبده السس"
             group="abdo"
-            intro={'بنك منفصل (موديول 2 و3) متفرغ سؤال سؤال من ورق عبده السس: ' + number(abdoLessons.reduce((n, l) => n + l.items.length, 0)) + ' سؤال بالإنجليزي مع الترجمة.'}
+            intro={'بنك منفصل (موديول 2 و3) متقسم بالمواضيع زي البنك الأساسي: ' + number(abdoLessons.reduce((n, l) => n + l.items.length, 0)) + ' سؤال بالإنجليزي مع الترجمة.'}
           />}
         </>
       )}

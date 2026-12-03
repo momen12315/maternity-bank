@@ -144,8 +144,10 @@ const S = {
 /** One lesson per module; the printed parts become sections inside it, numbered straight through. */
 function module(id, title, titleAr, descAr, parts) {
   let n = 0;
-  const items = parts.flatMap(([s, list]) => list.map((item) => ({ ...item, n: String(++n), s })));
-  return [id, title, titleAr, descAr, items, parts.map(([s]) => ({ id: s, title: S[s][0], ar: S[s][1] }))];
+  const m = id.slice(-1); // "2" / "3": section ids stay unique when topics mix both modules
+  const items = parts.flatMap(([s, list]) => list.map((item) => ({ ...item, n: String(++n), s: 'm' + m + '-' + s })));
+  const sections = parts.map(([s]) => ({ id: 'm' + m + '-' + s, title: `Module ${m} · ${S[s][0]}`, ar: `موديول ${m} · ${S[s][1]}` }));
+  return [id, title, titleAr, descAr, items, sections];
 }
 /** [id, title, titleAr, descAr, items, sections] in bank order */
 export const sections = [

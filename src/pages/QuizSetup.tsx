@@ -196,24 +196,7 @@ function Setup({
       </section>
 
       <section className="block">
-        <h2>{choice === 'abdo' ? 'الموديول' : 'الدروس'}</h2>
-        {choice === 'abdo' ? (
-          <div className="seg" role="group" aria-label="اختيار الموديول">
-            {[
-              { label: 'الاتنين', ids: poolIds },
-              ...pool.map((l) => ({ label: l.titleAr.split(' - ')[0], ids: [l.id] })),
-            ].map(({ label, ids: chosen }) => (
-              <button
-                key={label}
-                type="button"
-                aria-pressed={opts.lessons.length === chosen.length && chosen.every((id) => opts.lessons.includes(id))}
-                onClick={() => patch({ lessons: chosen, topicItems: undefined, concept: undefined })}
-              >
-                {label}
-              </button>
-            ))}
-          </div>
-        ) : (<>
+        <h2>الدروس</h2>
         <div className="seg" role="group" aria-label="اختيار الدروس">
           {(Object.keys(scopeNames) as Scope[]).map((s) => (
             <button key={s} type="button" aria-pressed={scope === s} onClick={() => chooseScope(s)}>
@@ -271,7 +254,6 @@ function Setup({
             ))}
           </>
         )}
-        </>)}
       </section>
 
       <section className="block">
