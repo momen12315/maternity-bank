@@ -31,9 +31,9 @@ S.forEach(([g, k, t, ar, items, pages], i) => {
   fs.writeFileSync('data/' + file, JSON.stringify({ id, items }, null, 1).replace(/\n\s*/g, (m) => (m.includes('\n') ? '' : m)) + '\n');
   lessons.push({ id, group: g, title: (g === 'ch2' ? 'Ch2 · ' : 'Ch3 · ') + t, titleAr: (g === 'ch2' ? 'باب 2 · ' : 'باب 3 · ') + ar, pages, file });
 });
-abdo.forEach(([id, title, titleAr, descAr, items], i) => {
+abdo.forEach(([id, title, titleAr, descAr, items, sections], i) => {
   const file = `lessons/${String(S.length + i + 1).padStart(2, '0')}-${id}.json`;
-  fs.writeFileSync('data/' + file, JSON.stringify({ id, items }, null, 1).replace(/\n\s*/g, (m) => (m.includes('\n') ? '' : m)) + '\n');
+  fs.writeFileSync('data/' + file, JSON.stringify({ id, sections, items }, null, 1).replace(/\n\s*/g, (m) => (m.includes('\n') ? '' : m)) + '\n');
   const ps = items.map((it) => it.p);
   lessons.push({ id, group: 'abdo', title, titleAr, descAr, pages: Math.min(...ps) === Math.max(...ps) ? String(ps[0]) : Math.min(...ps) + '-' + Math.max(...ps), file });
 });

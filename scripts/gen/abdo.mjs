@@ -132,21 +132,38 @@ export function mcqs(file) {
   return out;
 }
 
-const M2 = 'Abdo M2';
-const M3 = 'Abdo M3';
-/** [id, title, titleAr, descAr, items] in bank order */
+const S = {
+  define: ['Definitions', 'التعريفات'],
+  complete: ['Complete', 'أكمل'],
+  fill: ['Fill in the blank', 'املأ الفراغ'],
+  account: ['Give short account', 'اكتب نبذة'],
+  tf: ['True / False', 'صح وغلط'],
+  mcq: ['Choose the correct answer', 'اختر الإجابة الصحيحة'],
+  remember: ['Remember that (all true)', 'تذكر أن (كلها صح)'],
+};
+/** One lesson per module; the printed parts become sections inside it, numbered straight through. */
+function module(id, title, titleAr, descAr, parts) {
+  let n = 0;
+  const items = parts.flatMap(([s, list]) => list.map((item) => ({ ...item, n: String(++n), s })));
+  return [id, title, titleAr, descAr, items, parts.map(([s]) => ({ id: s, title: S[s][0], ar: S[s][1] }))];
+}
+/** [id, title, titleAr, descAr, items, sections] in bank order */
 export const sections = [
-  ['abdo-m2-define', M2 + ' · Definitions', 'موديول 2 · التعريفات', 'Antenatal care، علامات الحمل، تسمم الحمل والنزيف', defines('m2-define-1.txt')],
-  ['abdo-m2-complete', M2 + ' · Complete', 'موديول 2 · أكمل', 'قوائم الأعراض والأسباب والرعاية', lists('m2-complete.txt')],
-  ['abdo-m2-account', M2 + ' · Short account', 'موديول 2 · اكتب نبذة', 'إجابات طويلة: رعاية تمريضية ومضاعفات', lists('m2-account.txt')],
-  ['abdo-m2-tf', M2 + ' · True / False', 'موديول 2 · صح وغلط', 'مع التصحيح لكل عبارة غلط', tfs('m2-tf.txt')],
-  ['abdo-m2-mcq', M2 + ' · Choose', 'موديول 2 · اختر', 'اختيار من متعدد', mcqs('m2-mcq.txt')],
-  ['abdo-m2-remember', M2 + ' · Remember that', 'موديول 2 · تذكر أن', 'حقائق مهمة (كلها صح)', facts('m2-remember.txt')],
-  ['abdo-m3-define', M3 + ' · Definitions', 'موديول 3 · التعريفات', 'مصطلحات الولادة ومراحلها والطوارئ', defines('m3-define.txt')],
-  ['abdo-m3-complete', M3 + ' · Complete', 'موديول 3 · أكمل', 'قوائم علامات الولادة والرعاية والطوارئ', [...lists('m3-complete.txt')]],
-  ['abdo-m3-fill', M3 + ' · Fill in the blank', 'موديول 3 · املأ الفراغ', 'أكمل الجملة', fills('m3-fill.txt')],
-  ['abdo-m3-account', M3 + ' · Short account', 'موديول 3 · اكتب نبذة', 'إجابات طويلة عن الولادة', lists('m3-account.txt')],
-  ['abdo-m3-tf', M3 + ' · True / False', 'موديول 3 · صح وغلط', 'مع التصحيح لكل عبارة غلط', tfs('m3-tf.txt')],
-  ['abdo-m3-mcq', M3 + ' · Choose', 'موديول 3 · اختر', 'اختيار من متعدد', mcqs('m3-mcq.txt')],
-  ['abdo-m3-remember', M3 + ' · Remember that', 'موديول 3 · تذكر أن', 'حقائق مهمة (كلها صح)', facts('m3-remember.txt')],
+  module('abdo-m2', 'Module 2 - Pregnancy', 'موديول 2 - الحمل', 'Antenatal care، علامات الحمل، النزيف، تسمم الحمل', [
+    ['define', defines('m2-define-1.txt')],
+    ['complete', lists('m2-complete.txt')],
+    ['account', lists('m2-account.txt')],
+    ['tf', tfs('m2-tf.txt')],
+    ['mcq', mcqs('m2-mcq.txt')],
+    ['remember', facts('m2-remember.txt')],
+  ]),
+  module('abdo-m3', 'Module 3 - Labor', 'موديول 3 - الولادة', 'مراحل الولادة، العوامل، الرعاية التمريضية والطوارئ', [
+    ['define', defines('m3-define.txt')],
+    ['complete', lists('m3-complete.txt')],
+    ['fill', fills('m3-fill.txt')],
+    ['account', lists('m3-account.txt')],
+    ['tf', tfs('m3-tf.txt')],
+    ['mcq', mcqs('m3-mcq.txt')],
+    ['remember', facts('m3-remember.txt')],
+  ]),
 ];
